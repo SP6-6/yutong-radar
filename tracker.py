@@ -47,7 +47,7 @@ while time.monotonic() < end:
 
             number = int(number)
 
-            if 4421 <= number <= 4468:
+            if number > 0:
                 bus = buses.setdefault(number, {})
                 bus.update({
                     k: v for k, v in fields.items()
