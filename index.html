@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#101827">
+<title>Yutong Radar Limburg</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101827;
+  color: white;
+  font-family: -apple-system, sans-serif;
+}
+header { padding: 20px; }
+h1 { margin: 0; color: #4ade80; }
+p { color: #94a3b8; }
+.stats {
+  display: flex;
+  gap: 12px;
+  padding: 0 16px 16px;
+}
+.card {
+  flex: 1;
+  background: #1e293b;
+  padding: 16px;
+  border-radius: 16px;
+}
+.number {
+  font-size: 30px;
+  color: #4ade80;
+}
+#map { height: 45vh; }
+section { padding: 16px; }
+.line {
+  background: #1e293b;
+  padding: 16px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+}
+.badge {
+  background: #166534;
+  padding: 8px;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🚌 Yutong Radar</h1>
+<p>Arriva Limburg</p>
+</header>
+
+<div class="stats">
+<div class="card">
+Actieve Yutongs
+<div class="number">—</div>
+</div>
+<div class="card">
+Dataverbinding
+<p>Niet verbonden</p>
+</div>
+</div>
+
+<div id="map"></div>
+
+<section>
+<h2>⭐ Favoriete lijnen</h2>
+<div class="line">
+<span class="badge">43</span>
+Heerlen – Vaals
+</div>
+<div class="line">
+<span class="badge">47</span>
+Heerlen – Gulpen
+</div>
+<h2>Gesignaleerde Yutongs</h2>
+<p>Wachten op live dataverbinding.</p>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map = L.map('map').setView([50.85, 5.96], 11);
+L.tileLayer(
+  'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {
+    attribution: '&copy; OpenStreetMap contributors',
+    maxZoom: 19
+  }
+).addTo(map);
+</script>
+</body>
+</html>
