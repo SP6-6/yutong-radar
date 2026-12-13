@@ -17,7 +17,7 @@ registry=load('vehicles.json',{})
 buses={}; messages=errors=0
 ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
 s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
-end=time.monotonic()+90
+end=time.monotonic()+25
 while time.monotonic()<end:
     if not s.poll(1000): continue
     try:
@@ -44,7 +44,7 @@ def enrich(b):
     key='_'.join(('ARR',day,code,journey,b.get('reinforcementnumber','0')))
     try:
         req=Request('http://v0.ovapi.nl/journey/'+quote(key,safe=''),headers={'User-Agent':'BusRadarLimburg/4 (github.com/SP6-6/yutong-radar)','Accept-Encoding':'gzip'})
-        with urlopen(req,timeout=4) as response:
+        with urlopen(req,timeout=3) as response:
             raw=response.read(2000000)
             if response.headers.get('Content-Encoding')=='gzip': raw=gzip.decompress(raw)
         data=json.loads(raw)
@@ -93,9 +93,23 @@ def enrich(b):
     except Exception as exc:
         print('Ritkoppeling niet beschikbaar:',key,str(exc),flush=True)
 
-# Verrijk alle voertuigen; geef Yutongs voorrang.
+# Reuse only matching journey metadata, never old live predictions.
+def identity(b):
+    return tuple(str(b.get(k,'')) for k in ('operatingday','lineplanningnumber','journeynumber','reinforcementnumber'))
+def age_seconds(b):
+    try: return (datetime.now(timezone.utc)-datetime.fromisoformat(b['updated'])).total_seconds()
+    except (ValueError,KeyError,TypeError): return float('inf')
+previous={b['vehicle']:b for b in old.get('buses',[]) if b.get('transport')=='bus' and age_seconds(b)<900}
+for n,b in buses.items():
+    p=previous.get(n,{})
+    if identity(p)==identity(b):
+        for k in ('line','destination','transport'):
+            if p.get(k) and not b.get(k): b[k]=p[k]
+        if p.get('stops'):
+            b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in p['stops']]
+# Refresh journey details, including predictions, for newly observed vehicles.
 selected=sorted(buses.values(),key=lambda b:not 4421<=b['vehicle']<=4471)
-with ThreadPoolExecutor(max_workers=8) as pool:
+with ThreadPoolExecutor(max_workers=16) as pool:
     list(pool.map(enrich,selected))
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
@@ -111,6 +125,7 @@ for n,b in buses.items():
     if info.get('source'):
         for k in ('model','year','registration','fuel','photo','photoSource','photoLicense','source'):
             if info.get(k): b[k]=info[k]
+observed=set(buses)
 buses={n:b for n,b in buses.items() if b.get('transport')=='bus'}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
@@ -123,5 +138,7 @@ for n,b in buses.items():
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
     entry['last']=b['updated']; entry['latest']=b
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
-result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
+for n,b in previous.items():
+    if n not in buses and n not in observed: buses[n]=b
+result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
