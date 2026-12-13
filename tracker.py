@@ -1,4 +1,7 @@
 import gzip,json,time,os,zmq,xml.etree.ElementTree as ET
+from urllib.request import Request,urlopen
+from urllib.parse import quote
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone
 from pathlib import Path
 
@@ -26,6 +29,41 @@ while time.monotonic()<end:
     except Exception as exc:
         errors+=1; print(exc,flush=True)
 s.close(); ctx.term()
+
+def enrich(b):
+    if b.get('line') and b.get('destination'): return
+    day=b.get('operatingday','').replace('-','')
+    code=b.get('lineplanningnumber','')
+    journey=b.get('journeynumber','')
+    if not (len(day)==8 and day.isdigit() and code and journey): return
+    key='_'.join(('ARR',day,code,journey,b.get('reinforcementnumber','0')))
+    try:
+        req=Request('http://v0.ovapi.nl/journey/'+quote(key,safe=''),headers={'User-Agent':'YutongRadar/3 (github.com/SP6-6/yutong-radar)','Accept-Encoding':'gzip'})
+        with urlopen(req,timeout=4) as response:
+            raw=response.read(2000000)
+            if response.headers.get('Content-Encoding')=='gzip': raw=gzip.decompress(raw)
+        data=json.loads(raw)
+        def walk(obj):
+            if isinstance(obj,dict):
+                if str(obj.get('LinePlanningNumber',''))==code and str(obj.get('JourneyNumber',''))==journey and obj.get('DataOwnerCode')=='ARR':
+                    yield obj
+                for v in obj.values(): yield from walk(v)
+            elif isinstance(obj,list):
+                for v in obj: yield from walk(v)
+        for row in walk(data):
+            if row.get('LinePublicNumber'): b['line']=str(row['LinePublicNumber'])
+            if row.get('DestinationName50'): b['destination']=row['DestinationName50']
+            elif row.get('DestinationName16'): b['destination']=row['DestinationName16']
+            if b.get('line') and b.get('destination'): break
+    except Exception as exc:
+        print('Ritkoppeling niet beschikbaar:',key,str(exc),flush=True)
+
+# Beperk verzoeken per meting; geef Yutongs voorrang.
+selected=sorted(buses.values(),key=lambda b:not 4421<=b['vehicle']<=4471)[:20]
+with ThreadPoolExecutor(max_workers=4) as pool:
+    list(pool.map(enrich,selected))
+print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
+
 for n,b in buses.items():
     if not 4421<=n<=4471: continue
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
