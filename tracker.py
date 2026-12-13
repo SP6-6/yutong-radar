@@ -16,7 +16,7 @@ lines=load('lines.json',{})
 buses={}; messages=errors=0
 ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
 s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
-end=time.monotonic()+120
+end=time.monotonic()+90
 while time.monotonic()<end:
     if not s.poll(1000): continue
     try:
@@ -60,7 +60,7 @@ def enrich(b):
             return not value or value==day
         rows=[r for r in rows if same_day(r) and str(r.get('ReinforcementNumber',b.get('reinforcementnumber','0')))==str(b.get('reinforcementnumber','0'))]
         modes={str(r.get('TransportType') or r.get('TransportMode') or '').upper() for r in rows}
-        if modes & {'TRAIN','RAIL','TREIN'}: b['transport']='train'; return
+        if modes & {'TRAIN','RAIL','TREIN','TRAM','METRO','TRAIN'}: b['transport']='train'; return
         if modes & {'BUS','COACH'}: b['transport']='bus'
         stops=[]
         for row in rows:
@@ -98,6 +98,11 @@ with ThreadPoolExecutor(max_workers=8) as pool:
     list(pool.map(enrich,selected))
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
+# Unknown transport is not silently classified as a bus.
+for b in buses.values():
+    if b.get('transport') not in ('bus','train'):
+        mode=str(b.get('transporttype') or b.get('transportmode') or '').upper()
+        b['transport']='train' if mode in ('TRAIN','RAIL','TREIN','TRAM','METRO') else 'bus' if mode in ('BUS','COACH') else 'unknown'
 buses={n:b for n,b in buses.items() if b.get('transport')!='train'}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
