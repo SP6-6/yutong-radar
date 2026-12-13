@@ -3,274 +3,340 @@
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "20-BHX-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "3017": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "21-BHX-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "3018": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "22-BHX-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "3020": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "24-BHX-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9601": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
     "fuel": "Elektrisch",
     "registration": "09-BHX-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9601-9604/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9602": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
     "fuel": "Elektrisch",
     "registration": "10-BHX-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9601-9604/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9603": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
     "fuel": "Elektrisch",
     "registration": "11-BHX-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9601-9604/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9604": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
     "fuel": "Elektrisch",
     "registration": "12-BHX-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9601-9604/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9605": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "45-BLR-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9606": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "46-BLR-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9607": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "47-BLR-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9609": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "25-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9610": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "26-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9611": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "28-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9612": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "29-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9613": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "30-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9614": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "31-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9615": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "33-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9616": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "35-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9617": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "36-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9618": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "37-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9619": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "38-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9620": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "39-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9621": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "40-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9622": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "41-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9623": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "42-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9624": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "43-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9625": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "44-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9626": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "45-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9627": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "46-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "9628": {
     "transport": "bus",
     "model": "VDL Citea SLF-120 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120E",
+    "fuel": "Elektrisch",
+    "registration": "48-BLR-3",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120E"
   },
   "3031": {
     "transport": "bus",
     "model": "VDL Citea SLFA-180 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLFA180E",
+    "fuel": "Elektrisch",
+    "registration": "30-BJJ-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLFA180E"
   },
   "3032": {
     "transport": "bus",
     "model": "VDL Citea SLFA-180 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLFA180E",
+    "fuel": "Elektrisch",
+    "registration": "31-BJJ-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLFA180E"
   },
   "3033": {
     "transport": "bus",
     "model": "VDL Citea SLFA-180 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLFA180E",
+    "fuel": "Elektrisch",
+    "registration": "32-BJJ-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLFA180E"
   },
   "3034": {
     "transport": "bus",
     "model": "VDL Citea SLFA-180 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLFA180E",
+    "fuel": "Elektrisch",
+    "registration": "34-BJJ-2",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLFA180E"
   },
   "3041": {
     "transport": "bus",
     "model": "VDL Citea SLFA-181 Electric",
     "concession": "Limburg",
     "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "fuel": "Elektrisch",
+    "registration": "27-BRH-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR"
   },
   "3042": {
     "transport": "bus",
     "model": "VDL Citea SLFA-181 Electric",
     "concession": "Limburg",
     "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "fuel": "Elektrisch",
+    "registration": "29-BRH-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR"
   },
   "4421": {
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -278,7 +344,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-094-F",
@@ -288,7 +354,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-093-F",
@@ -298,7 +364,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-095-F",
@@ -308,7 +374,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-096-F",
@@ -318,7 +384,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-097-F",
@@ -328,7 +394,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-098-F",
@@ -338,7 +404,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-303-F",
@@ -348,7 +414,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-341-F",
@@ -358,7 +424,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-306-F",
@@ -368,7 +434,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-302-F",
@@ -378,7 +444,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-305-F",
@@ -388,7 +454,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026,
     "registration": "BF-304-F",
@@ -398,7 +464,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -406,7 +472,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -414,7 +480,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -422,7 +488,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -430,7 +496,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -438,7 +504,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -446,7 +512,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -454,7 +520,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -462,7 +528,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -470,7 +536,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -478,7 +544,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -486,7 +552,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -494,7 +560,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -502,7 +568,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -510,7 +576,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -518,7 +584,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -526,7 +592,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -534,7 +600,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -542,7 +608,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -558,7 +624,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -566,7 +632,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -574,7 +640,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -582,7 +648,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -590,7 +656,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -598,7 +664,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -606,7 +672,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -614,7 +680,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -622,7 +688,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -630,7 +696,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -638,7 +704,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -646,7 +712,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -654,7 +720,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -662,7 +728,7 @@
     "transport": "bus",
     "model": "Yutong U12 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch",
     "year": 2026
   },
@@ -678,213 +744,331 @@
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-845-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6544": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-849-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6545": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-872-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6547": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-875-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6548": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-879-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6549": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-880-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6561": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-744-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6562": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-745-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6563": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-793-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6564": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-808-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6565": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-760-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6566": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-754-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6567": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-861-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6568": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "NN-529-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6569": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "SZ-639-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6570": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "ZK-574-K",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6571": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-812-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6572": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
     "registration": "KT-804-S",
-    "registrationSource": "https://limburg.bestuurlijkeinformatie.nl/Document/View/8479d06c-561a-40cf-8fcb-a47234dcf250#page=14"
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel"
   },
   "6573": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-814-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6574": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-746-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6575": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-747-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6576": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-797-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6583": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "ZV-644-G",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6584": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "ZV-645-G",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6722": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "8-XZP-96",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6723": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "8-XZP-35",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   },
   "6581": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KT-816-S",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "1060"
+    ]
   },
   "1126": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "JJS-78-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "5018"
+    ]
   },
   "1127": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "JJS-79-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "5019"
+    ]
   },
   "1128": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "JJS-80-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "5020"
+    ]
   },
   "1129": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "JJS-81-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "5021"
+    ]
   },
   "1130": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "JJS-82-L",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "5022"
+    ]
   },
   "1196": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "X-349-BL",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "1834"
+    ]
   },
   "1197": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "1198": {
-    "transport": "bus",
-    "model": "Mercedes-Benz Sprinter",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "X-351-BL",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "1835"
+    ]
   },
   "1199": {
     "transport": "bus",
@@ -896,55 +1080,109 @@
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "P-380-LD",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "135"
+    ]
   },
   "22": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "P-468-LV",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "136"
+    ]
   },
   "1146": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-235-ZV",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "137"
+    ]
   },
   "1147": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-237-ZV",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "138"
+    ]
   },
   "1148": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-884-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "140"
+    ]
   },
   "1149": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-888-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "141"
+    ]
   },
   "1150": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "KS-903-Z",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "142"
+    ]
   },
   "1151": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "TT-981-V",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "143"
+    ]
   },
   "1152": {
     "transport": "bus",
     "model": "Mercedes-Benz Sprinter",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "TT-982-V",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "144"
+    ]
   },
   "6621": {
     "transport": "bus",
@@ -1032,193 +1270,217 @@
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "73-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7402": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "74-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7403": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "75-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7404": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "76-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7405": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "77-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7406": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "78-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7407": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "79-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7408": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "80-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7409": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "81-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7410": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "82-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7411": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "83-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7412": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "84-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7413": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "85-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7414": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "86-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7415": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "87-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7416": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "88-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7417": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "89-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7418": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "90-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7419": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "91-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7420": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "92-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7421": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "93-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7422": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "94-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7423": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "95-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7424": {
     "transport": "bus",
     "model": "Volvo 8900 LE",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/Volvo8900LE",
     "registration": "96-BHT-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-7401-7424/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/Volvo8900LE",
+    "fuel": "Diesel"
   },
   "7297": {
     "transport": "bus",
@@ -1238,585 +1500,644 @@
     "concession": "Limburg",
     "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
   },
-  "8716": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
   "9001": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "65-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9002": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "67-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9003": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "68-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9004": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "72-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9005": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "76-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9006": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "78-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9007": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "79-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9008": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "81-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9009": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "83-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9010": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "85-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9011": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "86-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9012": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "88-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9013": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "89-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9014": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "90-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9015": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "91-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9016": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "92-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9018": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "97-BHP-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9019": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "00-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9020": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "01-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9021": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "02-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9022": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "03-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9023": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "04-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9024": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "05-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9025": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "07-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9026": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "08-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9027": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "12-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9028": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "13-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9029": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "16-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9030": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "18-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9031": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "19-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9032": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "21-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9034": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "23-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9035": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "24-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9036": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "26-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9037": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "28-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9038": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "29-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9039": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "30-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9040": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "32-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9041": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "91-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9042": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "92-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9043": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "93-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9044": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "94-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9045": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "96-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9046": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "97-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9047": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "99-BHP-6",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9048": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "00-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9049": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "03-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9050": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "04-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9051": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "05-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9052": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "08-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9053": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "11-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9054": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "28-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9055": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "29-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9056": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "30-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9057": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "32-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9058": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "34-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9059": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "36-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9060": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "38-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9061": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "40-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9062": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "42-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9063": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "44-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9064": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "46-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9065": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "48-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9066": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "50-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9067": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "53-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9068": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "60-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9069": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "61-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9070": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "62-BHP-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9071": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "08-BHS-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9072": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "11-BHS-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9073": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
     "registration": "17-BHS-5",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
-  },
-  "9094": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel"
   },
   "9095": {
     "transport": "bus",
@@ -1826,41 +2147,14 @@
     "registration": "56-BHS-5",
     "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/"
   },
-  "9096": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "9097": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "9098": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "9099": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
   "8737": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "8744": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "13-BBH-4",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120"
   },
   "8748": {
     "transport": "bus",
@@ -1896,890 +2190,1033 @@
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "73-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "832"
+    ]
   },
   "1119": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "77-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "833"
+    ]
   },
   "1120": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "24-BVZ-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "834"
+    ]
   },
   "1121": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "04-BXB-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "835"
+    ]
   },
   "1122": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "47-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "836"
+    ]
   },
   "1123": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "22-BVZ-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "837"
+    ]
   },
   "1124": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "05-BXB-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "838"
+    ]
   },
   "1125": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "02-BXB-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "839"
+    ]
   },
   "54": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "25-BBX-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "342"
+    ]
   },
   "55": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "43-BNX-6",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "379"
+    ]
   },
   "1140": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "49-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "436"
+    ]
   },
   "1141": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "71-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "438"
+    ]
   },
   "1142": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "51-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "437"
+    ]
   },
   "1143": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "25-BVZ-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "433"
+    ]
   },
   "1144": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "46-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "434"
+    ]
   },
   "1145": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "48-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "435"
+    ]
   },
   "5093": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "74-BXB-1",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "432"
+    ]
   },
   "9102": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "63-BHS-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "333"
+    ]
   },
   "9103": {
     "transport": "bus",
     "model": "VDL Citea LLE-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "fuel": "Diesel",
+    "registration": "64-BHS-5",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE120",
+    "alternateVehicleNumbers": [
+      "334"
+    ]
   },
   "9159": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "18-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9160": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "19-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9161": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "20-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9162": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "21-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9163": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "23-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9164": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "24-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9165": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "25-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9166": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "26-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9167": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "27-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9168": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "28-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9169": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "29-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9170": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "30-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9171": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "31-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9172": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "32-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9173": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "33-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9174": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "35-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9175": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "38-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9176": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "40-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
-  },
-  "9177": {
-    "transport": "bus",
-    "model": "VDL Citea LLE-99",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "registration": "41-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "9178": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
     "registration": "42-BHV-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9151-9178/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel"
   },
   "56": {
     "transport": "bus",
     "model": "VDL Citea LLE-99",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "fuel": "Diesel",
+    "registration": "90-BJV-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99",
+    "alternateVehicleNumbers": [
+      "343"
+    ]
   },
   "9301": {
     "transport": "bus",
     "model": "VDL Citea SLF-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120",
+    "fuel": "Diesel",
+    "registration": "37-BHV-4",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120"
   },
   "9302": {
     "transport": "bus",
     "model": "VDL Citea SLF-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120",
+    "fuel": "Diesel",
+    "registration": "39-BHV-4",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120"
   },
   "9303": {
     "transport": "bus",
     "model": "VDL Citea SLF-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
-  },
-  "9308": {
-    "transport": "bus",
-    "model": "VDL Citea SLF-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "registration": "47-BHV-4",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9301-9313/"
-  },
-  "9309": {
-    "transport": "bus",
-    "model": "VDL Citea SLF-120",
-    "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "registration": "53-BHV-4",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9301-9313/"
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120",
+    "fuel": "Diesel",
+    "registration": "40-BHV-4",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120"
   },
   "9313": {
     "transport": "bus",
     "model": "VDL Citea SLF-120",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaSLF120",
     "registration": "58-BHV-4",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9301-9313/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaSLF120",
+    "fuel": "Diesel"
   },
   "9651": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "21-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9652": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "22-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9653": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "23-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9654": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "24-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9655": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "25-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9656": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "27-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9657": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "28-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9658": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "29-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9659": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "30-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9660": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "34-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9661": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "36-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9662": {
     "transport": "bus",
     "model": "VDL Citea LLE-99 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE99E",
     "fuel": "Elektrisch",
     "registration": "39-BHX-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9651-9662/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE99E"
   },
   "9701": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "70-BNH-9",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9702": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "75-BNH-9",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9703": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "79-BNH-9",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9704": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "51-BNK-3",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9705": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "38-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9707": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "41-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9708": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "42-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9709": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "43-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9710": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "44-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9712": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "49-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9713": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "51-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9714": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "52-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9715": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "53-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9716": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "55-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9717": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "56-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9718": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "58-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9719": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "59-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9720": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "62-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9721": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "63-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9722": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "64-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9723": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "20-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9724": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "23-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9725": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "27-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9726": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "29-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9727": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "32-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9728": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "34-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9729": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "36-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9730": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "37-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9731": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "45-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9732": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "47-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9733": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "48-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9734": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "49-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9735": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "52-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9736": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
-    "fuel": "Elektrisch"
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
+    "fuel": "Elektrisch",
+    "registration": "53-BNK-7",
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9737": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "54-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9738": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "56-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9739": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "57-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9740": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "58-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9741": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "59-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9742": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "60-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9743": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "63-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9744": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "66-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9745": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "68-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9746": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "69-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9747": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "94-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9748": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "97-BNK-7",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9749": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "01-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9750": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "03-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9751": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "08-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9752": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "11-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9753": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "14-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9754": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "17-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "9755": {
     "transport": "bus",
     "model": "VDL Citea LLE-115 Electric",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "source": "https://busposities.nl/materieel/ARR/CiteaLLE115E",
     "fuel": "Elektrisch",
     "registration": "21-BNK-8",
-    "registrationSource": "https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9701-9755/"
+    "registrationSource": "https://busposities.nl/materieel/ARR/CiteaLLE115E"
   },
   "269": {
     "transport": "bus",
@@ -2863,37 +3300,73 @@
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-755-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "851"
+    ]
   },
   "6429": {
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-763-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "852"
+    ]
   },
   "6430": {
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-766-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "853"
+    ]
   },
   "6431": {
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-769-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "854"
+    ]
   },
   "6432": {
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-770-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "855"
+    ]
   },
   "6433": {
     "transport": "bus",
     "model": "VDL MidCity",
     "concession": "Limburg",
-    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+    "source": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "fuel": "Diesel",
+    "registration": "BB-776-P",
+    "registrationSource": "https://busposities.nl/materieel/ARR/VDLMidCity",
+    "alternateVehicleNumbers": [
+      "856"
+    ]
   },
   "19": {
     "transport": "bus",
@@ -2939,5 +3412,92 @@
     "concession": "Limburg",
     "source": "https://busposities.nl/materieel/ARR/YutongU12LE",
     "fuel": "Elektrisch"
+  },
+  "1372": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-365-SX",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "1374": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-880-ZK",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "1409"
+    ]
+  },
+  "1375": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-881-ZK",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "alternateVehicleNumbers": [
+      "1410"
+    ]
+  },
+  "1411": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-882-ZK",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "1412": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-883-ZK",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "1413": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-884-ZK",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "25808": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "1-TZG-19",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "580": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "XZ-143-N",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
+  },
+  "6803": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://busposities.nl/materieel/ARR/MBSprinter",
+    "fuel": "Diesel",
+    "registration": "G-058-VT",
+    "registrationSource": "https://busposities.nl/materieel/ARR/MBSprinter"
   }
 }
