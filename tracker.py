@@ -17,7 +17,7 @@ registry=load('vehicles.json',{})
 buses={}; messages=errors=0
 ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
 s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
-end=time.monotonic()+25
+end=time.monotonic()+120
 while time.monotonic()<end:
     if not s.poll(1000): continue
     try:
@@ -28,7 +28,13 @@ while time.monotonic()<end:
             n=int(f['vehiclenumber']); b=buses.setdefault(n,{})
             identity=('operatingday','lineplanningnumber','journeynumber','reinforcementnumber')
             if any(k in f and k in b and f[k]!=b[k] for k in identity): b.clear()
-            b.update(f); b.update(vehicle=n,updated=now())
+            b.update(f); b['vehicle']=n
+            if f.get('rd-x') and f.get('rd-y'):
+                try:
+                    stamp=datetime.fromisoformat(f.get('timestamp','').replace('Z','+00:00'))
+                    if stamp.tzinfo is None: stamp=stamp.replace(tzinfo=ZoneInfo('Europe/Amsterdam'))
+                    b['updated']=stamp.astimezone(timezone.utc).isoformat()
+                except ValueError: b['updated']=now()
             code=b.get('lineplanningnumber',''); info=lines.get(code,{})
             b['line']=info.get('line'); b['destination']=info.get('destinations',{}).get(str(b.get('journeynumber','')))
     except Exception as exc:
@@ -65,7 +71,7 @@ def enrich(b):
         if modes & {'BUS','COACH'}: b['transport']='bus'
         concessions={str(r.get('ConcessionName') or r.get('ConcessionCode') or '').strip().lower() for r in rows} - {''}
         if concessions == {'limburg'}: b['concession']='Limburg'; b['concessionBasis']='rit'
-        elif concessions: b['concession']='Onbekend'; b['concessionBasis']='afwijkende ritconcessie'
+        elif concessions: b['concession']='Andere/onzekere ritconcessie'; b['concessionBasis']='afwijkende ritconcessie'
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
@@ -102,11 +108,11 @@ def identity(b):
 def age_seconds(b):
     try: return (datetime.now(timezone.utc)-datetime.fromisoformat(b['updated'])).total_seconds()
     except (ValueError,KeyError,TypeError): return float('inf')
-previous={b['vehicle']:b for b in old.get('buses',[]) if b.get('transport')=='bus' and age_seconds(b)<900}
+previous={b['vehicle']:b for b in old.get('buses',[]) if b.get('transport')=='bus' and age_seconds(b)<1200}
 for n,b in buses.items():
     p=previous.get(n,{})
     if identity(p)==identity(b):
-        for k in ('line','destination','transport'):
+        for k in ('line','destination','transport','concession','concessionBasis'):
             if p.get(k) and not b.get(k): b[k]=p[k]
         if p.get('stops'):
             b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in p['stops']]
@@ -130,7 +136,17 @@ for n,b in buses.items():
             if info.get(k) and (k!='concession' or not b.get('concession')): b[k]=info[k]
         if b.get('concession') and not b.get('concessionBasis'): b['concessionBasis']='wagenpark'
 observed=set(buses)
-buses={n:b for n,b in buses.items() if b.get('transport')=='bus' and b.get('concession')=='Limburg'}
+def eligible(b):
+    return b.get('transport')=='bus' and b.get('concession') in (None,'','Onbekend','Limburg')
+def valid_position(b):
+    try: return 0<float(b['rd-x'])<350000 and 200000<float(b['rd-y'])<650000
+    except (KeyError,ValueError,TypeError): return False
+diagnostics={'received':len(observed),'limburg':sum(b.get('transport')=='bus' and b.get('concession')=='Limburg' for b in buses.values()),'unknownConcession':sum(eligible(b) and b.get('concession')!='Limburg' for b in buses.values()),'otherBus':sum(b.get('transport')=='bus' and not eligible(b) for b in buses.values()),'train':sum(b.get('transport')=='train' for b in buses.values()),'unknownTransport':sum(b.get('transport')=='unknown' for b in buses.values()),'missingPosition':sum(eligible(b) and not valid_position(b) for b in buses.values())}
+for n,b in buses.items():
+    p=previous.get(n,{})
+    if eligible(b) and not valid_position(b) and identity(p)==identity(b) and valid_position(p):
+        for k in ('rd-x','rd-y','updated'): b[k]=p[k]
+buses={n:b for n,b in buses.items() if eligible(b) and valid_position(b) and age_seconds(b)<1200}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
     for r in b.get('stops',[]):
@@ -143,7 +159,8 @@ for n,b in buses.items():
     entry['last']=b['updated']; entry['latest']=b
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
 for n,b in previous.items():
-    if n not in buses and n not in observed and b.get('concession')=='Limburg' and registry.get(str(n),{}).get('concession')=='Limburg':
-        b.update(registry[str(n)]); b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
-result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
+    if n not in buses and n not in observed and eligible(b) and valid_position(b):
+        b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
+diagnostics['retained']=sum(n not in observed for n in buses)
+result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
