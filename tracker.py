@@ -24,7 +24,10 @@ while time.monotonic()<end:
         for e in root.iter():
             f={c.tag.split('}')[-1].lower():c.text for c in e if c.text is not None}
             if not f.get('vehiclenumber','').isdigit(): continue
-            n=int(f['vehiclenumber']); b=buses.setdefault(n,{}); b.update(f); b.update(vehicle=n,updated=now())
+            n=int(f['vehiclenumber']); b=buses.setdefault(n,{})
+            identity=('operatingday','lineplanningnumber','journeynumber','reinforcementnumber')
+            if any(k in f and k in b and f[k]!=b[k] for k in identity): b.clear()
+            b.update(f); b.update(vehicle=n,updated=now())
             code=b.get('lineplanningnumber',''); info=lines.get(code,{})
             b['line']=info.get('line'); b['destination']=info.get('destinations',{}).get(str(b.get('journeynumber','')))
     except Exception as exc:
@@ -52,6 +55,13 @@ def enrich(b):
             elif isinstance(obj,list):
                 for v in obj: yield from walk(v)
         rows=list(walk(data))
+        def same_day(row):
+            value=str(row.get('OperatingDay') or row.get('OperatingDate') or '')[:10].replace('-','')
+            return not value or value==day
+        rows=[r for r in rows if same_day(r) and str(r.get('ReinforcementNumber',b.get('reinforcementnumber','0')))==str(b.get('reinforcementnumber','0'))]
+        modes={str(r.get('TransportType') or r.get('TransportMode') or '').upper() for r in rows}
+        if modes & {'TRAIN','RAIL','TREIN'}: b['transport']='train'; return
+        if modes & {'BUS','COACH'}: b['transport']='bus'
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
@@ -60,7 +70,18 @@ def enrich(b):
             try: return int(r['sequence'])
             except (TypeError,ValueError): return 99999
         if stops:
-            b['stops']=sorted({(str(r['code']),str(r['sequence'])):r for r in stops}.values(),key=seq)
+            def clock(r):
+                value=str(r.get('arrival') or r.get('departure') or '')
+                try:
+                    if 'T' in value: return datetime.fromisoformat(value.replace('Z','+00:00')).timestamp()
+                    h,m,*rest=value.split(':'); return int(h)*3600+int(m)*60
+                except (ValueError,TypeError): return float('inf')
+            unique={ (r['code'],str(r['sequence']),r['arrival'],r['departure']):r for r in stops }
+            ordered=sorted(unique.values(),key=lambda r:(clock(r),seq(r)))
+            # Sequence is authoritative only when it is unique and consistent with time.
+            byseq=sorted(ordered,key=seq)
+            if all(seq(r)!=99999 for r in byseq) and len({seq(r) for r in byseq})==len(byseq) and all(clock(a)<=clock(c) for a,c in zip(byseq,byseq[1:])): ordered=byseq
+            b['stops']=ordered
         for row in rows:
             if str(row.get('UserStopCode',''))==str(b.get('userstopcode','')):
                 b['stopName']=row.get('StopPointName') or row.get('TimingPointName')
@@ -71,12 +92,13 @@ def enrich(b):
     except Exception as exc:
         print('Ritkoppeling niet beschikbaar:',key,str(exc),flush=True)
 
-# Beperk verzoeken per meting; geef Yutongs voorrang.
-selected=sorted(buses.values(),key=lambda b:not 4421<=b['vehicle']<=4471)[:20]
-with ThreadPoolExecutor(max_workers=4) as pool:
+# Verrijk alle voertuigen; geef Yutongs voorrang.
+selected=sorted(buses.values(),key=lambda b:not 4421<=b['vehicle']<=4471)
+with ThreadPoolExecutor(max_workers=8) as pool:
     list(pool.map(enrich,selected))
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
+buses={n:b for n,b in buses.items() if b.get('transport')!='train'}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
     for r in b.get('stops',[]):
