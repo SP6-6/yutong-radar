@@ -1,0 +1,3 @@
+BusRadar Limburg 4.3
+Upload index.html, tracker.py, vehicles.json en icon.png naar de hoofdmap van GitHub. Bestaande workflow behouden. Start de workflow handmatig.
+Foto: wagen 9601, Jan Oosterhuis, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Arriva_9601-III.jpg . Extern geladen; overige wagens zonder foto. Wagenpark overgenomen uit 4.2, niet opnieuw geverifieerd.

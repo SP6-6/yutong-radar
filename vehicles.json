@@ -1,0 +1,2538 @@
+{
+  "3016": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3017": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3018": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3020": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9601": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9602": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9603": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9604": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9605": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9606": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9607": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9609": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9610": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9611": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9612": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9613": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9614": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9615": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9616": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9617": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9618": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9619": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9620": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9621": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9622": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9623": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9624": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9625": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9626": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9627": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9628": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3031": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-180 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3032": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-180 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3033": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-180 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3034": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-180 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3041": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-181 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "3042": {
+    "transport": "bus",
+    "model": "VDL Citea SLFA-181 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "4421": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4422": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4423": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4424": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4425": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4426": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4427": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4428": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4429": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4430": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4431": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4432": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4433": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4434": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4435": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4436": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4437": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4438": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4439": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4440": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4441": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4442": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4443": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4444": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4445": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4446": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4447": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4448": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4449": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4450": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4451": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4452": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4453": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4454": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4455": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4456": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4457": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4458": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4459": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4460": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4461": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4462": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4463": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4464": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4465": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4466": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4467": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "4468": {
+    "transport": "bus",
+    "model": "Yutong U12 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Yutong_U12",
+    "fuel": "Elektrisch",
+    "year": 2026
+  },
+  "6543": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6544": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6545": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6547": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6548": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6549": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6561": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6562": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6563": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6564": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6565": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6566": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6567": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6568": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6569": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6570": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6571": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6572": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6573": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6574": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6575": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6576": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6583": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6584": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6722": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6723": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6581": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1126": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1127": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1128": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1129": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1130": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1196": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1197": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1198": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1199": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "21": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "22": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1146": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1147": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1148": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1149": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1150": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1151": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1152": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6621": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6622": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6623": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6624": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6625": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6626": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6627": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6628": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6629": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "6630": {
+    "transport": "bus",
+    "model": "Mercedes-Benz eSprinter",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "7229": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7230": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7401": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7402": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7403": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7404": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7405": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7406": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7407": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7408": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7409": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7410": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7411": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7412": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7413": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7414": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7415": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7416": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7417": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7418": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7419": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7420": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7421": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7422": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7423": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7424": {
+    "transport": "bus",
+    "model": "Volvo 8900 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "7297": {
+    "transport": "bus",
+    "model": "Volvo 8700 LE",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8225": {
+    "transport": "bus",
+    "model": "VDL Berkhof Ambassador",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8241": {
+    "transport": "bus",
+    "model": "VDL Berkhof Ambassador",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8716": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9001": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9002": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9003": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9004": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9005": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9006": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9007": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9008": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9009": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9010": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9011": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9012": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9013": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9014": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9015": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9016": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9018": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9019": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9020": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9021": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9022": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9023": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9024": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9025": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9026": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9027": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9028": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9029": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9030": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9031": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9032": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9034": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9035": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9036": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9037": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9038": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9039": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9040": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9041": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9042": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9043": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9044": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9045": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9046": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9047": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9048": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9049": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9050": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9051": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9052": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9053": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9054": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9055": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9056": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9057": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9058": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9059": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9060": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9061": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9062": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9063": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9064": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9065": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9066": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9067": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9068": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9069": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9070": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9071": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9072": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9073": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9094": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9095": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9096": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9097": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9098": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9099": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8737": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8744": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "8748": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "540": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "541": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "542": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "543": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1118": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1119": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1120": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1121": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1122": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1123": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1124": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1125": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "54": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "55": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1140": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1141": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1142": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1143": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1144": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1145": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "5093": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9102": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9103": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9159": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9160": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9161": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9162": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9163": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9164": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9165": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9166": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9167": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9168": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9169": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9170": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9171": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9172": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9173": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9174": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9175": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9176": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9177": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9178": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "56": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9301": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9302": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9303": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9308": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9309": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9313": {
+    "transport": "bus",
+    "model": "VDL Citea SLF-120",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "9651": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9652": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9653": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9654": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9655": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9656": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9657": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9658": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9659": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9660": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9661": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9662": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-99 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9701": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9702": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9703": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9704": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9705": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9707": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9708": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9709": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9710": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9712": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9713": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9714": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9715": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9716": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9717": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9718": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9719": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9720": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9721": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9722": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9723": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9724": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9725": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9726": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9727": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9728": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9729": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9730": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9731": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9732": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9733": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9734": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9735": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9736": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9737": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9738": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9739": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9740": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9741": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9742": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9743": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9744": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9745": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9746": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9747": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9748": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9749": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9750": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9751": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9752": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9753": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9754": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "9755": {
+    "transport": "bus",
+    "model": "VDL Citea LLE-115 Electric",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)",
+    "fuel": "Elektrisch"
+  },
+  "269": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter City",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "1807": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Sprinter City",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "447": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "448": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "449": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "534": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Integro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "535": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Integro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "536": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Integro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "537": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Integro",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "538": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Integro L",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "581": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro LE Ü",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "582": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro LE Ü",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "583": {
+    "transport": "bus",
+    "model": "Mercedes-Benz Citaro LE Ü",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6428": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6429": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6430": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6431": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6432": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "6433": {
+    "transport": "bus",
+    "model": "VDL MidCity",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "19": {
+    "transport": "bus",
+    "model": "VDL Futura",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "20": {
+    "transport": "bus",
+    "model": "VDL Futura",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "5094": {
+    "transport": "bus",
+    "model": "Iveco Evadys",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  },
+  "5095": {
+    "transport": "bus",
+    "model": "Iveco Evadys",
+    "concession": "Limburg",
+    "source": "https://wiki.ovinnederland.nl/wiki/Concessie_Limburg_(2017-2031)"
+  }
+}

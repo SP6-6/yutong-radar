@@ -63,6 +63,9 @@ def enrich(b):
         modes={str(r.get('TransportType') or r.get('TransportMode') or '').upper() for r in rows}
         if modes & {'TRAIN','RAIL','TREIN','TRAM','METRO','TRAIN'}: b['transport']='train'; return
         if modes & {'BUS','COACH'}: b['transport']='bus'
+        concessions={str(r.get('ConcessionName') or r.get('ConcessionCode') or '').strip().lower() for r in rows} - {''}
+        if concessions == {'limburg'}: b['concession']='Limburg'; b['concessionBasis']='rit'
+        elif concessions: b['concession']='Onbekend'; b['concessionBasis']='afwijkende ritconcessie'
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
@@ -123,10 +126,11 @@ for n,b in buses.items():
     if b['transport']=='unknown' and info.get('transport')=='bus' and info.get('source'): b['transport']='bus'
     if info.get('transport')=='train' and info.get('source'): b['transport']='train'
     if info.get('source'):
-        for k in ('model','year','registration','fuel','photo','photoSource','photoLicense','source'):
-            if info.get(k): b[k]=info[k]
+        for k in ('model','year','registration','fuel','photo','photoSource','photoLicense','photoAuthor','photoExample','concession','source'):
+            if info.get(k) and (k!='concession' or not b.get('concession')): b[k]=info[k]
+        if b.get('concession') and not b.get('concessionBasis'): b['concessionBasis']='wagenpark'
 observed=set(buses)
-buses={n:b for n,b in buses.items() if b.get('transport')=='bus'}
+buses={n:b for n,b in buses.items() if b.get('transport')=='bus' and b.get('concession')=='Limburg'}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
     for r in b.get('stops',[]):
@@ -139,6 +143,7 @@ for n,b in buses.items():
     entry['last']=b['updated']; entry['latest']=b
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
 for n,b in previous.items():
-    if n not in buses and n not in observed: buses[n]=b
+    if n not in buses and n not in observed and b.get('concession')=='Limburg' and registry.get(str(n),{}).get('concession')=='Limburg':
+        b.update(registry[str(n)]); b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
 result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
