@@ -9,90 +9,152 @@
 <title>Yutong Radar Limburg</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: #101827;
-  color: white;
-  font-family: -apple-system, sans-serif;
-}
-header { padding: 20px; }
-h1 { margin: 0; color: #4ade80; }
-p { color: #94a3b8; }
-.stats {
-  display: flex;
-  gap: 12px;
-  padding: 0 16px 16px;
-}
-.card {
-  flex: 1;
-  background: #1e293b;
-  padding: 16px;
-  border-radius: 16px;
-}
-.number {
-  font-size: 30px;
-  color: #4ade80;
-}
-#map { height: 45vh; }
-section { padding: 16px; }
-.line {
-  background: #1e293b;
-  padding: 16px;
-  margin-bottom: 10px;
-  border-radius: 12px;
-}
-.badge {
-  background: #166534;
-  padding: 8px;
-  border-radius: 8px;
-  margin-right: 10px;
-}
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:-apple-system,sans-serif}
+header,section{padding:16px}
+h1{color:#4ade80;margin:0}
+p{color:#94a3b8}
+.stats{display:flex;gap:12px;padding:16px}
+.card{flex:1;background:#1e293b;padding:16px;border-radius:16px}
+.number{font-size:32px;color:#4ade80}
+#map{height:45vh}
+.bus{background:#1e293b;padding:16px;margin-bottom:10px;border-radius:12px}
+button{background:#166534;color:white;border:0;padding:12px;border-radius:10px}
 </style>
 </head>
 <body>
+
 <header>
 <h1>🚌 Yutong Radar</h1>
 <p>Arriva Limburg</p>
+<button onclick="update()">↻ Vernieuwen</button>
 </header>
 
 <div class="stats">
 <div class="card">
 Actieve Yutongs
-<div class="number">—</div>
+<div class="number" id="count">—</div>
 </div>
 <div class="card">
 Dataverbinding
-<p>Niet verbonden</p>
+<p id="status">Laden...</p>
 </div>
 </div>
 
 <div id="map"></div>
 
 <section>
-<h2>⭐ Favoriete lijnen</h2>
-<div class="line">
-<span class="badge">43</span>
-Heerlen – Vaals
-</div>
-<div class="line">
-<span class="badge">47</span>
-Heerlen – Gulpen
-</div>
-<h2>Gesignaleerde Yutongs</h2>
-<p>Wachten op live dataverbinding.</p>
+<h2>⭐ Lijn 43 en 47</h2>
+<div id="favorites">Laden...</div>
+<h2>Alle gesignaleerde Yutongs</h2>
+<div id="buses">Laden...</div>
+<p id="updated"></p>
+<p id="messages"></p>
 </section>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script>
+
 <script>
-const map = L.map('map').setView([50.85, 5.96], 11);
+const map = L.map('map').setView([50.85,5.96],11);
+
 L.tileLayer(
-  'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-  {
-    attribution: '&copy; OpenStreetMap contributors',
-    maxZoom: 19
-  }
+'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+{attribution:'© OpenStreetMap contributors',maxZoom:19}
 ).addTo(map);
+
+const markers = L.layerGroup().addTo(map);
+
+proj4.defs("EPSG:28992",
+"+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.4171,50.3319,465.5524,-0.398957,0.343988,-1.8774,4.0725 +units=m +no_defs");
+
+function addBus(container,b){
+ const item=document.createElement("div");
+ item.className="bus";
+ item.textContent="🚌 Wagen "+b.vehicle+
+ " • Lijncode "+(b.lineplanningnumber||"onbekend");
+ container.appendChild(item);
+}
+
+async function update(){
+ try{
+  const response=await fetch(
+   "./buses.json?t="+Date.now(),
+   {cache:"no-store"}
+  );
+  if(!response.ok)throw Error("Geen gegevens");
+  const data=await response.json();
+
+  const age=Date.now()-Date.parse(data.updated);
+  const fresh=age<15*60*1000;
+
+  document.getElementById("count").textContent=
+   fresh&&data.connected?data.count:"—";
+
+  document.getElementById("status").textContent=
+   !fresh?"Gegevens verouderd":
+   data.connected?"🟢 Verbonden":"⚪ Geen berichten";
+
+  document.getElementById("updated").textContent=
+   "Laatste update: "+
+   new Date(data.updated).toLocaleString("nl-NL");
+
+  document.getElementById("messages").textContent=
+   "Ontvangen Arriva-berichten: "+data.messages;
+
+  markers.clearLayers();
+
+  const list=document.getElementById("buses");
+  const fav=document.getElementById("favorites");
+  list.replaceChildren();
+  fav.replaceChildren();
+
+  const buses=fresh&&data.connected?data.buses:[];
+
+  for(const b of buses){
+   addBus(list,b);
+
+   if(["43","47"].includes(String(b.lineplanningnumber))){
+    addBus(fav,b);
+   }
+
+   const x=Number(b.rd_x);
+   const y=Number(b.rd_y);
+
+   if(x>0&&y>0){
+    const [lon,lat]=proj4(
+     "EPSG:28992","EPSG:4326",[x,y]
+    );
+    if(lat>50&&lat<54&&lon>3&&lon<8){
+     const label=document.createElement("span");
+     label.textContent="Yutong "+b.vehicle+
+      " | Lijncode "+(b.lineplanningnumber||"?");
+     L.marker([lat,lon]).addTo(markers)
+      .bindPopup(label);
+    }
+   }
+  }
+
+  if(!list.children.length)
+   list.textContent="Geen Yutongs in de actuele meting.";
+
+  if(!fav.children.length)
+   fav.textContent="Geen overeenkomende voertuigen gevonden.";
+
+ }catch(error){
+  markers.clearLayers();
+  document.getElementById("count").textContent="—";
+  document.getElementById("status").textContent=
+   "🔴 Verbindingsfout";
+  document.getElementById("buses").textContent=
+   "Gegevens niet beschikbaar.";
+  document.getElementById("favorites").textContent=
+   "Gegevens niet beschikbaar.";
+ }
+}
+
+update();
+setInterval(update,30000);
 </script>
 </body>
 </html>
