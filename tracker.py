@@ -1,87 +1,35 @@
+import gzip,json,time,os,zmq,xml.etree.ElementTree as ET
+from datetime import datetime,timezone
+from pathlib import Path
 
-import zmq
-import gzip
-import json
-import time
-import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-
-context = zmq.Context()
-socket = context.socket(zmq.SUB)
-socket.setsockopt(zmq.LINGER, 0)
-socket.setsockopt_string(zmq.SUBSCRIBE, "/ARR/KV6")
-socket.connect(
-    "tcp://pubsub.besteffort.ndovloket.nl:7658"
-)
-
-buses = {}
-messages = 0
-errors = 0
-end = time.monotonic() + 120
-
-print("Luisteren naar Arriva...", flush=True)
-
-while time.monotonic() < end:
-    if not socket.poll(1000):
-        continue
-
+def now(): return datetime.now(timezone.utc).isoformat()
+def load(path,default):
+    try: return json.loads(Path(path).read_text())
+    except (OSError,ValueError): return default
+old=load('buses.json',{})
+fleet=old.get('fleet',{})
+lines=load('lines.json',{})
+buses={}; messages=errors=0
+ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
+s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
+end=time.monotonic()+120
+while time.monotonic()<end:
+    if not s.poll(1000): continue
     try:
-        data = socket.recv_multipart()[-1]
-
-        if data.startswith(b"\x1f\x8b"):
-            data = gzip.decompress(data)
-
-        root = ET.fromstring(data)
-        messages += 1
-
-        for element in root.iter():
-            fields = {
-                c.tag.split("}")[-1].lower(): c.text
-                for c in element
-            }
-
-            number = fields.get("vehiclenumber")
-
-            if not number or not number.isdigit():
-                continue
-
-            number = int(number)
-
-            if number > 0:
-                bus = buses.setdefault(number, {})
-                bus.update({
-                    k: v for k, v in fields.items()
-                    if v is not None
-                })
-                bus["vehicle"] = number
-                bus["updated"] = datetime.now(
-                    timezone.utc
-                ).isoformat()
-
-                print(
-                    "Yutong gevonden:", number,
-                    fields.get("lineplanningnumber"),
-                    flush=True
-                )
-
-    except Exception as error:
-        errors += 1
-        print(str(error), flush=True)
-
-result = {
-    "updated": datetime.now(timezone.utc).isoformat(),
-    "messages": messages,
-    "errors": errors,
-    "connected": messages > 0,
-    "count": len(buses),
-    "buses": list(buses.values())
-}
-
-with open("buses.json", "w") as file:
-    json.dump(result, file, indent=2)
-
-socket.close()
-context.term()
-
-print("Ontvangen berichten:", messages)
-print("Gevonden Yutongs:", len(buses))
+        raw=s.recv_multipart()[-1]; root=ET.fromstring(gzip.decompress(raw) if raw.startswith(b'\x1f\x8b') else raw); messages+=1
+        for e in root.iter():
+            f={c.tag.split('}')[-1].lower():c.text for c in e if c.text is not None}
+            if not f.get('vehiclenumber','').isdigit(): continue
+            n=int(f['vehiclenumber']); b=buses.setdefault(n,{}); b.update(f); b.update(vehicle=n,updated=now())
+            code=b.get('lineplanningnumber',''); info=lines.get(code,{})
+            b['line']=info.get('line'); b['destination']=info.get('destinations',{}).get(str(b.get('journeynumber','')))
+    except Exception as exc:
+        errors+=1; print(exc,flush=True)
+s.close(); ctx.term()
+for n,b in buses.items():
+    if not 4421<=n<=4471: continue
+    entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
+    entry['last']=b['updated']; entry['latest']=b
+    history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality')}); entry['history']=history[-200:]
+result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'buses':list(buses.values()),'fleet':fleet}
+Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
