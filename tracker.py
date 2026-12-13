@@ -1,4 +1,4 @@
-import gzip,json,time,os,zmq,xml.etree.ElementTree as ET
+import gzip,json,time,os,zmq,csv,io,zipfile,xml.etree.ElementTree as ET
 from urllib.request import Request,urlopen
 from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
@@ -43,12 +43,12 @@ s.close(); ctx.term()
 
 def stop_position(row):
     # Only explicit stop coordinates; never substitute vehicle coordinates.
-    for xkey,ykey in [('StopPointRdX','StopPointRdY'),('TimingPointRdX','TimingPointRdY'),('StopPointX','StopPointY')]:
+    for xkey,ykey in [('StopPointRdX','StopPointRdY'),('TimingPointRdX','TimingPointRdY'),('StopPointX','StopPointY'),('RD_X','RD_Y'),('RdX','RdY')]:
         try:
             x,y=float(row[xkey]),float(row[ykey])
             if 0<x<350000 and 200000<y<650000: return {'rd-x':x,'rd-y':y}
         except (KeyError,ValueError,TypeError): pass
-    for latkey,lonkey in [('StopPointLatitude','StopPointLongitude'),('TimingPointLatitude','TimingPointLongitude')]:
+    for latkey,lonkey in [('StopPointLatitude','StopPointLongitude'),('TimingPointLatitude','TimingPointLongitude'),('Latitude','Longitude')]:
         try:
             lat,lon=float(row[latkey]),float(row[lonkey])
             if 49<lat<54 and 2<lon<9: return {'lat':lat,'lon':lon}
@@ -89,7 +89,7 @@ def enrich(b):
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
-                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime'),'expectedDeparture':row.get('ExpectedDepartureTime'),**stop_position(row)})
+                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime') or row.get('ExpectedArrival'),'expectedDeparture':row.get('ExpectedDepartureTime') or row.get('ExpectedDeparture'),**stop_position(row)})
         def seq(r):
             try: return int(r['sequence'])
             except (TypeError,ValueError): return 99999
@@ -137,6 +137,41 @@ with ThreadPoolExecutor(max_workers=16) as pool:
     list(pool.map(enrich,selected))
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
+
+def load_stop_coordinates():
+    cached=old.get('stopCoordinates',{})
+    needed={r['code'] for b in buses.values() for r in b.get('stops',[]) if not stop_position_from_record(r)}
+    missing=needed-set(cached)
+    if not missing: return cached
+    try:
+        req=Request('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',headers={'User-Agent':'BusRadarLimburg/4.6.1'})
+        with urlopen(req,timeout=20) as response:
+            raw=response.read(150_000_001)
+        if len(raw)>150_000_000: raise ValueError('GTFS te groot')
+        candidates={}
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            with z.open('stops.txt') as f:
+                for r in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
+                    keys={r.get('stop_id',''),r.get('stop_code','')}&missing
+                    if not keys: continue
+                    try: lat,lon=float(r['stop_lat']),float(r['stop_lon'])
+                    except (KeyError,ValueError,TypeError): continue
+                    if not (49<lat<54 and 2<lon<9): continue
+                    for k in keys: candidates.setdefault(k,set()).add((lat,lon))
+        for k,pts in candidates.items():
+            if len(pts)==1:
+                lat,lon=next(iter(pts)); cached[k]={'lat':lat,'lon':lon,'positionSource':'GTFS OVapi'}
+    except Exception as exc: print('GTFS halteposities niet beschikbaar:',exc,flush=True)
+    return cached
+
+def stop_position_from_record(r):
+    return ('lat' in r and 'lon' in r) or ('rd-x' in r and 'rd-y' in r)
+
+stop_coordinates=load_stop_coordinates()
+for b in buses.values():
+    for r in b.get('stops',[]):
+        if not stop_position_from_record(r): r.update(stop_coordinates.get(r['code'],{}))
+
 # Unknown transport is not silently classified as a bus.
 for b in buses.values():
     if b.get('transport') not in ('bus','train'):
@@ -177,5 +212,5 @@ for n,b in previous.items():
     if n not in buses and n not in observed and eligible(b) and valid_position(b):
         b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
 diagnostics['retained']=sum(n not in observed for n in buses)
-result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
+result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names,'stopCoordinates':stop_coordinates}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
