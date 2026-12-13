@@ -13,6 +13,7 @@ def load(path,default):
 old=load('buses.json',{})
 fleet=old.get('fleet',{})
 lines=load('lines.json',{})
+registry=load('vehicles.json',{})
 buses={}; messages=errors=0
 ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
 s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
@@ -42,7 +43,7 @@ def enrich(b):
     if not (len(day)==8 and day.isdigit() and code and journey): return
     key='_'.join(('ARR',day,code,journey,b.get('reinforcementnumber','0')))
     try:
-        req=Request('http://v0.ovapi.nl/journey/'+quote(key,safe=''),headers={'User-Agent':'YutongRadar/3 (github.com/SP6-6/yutong-radar)','Accept-Encoding':'gzip'})
+        req=Request('http://v0.ovapi.nl/journey/'+quote(key,safe=''),headers={'User-Agent':'BusRadarLimburg/4 (github.com/SP6-6/yutong-radar)','Accept-Encoding':'gzip'})
         with urlopen(req,timeout=4) as response:
             raw=response.read(2000000)
             if response.headers.get('Content-Encoding')=='gzip': raw=gzip.decompress(raw)
@@ -103,7 +104,14 @@ for b in buses.values():
     if b.get('transport') not in ('bus','train'):
         mode=str(b.get('transporttype') or b.get('transportmode') or '').upper()
         b['transport']='train' if mode in ('TRAIN','RAIL','TREIN','TRAM','METRO') else 'bus' if mode in ('BUS','COACH') else 'unknown'
-buses={n:b for n,b in buses.items() if b.get('transport')!='train'}
+for n,b in buses.items():
+    info=registry.get(str(n),{})
+    if b['transport']=='unknown' and info.get('transport')=='bus' and info.get('source'): b['transport']='bus'
+    if info.get('transport')=='train' and info.get('source'): b['transport']='train'
+    if info.get('source'):
+        for k in ('model','year','registration','fuel','photo','photoSource','photoLicense','source'):
+            if info.get(k): b[k]=info[k]
+buses={n:b for n,b in buses.items() if b.get('transport')=='bus'}
 stop_names=old.get('stopNames',{})
 for b in buses.values():
     for r in b.get('stops',[]):
@@ -112,7 +120,6 @@ for b in buses.values():
 for b in buses.values():
     if not b.get('stopName'): b['stopName']=stop_names.get(str(b.get('userstopcode','')))
 for n,b in buses.items():
-    if not 4421<=n<=4471: continue
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
     entry['last']=b['updated']; entry['latest']=b
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
