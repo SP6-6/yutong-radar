@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "BusRadar Limburg",
+  "short_name": "BusRadar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e5e9df",
+  "theme_color": "#e5e9df",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
