@@ -31,7 +31,7 @@ while time.monotonic()<end:
 s.close(); ctx.term()
 
 def enrich(b):
-    if b.get('line') and b.get('destination'): return
+    # Request journey details even when a manual line mapping exists.
     day=b.get('operatingday','').replace('-','')
     code=b.get('lineplanningnumber','')
     journey=b.get('journeynumber','')
@@ -50,7 +50,17 @@ def enrich(b):
                 for v in obj.values(): yield from walk(v)
             elif isinstance(obj,list):
                 for v in obj: yield from walk(v)
-        for row in walk(data):
+        rows=list(walk(data))
+        stops=[]
+        for row in rows:
+            if row.get('StopPointName') and row.get('UserStopCode'):
+                stops.append({'code':str(row['UserStopCode']),'name':row['StopPointName'],'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime')})
+        def seq(r):
+            try: return int(r['sequence'])
+            except (TypeError,ValueError): return 99999
+        if stops:
+            b['stops']=sorted(stops,key=seq)
+        for row in rows:
             if row.get('LinePublicNumber'): b['line']=str(row['LinePublicNumber'])
             if row.get('DestinationName50'): b['destination']=row['DestinationName50']
             elif row.get('DestinationName16'): b['destination']=row['DestinationName16']
@@ -68,6 +78,6 @@ for n,b in buses.items():
     if not 4421<=n<=4471: continue
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
     entry['last']=b['updated']; entry['latest']=b
-    history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality')}); entry['history']=history[-200:]
+    history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
 result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'buses':list(buses.values()),'fleet':fleet}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
