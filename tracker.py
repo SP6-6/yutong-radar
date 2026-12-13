@@ -3,6 +3,7 @@ from urllib.request import Request,urlopen
 from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 def now(): return datetime.now(timezone.utc).isoformat()
@@ -53,18 +54,20 @@ def enrich(b):
         rows=list(walk(data))
         stops=[]
         for row in rows:
-            if row.get('StopPointName') and row.get('UserStopCode'):
-                stops.append({'code':str(row['UserStopCode']),'name':row['StopPointName'],'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime')})
+            if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
+                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime'),'expectedDeparture':row.get('ExpectedDepartureTime')})
         def seq(r):
             try: return int(r['sequence'])
             except (TypeError,ValueError): return 99999
         if stops:
-            b['stops']=sorted(stops,key=seq)
+            b['stops']=sorted({(str(r['code']),str(r['sequence'])):r for r in stops}.values(),key=seq)
         for row in rows:
+            if str(row.get('UserStopCode',''))==str(b.get('userstopcode','')):
+                b['stopName']=row.get('StopPointName') or row.get('TimingPointName')
             if row.get('LinePublicNumber'): b['line']=str(row['LinePublicNumber'])
             if row.get('DestinationName50'): b['destination']=row['DestinationName50']
             elif row.get('DestinationName16'): b['destination']=row['DestinationName16']
-            if b.get('line') and b.get('destination'): break
+
     except Exception as exc:
         print('Ritkoppeling niet beschikbaar:',key,str(exc),flush=True)
 
@@ -74,10 +77,17 @@ with ThreadPoolExecutor(max_workers=4) as pool:
     list(pool.map(enrich,selected))
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
+stop_names=old.get('stopNames',{})
+for b in buses.values():
+    for r in b.get('stops',[]):
+        if r.get('name') and not str(r['name']).isdigit(): stop_names[r['code']]=r['name']
+    if b.get('stopName'): stop_names[str(b.get('userstopcode',''))]=b['stopName']
+for b in buses.values():
+    if not b.get('stopName'): b['stopName']=stop_names.get(str(b.get('userstopcode','')))
 for n,b in buses.items():
     if not 4421<=n<=4471: continue
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
     entry['last']=b['updated']; entry['latest']=b
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
-result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'buses':list(buses.values()),'fleet':fleet}
+result={'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
