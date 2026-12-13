@@ -41,6 +41,20 @@ while time.monotonic()<end:
         errors+=1; print(exc,flush=True)
 s.close(); ctx.term()
 
+def stop_position(row):
+    # Only explicit stop coordinates; never substitute vehicle coordinates.
+    for xkey,ykey in [('StopPointRdX','StopPointRdY'),('TimingPointRdX','TimingPointRdY'),('StopPointX','StopPointY')]:
+        try:
+            x,y=float(row[xkey]),float(row[ykey])
+            if 0<x<350000 and 200000<y<650000: return {'rd-x':x,'rd-y':y}
+        except (KeyError,ValueError,TypeError): pass
+    for latkey,lonkey in [('StopPointLatitude','StopPointLongitude'),('TimingPointLatitude','TimingPointLongitude')]:
+        try:
+            lat,lon=float(row[latkey]),float(row[lonkey])
+            if 49<lat<54 and 2<lon<9: return {'lat':lat,'lon':lon}
+        except (KeyError,ValueError,TypeError): pass
+    return {}
+
 def enrich(b):
     # Request journey details even when a manual line mapping exists.
     day=b.get('operatingday','').replace('-','')
@@ -75,7 +89,7 @@ def enrich(b):
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
-                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime'),'expectedDeparture':row.get('ExpectedDepartureTime')})
+                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime'),'expectedDeparture':row.get('ExpectedDepartureTime'),**stop_position(row)})
         def seq(r):
             try: return int(r['sequence'])
             except (TypeError,ValueError): return 99999
@@ -92,6 +106,7 @@ def enrich(b):
             byseq=sorted(ordered,key=seq)
             if all(seq(r)!=99999 for r in byseq) and len({seq(r) for r in byseq})==len(byseq) and all(clock(a)<=clock(c) for a,c in zip(byseq,byseq[1:])): ordered=byseq
             b['stops']=ordered
+            b['predictionsUpdated']=now()
         for row in rows:
             if str(row.get('UserStopCode',''))==str(b.get('userstopcode','')):
                 b['stopName']=row.get('StopPointName') or row.get('TimingPointName')
