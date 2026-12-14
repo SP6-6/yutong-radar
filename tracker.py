@@ -1,4 +1,4 @@
-import gzip,json,time,os,zmq,csv,io,zipfile,xml.etree.ElementTree as ET
+import gzip,json,time,os,zmq,csv,io,zipfile,re,unicodedata,xml.etree.ElementTree as ET
 from urllib.request import Request,urlopen
 from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
@@ -140,7 +140,7 @@ for n,b in buses.items():
         for k in ('line','destination','transport','concession','concessionBasis'):
             if p.get(k) and not b.get(k): b[k]=p[k]
         if p.get('stops'):
-            b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in p['stops']]
+            b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in p['stops'] if not str(r.get('code','')).startswith('gtfs:')]
 # Refresh journey details, including predictions, for newly observed vehicles.
 selected=sorted(buses.values(),key=lambda b:not 4421<=b['vehicle']<=4471)
 with ThreadPoolExecutor(max_workers=16) as pool:
@@ -148,11 +148,85 @@ with ThreadPoolExecutor(max_workers=16) as pool:
 print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values()),flush=True)
 
 
+def match_gtfs(z):
+    # Match the published service date, public line, ordered stop names and scheduled times.
+    def rows(name):
+        with z.open(name) as f:
+            yield from csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig'))
+    def norm(v):
+        return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',str(v or '')).lower())
+    def minute(v):
+        try:
+            v=str(v).split('T')[-1]; h,m=v.split(':')[:2]; return (int(h)*60+int(m))%1440
+        except (ValueError,TypeError): return None
+    def names(a,b):
+        a,b=norm(a),norm(b)
+        return bool(a and b and (a==b or (min(len(a),len(b))>=7 and (a.endswith(b) or b.endswith(a)))))
+    targets=[b for b in buses.values() if b.get('line') and len(b.get('stops',[]))>=3]
+    if not targets: return
+    agencies={r['agency_id'] for r in rows('agency.txt') if 'arriva' in r.get('agency_name','').lower()}
+    routes={r['route_id']:r['route_short_name'] for r in rows('routes.txt') if r.get('agency_id') in agencies and r.get('route_type')=='3'}
+    dates={str(b.get('operatingday','')).replace('-','') for b in targets}
+    active={d:set() for d in dates}
+    if 'calendar.txt' in z.namelist():
+        for r in rows('calendar.txt'):
+            for d in dates:
+                try: weekday=datetime.strptime(d,'%Y%m%d').strftime('%A').lower()
+                except ValueError: continue
+                if r['start_date']<=d<=r['end_date'] and r.get(weekday)=='1': active[d].add(r['service_id'])
+    if 'calendar_dates.txt' in z.namelist():
+        for r in rows('calendar_dates.txt'):
+            if r['date'] in active:
+                if r['exception_type']=='1': active[r['date']].add(r['service_id'])
+                else: active[r['date']].discard(r['service_id'])
+    services=set().union(*active.values()); wanted={str(b['line']) for b in targets}
+    trips={r['trip_id']:r for r in rows('trips.txt') if routes.get(r['route_id']) in wanted and r['service_id'] in services}
+    stoprows={r['stop_id']:r for r in rows('stops.txt')}
+    times={}
+    for r in rows('stop_times.txt'):
+        if r['trip_id'] in trips: times.setdefault(r['trip_id'],[]).append(r)
+    for rr in times.values(): rr.sort(key=lambda r:int(r['stop_sequence']))
+    matched=[]
+    for b in targets:
+        day=str(b.get('operatingday','')).replace('-',''); live=b['stops']; hits=[]
+        for tid,t in trips.items():
+            if routes[t['route_id']]!=str(b['line']) or t['service_id'] not in active.get(day,set()): continue
+            rr=times.get(tid,[]); indices=[]; start=0
+            for st in live:
+                m=minute(st.get('arrival') or st.get('departure'))
+                found=[i for i in range(start,len(rr)) if m is not None and m==minute(rr[i].get('arrival_time') or rr[i].get('departure_time')) and names(st.get('name'),stoprows.get(rr[i]['stop_id'],{}).get('stop_name'))]
+                if len(found)!=1: break
+                indices.append(found[0]); start=found[0]+1
+            if len(indices)==len(live): hits.append((tid,indices))
+        if len(hits)!=1: continue
+        tid,indices=hits[0]; rr=times[tid]; full=[]; mapping=dict(zip(indices,live))
+        for i,r in enumerate(rr):
+            st=stoprows.get(r['stop_id'],{}); item=dict(mapping.get(i,{}))
+            if not item: item={'code':'gtfs:'+r['stop_id'],'name':st.get('stop_name',r['stop_id']),'arrival':r.get('arrival_time'),'departure':r.get('departure_time')}
+            try:
+                lat,lon=float(st['stop_lat']),float(st['stop_lon'])
+                if 49<lat<54 and 2<lon<9: item.update(lat=lat,lon=lon,positionSource='GTFS rit')
+            except (KeyError,ValueError,TypeError): pass
+            full.append(item)
+        b['stops']=full; b['destination']=full[-1]['name']; b['routeSource']='GTFS OVapi'; matched.append((b,trips[tid].get('shape_id')))
+    wanted_shapes={sid for b,sid in matched if sid}; shapes={}
+    if wanted_shapes and 'shapes.txt' in z.namelist():
+        for r in rows('shapes.txt'):
+            if r['shape_id'] in wanted_shapes:
+                try:
+                    lat,lon=float(r['shape_pt_lat']),float(r['shape_pt_lon'])
+                    if 49<lat<54 and 2<lon<9: shapes.setdefault(r['shape_id'],[]).append((int(r['shape_pt_sequence']),lat,lon))
+                except (KeyError,ValueError,TypeError): pass
+    for b,sid in matched:
+        pts=[[lat,lon] for _,lat,lon in sorted(shapes.get(sid,[]))]
+        if len(pts)>1: b['routeShape']=pts
+    print('GTFS ritten gekoppeld:',len(matched),'met traject:',sum(bool(b.get('routeShape')) for b,_ in matched),flush=True)
+
 def load_stop_coordinates():
     cached=old.get('stopCoordinates',{})
     needed={r['code']:r for b in buses.values() for r in b.get('stops',[]) if not stop_position_from_record(r)}
     missing=set(needed)-set(cached)
-    if not missing: return cached
+    if not missing and not any(b.get("stops") for b in buses.values()): return cached
     def variants(code):
         code=str(code or '').strip().upper()
         return {code,code.removeprefix('ARR:'),code.removeprefix('ARR_')} - {''}
@@ -162,10 +236,12 @@ def load_stop_coordinates():
     candidates={}
     for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
         try:
-            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.3'})
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.4'})
             with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
             if len(raw)>250_000_000: raise ValueError('GTFS te groot')
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                try: match_gtfs(z)
+                except Exception as exc: print('GTFS trajectkoppeling:',exc,flush=True)
                 with z.open('stops.txt') as f:
                     for r in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
                         keys=set()
@@ -183,7 +259,7 @@ def load_stop_coordinates():
     # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
     def lookup_stop(k):
         try:
-            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.3'})
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.4'})
             with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
             found=[]
             def walk(o):
