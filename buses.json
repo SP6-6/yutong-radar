@@ -1,225 +1,70 @@
 {
   "diagnostics": {
-    "received": 6,
+    "received": 5,
     "limburg": 0,
-    "unknownConcession": 6,
+    "unknownConcession": 5,
     "otherBus": 0,
     "train": 0,
     "unknownTransport": 0,
     "missingPosition": 0,
-    "retained": 12
+    "retained": 10
   },
-  "updated": "2026-12-14T00:24:07.654051+00:00",
-  "messages": 21,
+  "updated": "2026-12-14T00:28:47.100421+00:00",
+  "messages": 16,
   "errors": 0,
   "connected": true,
-  "count": 18,
-  "observedCount": 6,
-  "confirmedCount": 6,
+  "count": 15,
+  "observedCount": 5,
+  "confirmedCount": 5,
   "buses": [
     {
       "dataownercode": "ARR",
-      "lineplanningnumber": "22702",
+      "lineplanningnumber": "32807",
       "operatingday": "2026-12-13",
-      "journeynumber": "7074",
+      "journeynumber": "3310",
       "reinforcementnumber": "0",
-      "timestamp": "2026-12-14T01:22:08",
-      "source": "VEHICLE",
-      "userstopcode": "63000244",
+      "userstopcode": "57339004",
       "passagesequencenumber": "0",
-      "vehiclenumber": "4765",
-      "rd-x": "148127",
-      "rd-y": "412104",
-      "vehicle": 4765,
-      "updated": "2026-12-14T00:22:08+00:00",
-      "line": "2",
-      "destination": "Empel, Berenklauw",
+      "timestamp": "2026-12-14T01:27:01",
+      "source": "VEHICLE",
+      "vehiclenumber": "1117",
+      "punctuality": "87",
+      "distancesincelastuserstop": "0",
+      "rd-x": "112140",
+      "rd-y": "481541",
+      "vehicle": 1117,
+      "updated": "2026-12-14T00:27:01+00:00",
+      "line": "3",
+      "destination": "Schiphol, P3 Lang Parkeren",
       "transport": "bus",
       "stops": [
         {
-          "code": "63000244",
-          "timingCode": "63000244",
-          "name": "'s-Hertogenbosch, Centraal Station",
+          "code": "57339004",
+          "timingCode": "57339004",
+          "name": "Schiphol, Terminal",
           "sequence": null,
-          "arrival": "2026-12-13T17:20:00",
-          "departure": "2026-12-13T17:20:00",
-          "lat": 51.690022,
-          "lon": 5.29476,
-          "expectedArrival": "2026-12-13T17:40:12",
-          "expectedDeparture": "2026-12-13T17:40:44",
-          "positionSource": "GTFS rit"
+          "arrival": "2026-12-14T01:22:00",
+          "departure": "2026-12-14T01:22:00",
+          "lat": 52.309235,
+          "lon": 4.7614336,
+          "expectedArrival": "2026-12-14T01:21:52",
+          "expectedDeparture": "2026-12-14T01:23:28"
         },
         {
-          "code": "63006030",
-          "timingCode": "63006030",
-          "name": "'s-Hertogenbosch, Orthenseweg",
+          "code": "57339031",
+          "timingCode": "57339030",
+          "name": "Schiphol, P3 Lang Parkeren",
           "sequence": null,
-          "arrival": "2026-12-13T17:24:00",
-          "departure": "2026-12-13T17:24:00",
-          "lat": 51.698352,
-          "lon": 5.304087,
-          "expectedArrival": "2026-12-13T17:44:44",
-          "expectedDeparture": "2026-12-13T17:44:44",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63006500",
-          "timingCode": "63006500",
-          "name": "'s-Hertogenbosch, Orthen",
-          "sequence": null,
-          "arrival": "2026-12-13T17:26:00",
-          "departure": "2026-12-13T17:26:00",
-          "lat": 51.705848,
-          "lon": 5.302728,
-          "expectedArrival": "2026-12-13T17:45:46",
-          "expectedDeparture": "2026-12-13T17:45:46",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63007450",
-          "timingCode": "63007450",
-          "name": "'s-Hertogenbosch, Hambakenweg",
-          "sequence": null,
-          "arrival": "2026-12-13T17:27:00",
-          "departure": "2026-12-13T17:27:00",
-          "lat": 51.712127,
-          "lon": 5.298246,
-          "expectedArrival": "2026-12-13T17:46:43",
-          "expectedDeparture": "2026-12-13T17:46:43",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63007360",
-          "timingCode": "63007360",
-          "name": "'s-Hertogenbosch, Hambakenwetering",
-          "sequence": null,
-          "arrival": "2026-12-13T17:28:00",
-          "departure": "2026-12-13T17:28:00",
-          "lat": 51.715191,
-          "lon": 5.297198,
-          "expectedArrival": "2026-12-13T17:47:07",
-          "expectedDeparture": "2026-12-13T17:47:07",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63015160",
-          "timingCode": "63015160",
-          "name": "'s-Hertogenbosch, Zwartbroekweg",
-          "sequence": null,
-          "arrival": "2026-12-13T17:30:00",
-          "departure": "2026-12-13T17:30:00",
-          "lat": 51.723873,
-          "lon": 5.295458,
-          "expectedArrival": "2026-12-13T17:48:19",
-          "expectedDeparture": "2026-12-13T17:48:19",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63015175",
-          "timingCode": "63015175",
-          "name": "'s-Hertogenbosch, Troelstradreef",
-          "sequence": null,
-          "arrival": "2026-12-13T17:31:00",
-          "departure": "2026-12-13T17:31:00",
-          "lat": 51.725942,
-          "lon": 5.297972,
-          "expectedArrival": "2026-12-13T17:48:43",
-          "expectedDeparture": "2026-12-13T17:48:43",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63015060",
-          "timingCode": "63015060",
-          "name": "'s-Hertogenbosch, Eimeren",
-          "sequence": null,
-          "arrival": "2026-12-13T17:32:00",
-          "departure": "2026-12-13T17:32:00",
-          "lat": 51.725078,
-          "lon": 5.308293,
-          "expectedArrival": "2026-12-13T17:49:45",
-          "expectedDeparture": "2026-12-13T17:49:45",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63012080",
-          "timingCode": "63012080",
-          "name": "'s-Hertogenbosch, Maaspoortweg",
-          "sequence": null,
-          "arrival": "2026-12-13T17:33:00",
-          "departure": "2026-12-13T17:33:00",
-          "lat": 51.723336,
-          "lon": 5.311452,
-          "expectedArrival": "2026-12-13T17:50:07",
-          "expectedDeparture": "2026-12-13T17:50:07",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63147840",
-          "timingCode": "63147840",
-          "name": "'s-Hertogenbosch, Burg. Godschalxstraat",
-          "sequence": null,
-          "arrival": "2026-12-13T17:34:00",
-          "departure": "2026-12-13T17:34:00",
-          "lat": 51.724085,
-          "lon": 5.316299,
-          "expectedArrival": "2026-12-13T17:50:45",
-          "expectedDeparture": "2026-12-13T17:50:45",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63147800",
-          "timingCode": "63147800",
-          "name": "Empel, Klaverstraat",
-          "sequence": null,
-          "arrival": "2026-12-13T17:36:00",
-          "departure": "2026-12-13T17:36:00",
-          "lat": 51.728826,
-          "lon": 5.323789,
-          "expectedArrival": "2026-12-13T17:51:49",
-          "expectedDeparture": "2026-12-13T17:51:49",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63147740",
-          "timingCode": "63147740",
-          "name": "Empel, De Brink",
-          "sequence": null,
-          "arrival": "2026-12-13T17:37:00",
-          "departure": "2026-12-13T17:37:00",
-          "lat": 51.730841,
-          "lon": 5.326841,
-          "expectedArrival": "2026-12-13T17:52:29",
-          "expectedDeparture": "2026-12-13T17:52:29",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63147640",
-          "timingCode": "63147640",
-          "name": "Empel, Fluitenkruid",
-          "sequence": null,
-          "arrival": "2026-12-13T17:38:00",
-          "departure": "2026-12-13T17:38:00",
-          "lat": 51.732991,
-          "lon": 5.330225,
-          "expectedArrival": "2026-12-13T17:53:09",
-          "expectedDeparture": "2026-12-13T17:53:09",
-          "positionSource": "GTFS rit"
-        },
-        {
-          "code": "63147715",
-          "timingCode": "63147715",
-          "name": "Empel, Berenklauw",
-          "sequence": null,
-          "arrival": "2026-12-13T17:39:00",
-          "departure": "2026-12-13T17:39:00",
-          "lat": 51.734478,
-          "lon": 5.3326287,
-          "expectedArrival": "2026-12-13T17:53:37",
-          "expectedDeparture": "2026-12-13T17:53:37"
+          "arrival": "2026-12-14T01:26:00",
+          "departure": "2026-12-14T01:26:00",
+          "lat": 52.32215,
+          "lon": 4.7672653,
+          "expectedArrival": "2026-12-14T01:28:05",
+          "expectedDeparture": "2026-12-14T01:28:05"
         }
       ],
-      "predictionsUpdated": "2026-12-14T00:22:35.545049+00:00",
-      "stopName": "'s-Hertogenbosch, Centraal Station"
+      "predictionsUpdated": "2026-12-14T00:27:27.757895+00:00",
+      "stopName": "Schiphol, Terminal"
     },
     {
       "dataownercode": "ARR",
@@ -227,15 +72,15 @@
       "operatingday": "2026-12-13",
       "journeynumber": "7038",
       "reinforcementnumber": "0",
-      "timestamp": "2026-12-14T01:22:11",
+      "timestamp": "2026-12-14T01:27:14",
       "source": "VEHICLE",
       "userstopcode": "63000242",
       "passagesequencenumber": "0",
       "vehiclenumber": "4529",
-      "rd-x": "148089",
+      "rd-x": "148088",
       "rd-y": "412158",
       "vehicle": 4529,
-      "updated": "2026-12-14T00:22:11+00:00",
+      "updated": "2026-12-14T00:27:14+00:00",
       "line": "158",
       "destination": "Veghel, Busstation",
       "transport": "bus",
@@ -722,7 +567,7 @@
           "expectedDeparture": "2026-12-13T18:36:00"
         }
       ],
-      "predictionsUpdated": "2026-12-14T00:22:35.552113+00:00",
+      "predictionsUpdated": "2026-12-14T00:27:27.764229+00:00",
       "stopName": "'s-Hertogenbosch, Centraal Station",
       "routeSource": "GTFS OVapi",
       "routeShape": [
@@ -4850,19 +4695,223 @@
     },
     {
       "dataownercode": "ARR",
+      "lineplanningnumber": "22702",
+      "operatingday": "2026-12-13",
+      "journeynumber": "7074",
+      "reinforcementnumber": "0",
+      "timestamp": "2026-12-14T01:27:13",
+      "source": "VEHICLE",
+      "userstopcode": "63000244",
+      "passagesequencenumber": "0",
+      "vehiclenumber": "4765",
+      "rd-x": "148128",
+      "rd-y": "412103",
+      "vehicle": 4765,
+      "updated": "2026-12-14T00:27:13+00:00",
+      "line": "2",
+      "destination": "Empel, Berenklauw",
+      "transport": "bus",
+      "stops": [
+        {
+          "code": "63000244",
+          "timingCode": "63000244",
+          "name": "'s-Hertogenbosch, Centraal Station",
+          "sequence": null,
+          "arrival": "2026-12-13T17:20:00",
+          "departure": "2026-12-13T17:20:00",
+          "lat": 51.690022,
+          "lon": 5.29476,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:40:12",
+          "expectedDeparture": "2026-12-13T17:40:44"
+        },
+        {
+          "code": "63006030",
+          "timingCode": "63006030",
+          "name": "'s-Hertogenbosch, Orthenseweg",
+          "sequence": null,
+          "arrival": "2026-12-13T17:24:00",
+          "departure": "2026-12-13T17:24:00",
+          "lat": 51.698352,
+          "lon": 5.304087,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:44:44",
+          "expectedDeparture": "2026-12-13T17:44:44"
+        },
+        {
+          "code": "63006500",
+          "timingCode": "63006500",
+          "name": "'s-Hertogenbosch, Orthen",
+          "sequence": null,
+          "arrival": "2026-12-13T17:26:00",
+          "departure": "2026-12-13T17:26:00",
+          "lat": 51.705848,
+          "lon": 5.302728,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:45:46",
+          "expectedDeparture": "2026-12-13T17:45:46"
+        },
+        {
+          "code": "63007450",
+          "timingCode": "63007450",
+          "name": "'s-Hertogenbosch, Hambakenweg",
+          "sequence": null,
+          "arrival": "2026-12-13T17:27:00",
+          "departure": "2026-12-13T17:27:00",
+          "lat": 51.712127,
+          "lon": 5.298246,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:46:43",
+          "expectedDeparture": "2026-12-13T17:46:43"
+        },
+        {
+          "code": "63007360",
+          "timingCode": "63007360",
+          "name": "'s-Hertogenbosch, Hambakenwetering",
+          "sequence": null,
+          "arrival": "2026-12-13T17:28:00",
+          "departure": "2026-12-13T17:28:00",
+          "lat": 51.715191,
+          "lon": 5.297198,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:47:07",
+          "expectedDeparture": "2026-12-13T17:47:07"
+        },
+        {
+          "code": "63015160",
+          "timingCode": "63015160",
+          "name": "'s-Hertogenbosch, Zwartbroekweg",
+          "sequence": null,
+          "arrival": "2026-12-13T17:30:00",
+          "departure": "2026-12-13T17:30:00",
+          "lat": 51.723873,
+          "lon": 5.295458,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:48:19",
+          "expectedDeparture": "2026-12-13T17:48:19"
+        },
+        {
+          "code": "63015175",
+          "timingCode": "63015175",
+          "name": "'s-Hertogenbosch, Troelstradreef",
+          "sequence": null,
+          "arrival": "2026-12-13T17:31:00",
+          "departure": "2026-12-13T17:31:00",
+          "lat": 51.725942,
+          "lon": 5.297972,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:48:43",
+          "expectedDeparture": "2026-12-13T17:48:43"
+        },
+        {
+          "code": "63015060",
+          "timingCode": "63015060",
+          "name": "'s-Hertogenbosch, Eimeren",
+          "sequence": null,
+          "arrival": "2026-12-13T17:32:00",
+          "departure": "2026-12-13T17:32:00",
+          "lat": 51.725078,
+          "lon": 5.308293,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:49:45",
+          "expectedDeparture": "2026-12-13T17:49:45"
+        },
+        {
+          "code": "63012080",
+          "timingCode": "63012080",
+          "name": "'s-Hertogenbosch, Maaspoortweg",
+          "sequence": null,
+          "arrival": "2026-12-13T17:33:00",
+          "departure": "2026-12-13T17:33:00",
+          "lat": 51.723336,
+          "lon": 5.311452,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:50:07",
+          "expectedDeparture": "2026-12-13T17:50:07"
+        },
+        {
+          "code": "63147840",
+          "timingCode": "63147840",
+          "name": "'s-Hertogenbosch, Burg. Godschalxstraat",
+          "sequence": null,
+          "arrival": "2026-12-13T17:34:00",
+          "departure": "2026-12-13T17:34:00",
+          "lat": 51.724085,
+          "lon": 5.316299,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:50:45",
+          "expectedDeparture": "2026-12-13T17:50:45"
+        },
+        {
+          "code": "63147800",
+          "timingCode": "63147800",
+          "name": "Empel, Klaverstraat",
+          "sequence": null,
+          "arrival": "2026-12-13T17:36:00",
+          "departure": "2026-12-13T17:36:00",
+          "lat": 51.728826,
+          "lon": 5.323789,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:51:49",
+          "expectedDeparture": "2026-12-13T17:51:49"
+        },
+        {
+          "code": "63147740",
+          "timingCode": "63147740",
+          "name": "Empel, De Brink",
+          "sequence": null,
+          "arrival": "2026-12-13T17:37:00",
+          "departure": "2026-12-13T17:37:00",
+          "lat": 51.730841,
+          "lon": 5.326841,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:52:29",
+          "expectedDeparture": "2026-12-13T17:52:29"
+        },
+        {
+          "code": "63147640",
+          "timingCode": "63147640",
+          "name": "Empel, Fluitenkruid",
+          "sequence": null,
+          "arrival": "2026-12-13T17:38:00",
+          "departure": "2026-12-13T17:38:00",
+          "lat": 51.732991,
+          "lon": 5.330225,
+          "positionSource": "GTFS rit",
+          "expectedArrival": "2026-12-13T17:53:09",
+          "expectedDeparture": "2026-12-13T17:53:09"
+        },
+        {
+          "code": "63147715",
+          "timingCode": "63147715",
+          "name": "Empel, Berenklauw",
+          "sequence": null,
+          "arrival": "2026-12-13T17:39:00",
+          "departure": "2026-12-13T17:39:00",
+          "lat": 51.734478,
+          "lon": 5.3326287,
+          "expectedArrival": "2026-12-13T17:53:37",
+          "expectedDeparture": "2026-12-13T17:53:37"
+        }
+      ],
+      "predictionsUpdated": "2026-12-14T00:27:27.757508+00:00",
+      "stopName": "'s-Hertogenbosch, Centraal Station"
+    },
+    {
+      "dataownercode": "ARR",
       "lineplanningnumber": "23360",
       "operatingday": "2026-12-13",
       "journeynumber": "7069",
       "reinforcementnumber": "0",
-      "timestamp": "2026-12-14T01:22:15",
+      "timestamp": "2026-12-14T01:27:18",
       "source": "VEHICLE",
       "userstopcode": "72910170",
       "passagesequencenumber": "0",
       "vehiclenumber": "9458",
-      "rd-x": "80259",
+      "rd-x": "80260",
       "rd-y": "391235",
       "vehicle": 9458,
-      "updated": "2026-12-14T00:22:15+00:00",
+      "updated": "2026-12-14T00:27:18+00:00",
       "line": "360",
       "destination": "Bergen op Zoom, Station",
       "transport": "bus",
@@ -5062,7 +5111,7 @@
           "expectedDeparture": "2026-12-14T01:09:00"
         }
       ],
-      "predictionsUpdated": "2026-12-14T00:22:35.547825+00:00",
+      "predictionsUpdated": "2026-12-14T00:27:27.759070+00:00",
       "stopName": "Halsteren, Nieuwe Molenweg",
       "routeSource": "GTFS OVapi",
       "routeShape": [
@@ -9116,15 +9165,15 @@
       "reinforcementnumber": "0",
       "userstopcode": "73300060",
       "passagesequencenumber": "0",
-      "timestamp": "2026-12-14T01:21:06",
+      "timestamp": "2026-12-14T01:27:20",
       "source": "VEHICLE",
       "vehiclenumber": "4690",
-      "punctuality": "1142",
-      "distancesincelastuserstop": "962",
-      "rd-x": "131074",
-      "rd-y": "407253",
+      "punctuality": "1333",
+      "distancesincelastuserstop": "0",
+      "rd-x": "132280",
+      "rd-y": "406091",
       "vehicle": 4690,
-      "updated": "2026-12-14T00:21:06+00:00",
+      "updated": "2026-12-14T00:27:20+00:00",
       "line": "330",
       "destination": "Tilburg, Centraal Station",
       "transport": "bus",
@@ -9437,7 +9486,7 @@
           "lon": 5.042342,
           "positionSource": "GTFS rit",
           "expectedArrival": "2026-12-14T01:21:06",
-          "expectedDeparture": "2026-12-14T01:21:06"
+          "expectedDeparture": "2026-12-14T01:24:17"
         },
         {
           "code": "73200270",
@@ -9449,8 +9498,8 @@
           "lat": 51.632016,
           "lon": 5.061585,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:24:27",
-          "expectedDeparture": "2026-12-14T01:24:27"
+          "expectedArrival": "2026-12-14T01:27:53",
+          "expectedDeparture": "2026-12-14T01:27:53"
         },
         {
           "code": "73000550",
@@ -9462,8 +9511,8 @@
           "lat": 51.582467,
           "lon": 5.066904,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:28:56",
-          "expectedDeparture": "2026-12-14T01:28:56"
+          "expectedArrival": "2026-12-14T01:32:22",
+          "expectedDeparture": "2026-12-14T01:32:22"
         },
         {
           "code": "73000130",
@@ -9475,8 +9524,8 @@
           "lat": 51.576398,
           "lon": 5.066009,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:29:40",
-          "expectedDeparture": "2026-12-14T01:29:40"
+          "expectedArrival": "2026-12-14T01:33:07",
+          "expectedDeparture": "2026-12-14T01:33:07"
         },
         {
           "code": "73000170",
@@ -9488,8 +9537,8 @@
           "lat": 51.569035,
           "lon": 5.065729,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:30:43",
-          "expectedDeparture": "2026-12-14T01:30:43"
+          "expectedArrival": "2026-12-14T01:34:10",
+          "expectedDeparture": "2026-12-14T01:34:10"
         },
         {
           "code": "73005520",
@@ -9501,8 +9550,8 @@
           "lat": 51.560363,
           "lon": 5.066382,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:32:23",
-          "expectedDeparture": "2026-12-14T01:32:23"
+          "expectedArrival": "2026-12-14T01:35:52",
+          "expectedDeparture": "2026-12-14T01:35:52"
         },
         {
           "code": "73006010",
@@ -9514,11 +9563,11 @@
           "lat": 51.560549,
           "lon": 5.082215,
           "positionSource": "GTFS rit",
-          "expectedArrival": "2026-12-14T01:33:50",
-          "expectedDeparture": "2026-12-14T01:33:50"
+          "expectedArrival": "2026-12-14T01:37:19",
+          "expectedDeparture": "2026-12-14T01:37:19"
         }
       ],
-      "predictionsUpdated": "2026-12-14T00:22:35.538114+00:00",
+      "predictionsUpdated": "2026-12-14T00:27:27.760116+00:00",
       "stopName": "Kaatsheuvel, Efteling",
       "routeSource": "GTFS OVapi",
       "routeShape": [
@@ -17820,57 +17869,6 @@
       "dataownercode": "ARR",
       "lineplanningnumber": "32807",
       "operatingday": "2026-12-13",
-      "journeynumber": "3310",
-      "reinforcementnumber": "0",
-      "timestamp": "2026-12-14T01:21:52",
-      "source": "VEHICLE",
-      "userstopcode": "57339004",
-      "passagesequencenumber": "0",
-      "vehiclenumber": "1117",
-      "blockcode": "8173001",
-      "wheelchairaccessible": "UNKNOWN",
-      "numberofcoaches": "1",
-      "vehicle": 1117,
-      "line": "3",
-      "destination": "Schiphol, P3 Lang Parkeren",
-      "punctuality": "-9",
-      "rd-x": "112341",
-      "rd-y": "480292",
-      "updated": "2026-12-14T00:21:52+00:00",
-      "transport": "bus",
-      "stops": [
-        {
-          "code": "57339004",
-          "timingCode": "57339004",
-          "name": "Schiphol, Terminal",
-          "sequence": null,
-          "arrival": "2026-12-14T01:22:00",
-          "departure": "2026-12-14T01:22:00",
-          "expectedArrival": "2026-12-14T01:22:00",
-          "expectedDeparture": "2026-12-14T01:22:00",
-          "lat": 52.309235,
-          "lon": 4.7614336
-        },
-        {
-          "code": "57339031",
-          "timingCode": "57339030",
-          "name": "Schiphol, P3 Lang Parkeren",
-          "sequence": null,
-          "arrival": "2026-12-14T01:26:00",
-          "departure": "2026-12-14T01:26:00",
-          "expectedArrival": "2026-12-14T01:26:43",
-          "expectedDeparture": "2026-12-14T01:26:43",
-          "lat": 52.32215,
-          "lon": 4.7672653
-        }
-      ],
-      "predictionsUpdated": "2026-12-14T00:22:35.552527+00:00",
-      "stopName": "Schiphol, Terminal"
-    },
-    {
-      "dataownercode": "ARR",
-      "lineplanningnumber": "32807",
-      "operatingday": "2026-12-13",
       "journeynumber": "3308",
       "reinforcementnumber": "0",
       "userstopcode": "57339031",
@@ -17896,9 +17894,7 @@
           "arrival": "2026-12-14T01:15:00",
           "departure": "2026-12-14T01:15:00",
           "lat": 52.309235,
-          "lon": 4.7614336,
-          "expectedArrival": "2026-12-14T01:14:44",
-          "expectedDeparture": "2026-12-14T01:16:16"
+          "lon": 4.7614336
         },
         {
           "code": "57339031",
@@ -17908,9 +17904,7 @@
           "arrival": "2026-12-14T01:19:00",
           "departure": "2026-12-14T01:19:00",
           "lat": 52.32215,
-          "lon": 4.7672653,
-          "expectedArrival": "2026-12-14T01:21:28",
-          "expectedDeparture": "2026-12-14T01:21:28"
+          "lon": 4.7672653
         }
       ],
       "predictionsUpdated": "2026-12-14T00:22:35.558230+00:00",
@@ -26065,173 +26059,6 @@
       ],
       "predictionsUpdated": "2026-12-14T00:12:37.310727+00:00",
       "stopName": "Oosterhout, Sterrenlaan"
-    },
-    {
-      "dataownercode": "ARR",
-      "lineplanningnumber": "22330",
-      "operatingday": "2026-12-13",
-      "journeynumber": "7130",
-      "reinforcementnumber": "0",
-      "userstopcode": "73300170",
-      "passagesequencenumber": "0",
-      "timestamp": "2026-12-14T01:07:20",
-      "source": "VEHICLE",
-      "vehiclenumber": "3062",
-      "punctuality": "2240",
-      "distancesincelastuserstop": "763",
-      "rd-x": "131880",
-      "rd-y": "407353",
-      "vehicle": 3062,
-      "updated": "2026-12-14T00:07:20+00:00",
-      "line": "330",
-      "destination": "Kaatsheuvel, Efteling",
-      "transport": "bus",
-      "stops": [
-        {
-          "code": "73301010",
-          "timingCode": "73301010",
-          "name": "Kaatsheuvel, Vaartstraat",
-          "sequence": null,
-          "arrival": "2026-12-14T00:28:00",
-          "departure": "2026-12-14T00:28:00",
-          "lat": 51.661972,
-          "lon": 5.053654
-        },
-        {
-          "code": "73300170",
-          "timingCode": "73300170",
-          "name": "Kaatsheuvel, Horst",
-          "sequence": null,
-          "arrival": "2026-12-14T00:30:00",
-          "departure": "2026-12-14T00:30:00",
-          "lat": 51.654907,
-          "lon": 5.053027
-        },
-        {
-          "code": "73300060",
-          "timingCode": "73300060",
-          "name": "Kaatsheuvel, Efteling",
-          "sequence": null,
-          "arrival": "2026-12-14T00:32:00",
-          "departure": "2026-12-14T00:32:00",
-          "lat": 51.653492,
-          "lon": 5.042344
-        }
-      ],
-      "predictionsUpdated": "2026-12-14T00:07:26.918526+00:00",
-      "stopName": "Kaatsheuvel, Horst"
-    },
-    {
-      "dataownercode": "ARR",
-      "lineplanningnumber": "7062",
-      "operatingday": "2026-12-13",
-      "journeynumber": "7070",
-      "reinforcementnumber": "0",
-      "userstopcode": "43220842",
-      "passagesequencenumber": "0",
-      "timestamp": "2026-12-14T01:05:45",
-      "source": "VEHICLE",
-      "vehiclenumber": "4927",
-      "punctuality": "-135",
-      "distancesincelastuserstop": "994",
-      "rd-x": "260257",
-      "rd-y": "480905",
-      "vehicle": 4927,
-      "updated": "2026-12-14T00:05:45+00:00",
-      "line": "62",
-      "destination": "Oldenzaal, Station",
-      "transport": "bus",
-      "stops": [
-        {
-          "code": "43221460",
-          "timingCode": "43221460",
-          "name": "Oldenzaal, J.H. Nieuwenhuisstraat",
-          "sequence": null,
-          "arrival": "2026-12-14T01:04:00",
-          "departure": "2026-12-14T01:04:00",
-          "lat": 52.297535,
-          "lon": 6.9311395
-        },
-        {
-          "code": "45240210",
-          "timingCode": "45240210",
-          "name": "Oldenzaal, Eekboerstraat",
-          "sequence": null,
-          "arrival": "2026-12-14T01:06:00",
-          "departure": "2026-12-14T01:06:00",
-          "lat": 52.3028,
-          "lon": 6.9307065
-        },
-        {
-          "code": "43220842",
-          "timingCode": "43220842",
-          "name": "Oldenzaal, Station",
-          "sequence": null,
-          "arrival": "2026-12-14T01:08:00",
-          "departure": "2026-12-14T01:08:00",
-          "lat": 52.306606,
-          "lon": 6.9350624
-        }
-      ],
-      "predictionsUpdated": "2026-12-14T00:07:26.920618+00:00",
-      "stopName": "Oldenzaal, Station"
-    },
-    {
-      "dataownercode": "ARR",
-      "lineplanningnumber": "26043",
-      "operatingday": "2026-12-13",
-      "journeynumber": "7034",
-      "reinforcementnumber": "0",
-      "userstopcode": "66000790",
-      "passagesequencenumber": "0",
-      "timestamp": "2026-12-14T00:02:46+00:00",
-      "source": "https://busposities.nl/materieel/ARR/CiteaLLE120",
-      "vehiclenumber": "9039",
-      "punctuality": "-14",
-      "vehicle": 9039,
-      "line": "43",
-      "destination": "Heerlen Station",
-      "distancesincelastuserstop": "1886",
-      "rd-x": "196327",
-      "rd-y": "322061",
-      "updated": "2026-12-14T00:02:36+00:00",
-      "transport": "bus",
-      "concession": "Limburg",
-      "concessionBasis": "wagenpark",
-      "stops": [
-        {
-          "code": "66000380",
-          "name": "Heerlen, Douvenrade",
-          "sequence": null,
-          "arrival": "2026-12-14T01:02:00",
-          "departure": "2026-12-14T01:02:00",
-          "lat": 50.883793,
-          "lon": 5.9703655
-        },
-        {
-          "code": "66000790",
-          "name": "Heerlen, Theater",
-          "sequence": null,
-          "arrival": "2026-12-14T01:03:00",
-          "departure": "2026-12-14T01:03:00",
-          "lat": 50.88757,
-          "lon": 5.973781
-        },
-        {
-          "code": "66111341",
-          "name": "Heerlen, Station Uitstaphalte",
-          "sequence": null,
-          "arrival": "2026-12-14T01:06:00",
-          "departure": "2026-12-14T01:06:00",
-          "lat": 50.89122,
-          "lon": 5.9753766
-        }
-      ],
-      "predictionsUpdated": "2026-12-14T00:02:57.890824+00:00",
-      "stopName": "Heerlen, Theater",
-      "model": "VDL Citea LLE-120",
-      "registration": "30-BHP-6",
-      "fuel": "Diesel"
     }
   ],
   "fleet": {
@@ -72650,24 +72477,38 @@
           "reinforcementnumber": "0",
           "userstopcode": "63000244",
           "passagesequencenumber": "0"
+        },
+        {
+          "updated": "2026-12-14T00:27:13+00:00",
+          "lineplanningnumber": "22702",
+          "line": "2",
+          "destination": "Empel, Berenklauw",
+          "journeynumber": "7074",
+          "rd-x": "148128",
+          "rd-y": "412103",
+          "punctuality": null,
+          "operatingday": "2026-12-13",
+          "reinforcementnumber": "0",
+          "userstopcode": "63000244",
+          "passagesequencenumber": "0"
         }
       ],
-      "last": "2026-12-14T00:22:08+00:00",
+      "last": "2026-12-14T00:27:13+00:00",
       "latest": {
         "dataownercode": "ARR",
         "lineplanningnumber": "22702",
         "operatingday": "2026-12-13",
         "journeynumber": "7074",
         "reinforcementnumber": "0",
-        "timestamp": "2026-12-14T01:22:08",
+        "timestamp": "2026-12-14T01:27:13",
         "source": "VEHICLE",
         "userstopcode": "63000244",
         "passagesequencenumber": "0",
         "vehiclenumber": "4765",
-        "rd-x": "148127",
-        "rd-y": "412104",
+        "rd-x": "148128",
+        "rd-y": "412103",
         "vehicle": 4765,
-        "updated": "2026-12-14T00:22:08+00:00",
+        "updated": "2026-12-14T00:27:13+00:00",
         "line": "2",
         "destination": "Empel, Berenklauw",
         "transport": "bus",
@@ -72681,9 +72522,9 @@
             "departure": "2026-12-13T17:20:00",
             "lat": 51.690022,
             "lon": 5.29476,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:40:12",
-            "expectedDeparture": "2026-12-13T17:40:44",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:40:44"
           },
           {
             "code": "63006030",
@@ -72694,9 +72535,9 @@
             "departure": "2026-12-13T17:24:00",
             "lat": 51.698352,
             "lon": 5.304087,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:44:44",
-            "expectedDeparture": "2026-12-13T17:44:44",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:44:44"
           },
           {
             "code": "63006500",
@@ -72707,9 +72548,9 @@
             "departure": "2026-12-13T17:26:00",
             "lat": 51.705848,
             "lon": 5.302728,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:45:46",
-            "expectedDeparture": "2026-12-13T17:45:46",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:45:46"
           },
           {
             "code": "63007450",
@@ -72720,9 +72561,9 @@
             "departure": "2026-12-13T17:27:00",
             "lat": 51.712127,
             "lon": 5.298246,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:46:43",
-            "expectedDeparture": "2026-12-13T17:46:43",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:46:43"
           },
           {
             "code": "63007360",
@@ -72733,9 +72574,9 @@
             "departure": "2026-12-13T17:28:00",
             "lat": 51.715191,
             "lon": 5.297198,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:47:07",
-            "expectedDeparture": "2026-12-13T17:47:07",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:47:07"
           },
           {
             "code": "63015160",
@@ -72746,9 +72587,9 @@
             "departure": "2026-12-13T17:30:00",
             "lat": 51.723873,
             "lon": 5.295458,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:48:19",
-            "expectedDeparture": "2026-12-13T17:48:19",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:48:19"
           },
           {
             "code": "63015175",
@@ -72759,9 +72600,9 @@
             "departure": "2026-12-13T17:31:00",
             "lat": 51.725942,
             "lon": 5.297972,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:48:43",
-            "expectedDeparture": "2026-12-13T17:48:43",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:48:43"
           },
           {
             "code": "63015060",
@@ -72772,9 +72613,9 @@
             "departure": "2026-12-13T17:32:00",
             "lat": 51.725078,
             "lon": 5.308293,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:49:45",
-            "expectedDeparture": "2026-12-13T17:49:45",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:49:45"
           },
           {
             "code": "63012080",
@@ -72785,9 +72626,9 @@
             "departure": "2026-12-13T17:33:00",
             "lat": 51.723336,
             "lon": 5.311452,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:50:07",
-            "expectedDeparture": "2026-12-13T17:50:07",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:50:07"
           },
           {
             "code": "63147840",
@@ -72798,9 +72639,9 @@
             "departure": "2026-12-13T17:34:00",
             "lat": 51.724085,
             "lon": 5.316299,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:50:45",
-            "expectedDeparture": "2026-12-13T17:50:45",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:50:45"
           },
           {
             "code": "63147800",
@@ -72811,9 +72652,9 @@
             "departure": "2026-12-13T17:36:00",
             "lat": 51.728826,
             "lon": 5.323789,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:51:49",
-            "expectedDeparture": "2026-12-13T17:51:49",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:51:49"
           },
           {
             "code": "63147740",
@@ -72824,9 +72665,9 @@
             "departure": "2026-12-13T17:37:00",
             "lat": 51.730841,
             "lon": 5.326841,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:52:29",
-            "expectedDeparture": "2026-12-13T17:52:29",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:52:29"
           },
           {
             "code": "63147640",
@@ -72837,9 +72678,9 @@
             "departure": "2026-12-13T17:38:00",
             "lat": 51.732991,
             "lon": 5.330225,
+            "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-13T17:53:09",
-            "expectedDeparture": "2026-12-13T17:53:09",
-            "positionSource": "GTFS rit"
+            "expectedDeparture": "2026-12-13T17:53:09"
           },
           {
             "code": "63147715",
@@ -72854,7 +72695,7 @@
             "expectedDeparture": "2026-12-13T17:53:37"
           }
         ],
-        "predictionsUpdated": "2026-12-14T00:22:35.545049+00:00",
+        "predictionsUpdated": "2026-12-14T00:27:27.757508+00:00",
         "stopName": "'s-Hertogenbosch, Centraal Station"
       }
     },
@@ -391565,24 +391406,38 @@
           "reinforcementnumber": "0",
           "userstopcode": "72910170",
           "passagesequencenumber": "0"
+        },
+        {
+          "updated": "2026-12-14T00:27:18+00:00",
+          "lineplanningnumber": "23360",
+          "line": "360",
+          "destination": "Bergen op Zoom, Station",
+          "journeynumber": "7069",
+          "rd-x": "80260",
+          "rd-y": "391235",
+          "punctuality": null,
+          "operatingday": "2026-12-13",
+          "reinforcementnumber": "0",
+          "userstopcode": "72910170",
+          "passagesequencenumber": "0"
         }
       ],
-      "last": "2026-12-14T00:22:15+00:00",
+      "last": "2026-12-14T00:27:18+00:00",
       "latest": {
         "dataownercode": "ARR",
         "lineplanningnumber": "23360",
         "operatingday": "2026-12-13",
         "journeynumber": "7069",
         "reinforcementnumber": "0",
-        "timestamp": "2026-12-14T01:22:15",
+        "timestamp": "2026-12-14T01:27:18",
         "source": "VEHICLE",
         "userstopcode": "72910170",
         "passagesequencenumber": "0",
         "vehiclenumber": "9458",
-        "rd-x": "80259",
+        "rd-x": "80260",
         "rd-y": "391235",
         "vehicle": 9458,
-        "updated": "2026-12-14T00:22:15+00:00",
+        "updated": "2026-12-14T00:27:18+00:00",
         "line": "360",
         "destination": "Bergen op Zoom, Station",
         "transport": "bus",
@@ -391782,7 +391637,7 @@
             "expectedDeparture": "2026-12-14T01:09:00"
           }
         ],
-        "predictionsUpdated": "2026-12-14T00:22:35.547825+00:00",
+        "predictionsUpdated": "2026-12-14T00:27:27.759070+00:00",
         "stopName": "Halsteren, Nieuwe Molenweg",
         "routeSource": "GTFS OVapi",
         "routeShape": [
@@ -514877,30 +514732,42 @@
           "reinforcementnumber": "0",
           "userstopcode": "57339004",
           "passagesequencenumber": "0"
+        },
+        {
+          "updated": "2026-12-14T00:27:01+00:00",
+          "lineplanningnumber": "32807",
+          "line": "3",
+          "destination": "Schiphol, P3 Lang Parkeren",
+          "journeynumber": "3310",
+          "rd-x": "112140",
+          "rd-y": "481541",
+          "punctuality": "87",
+          "operatingday": "2026-12-13",
+          "reinforcementnumber": "0",
+          "userstopcode": "57339004",
+          "passagesequencenumber": "0"
         }
       ],
-      "last": "2026-12-14T00:21:52+00:00",
+      "last": "2026-12-14T00:27:01+00:00",
       "latest": {
         "dataownercode": "ARR",
         "lineplanningnumber": "32807",
         "operatingday": "2026-12-13",
         "journeynumber": "3310",
         "reinforcementnumber": "0",
-        "timestamp": "2026-12-14T01:21:52",
-        "source": "VEHICLE",
         "userstopcode": "57339004",
         "passagesequencenumber": "0",
+        "timestamp": "2026-12-14T01:27:01",
+        "source": "VEHICLE",
         "vehiclenumber": "1117",
-        "blockcode": "8173001",
-        "wheelchairaccessible": "UNKNOWN",
-        "numberofcoaches": "1",
+        "punctuality": "87",
+        "distancesincelastuserstop": "0",
+        "rd-x": "112140",
+        "rd-y": "481541",
         "vehicle": 1117,
+        "updated": "2026-12-14T00:27:01+00:00",
         "line": "3",
         "destination": "Schiphol, P3 Lang Parkeren",
-        "punctuality": "-9",
-        "rd-x": "112341",
-        "rd-y": "480292",
-        "updated": "2026-12-14T00:21:52+00:00",
         "transport": "bus",
         "stops": [
           {
@@ -514910,10 +514777,10 @@
             "sequence": null,
             "arrival": "2026-12-14T01:22:00",
             "departure": "2026-12-14T01:22:00",
-            "expectedArrival": "2026-12-14T01:22:00",
-            "expectedDeparture": "2026-12-14T01:22:00",
             "lat": 52.309235,
-            "lon": 4.7614336
+            "lon": 4.7614336,
+            "expectedArrival": "2026-12-14T01:21:52",
+            "expectedDeparture": "2026-12-14T01:23:28"
           },
           {
             "code": "57339031",
@@ -514922,13 +514789,13 @@
             "sequence": null,
             "arrival": "2026-12-14T01:26:00",
             "departure": "2026-12-14T01:26:00",
-            "expectedArrival": "2026-12-14T01:26:43",
-            "expectedDeparture": "2026-12-14T01:26:43",
             "lat": 52.32215,
-            "lon": 4.7672653
+            "lon": 4.7672653,
+            "expectedArrival": "2026-12-14T01:28:05",
+            "expectedDeparture": "2026-12-14T01:28:05"
           }
         ],
-        "predictionsUpdated": "2026-12-14T00:22:35.552527+00:00",
+        "predictionsUpdated": "2026-12-14T00:27:27.757895+00:00",
         "stopName": "Schiphol, Terminal"
       }
     },
@@ -523344,24 +523211,38 @@
           "reinforcementnumber": "0",
           "userstopcode": "63000242",
           "passagesequencenumber": "0"
+        },
+        {
+          "updated": "2026-12-14T00:27:14+00:00",
+          "lineplanningnumber": "22158",
+          "line": "158",
+          "destination": "Veghel, Busstation",
+          "journeynumber": "7038",
+          "rd-x": "148088",
+          "rd-y": "412158",
+          "punctuality": null,
+          "operatingday": "2026-12-13",
+          "reinforcementnumber": "0",
+          "userstopcode": "63000242",
+          "passagesequencenumber": "0"
         }
       ],
-      "last": "2026-12-14T00:22:11+00:00",
+      "last": "2026-12-14T00:27:14+00:00",
       "latest": {
         "dataownercode": "ARR",
         "lineplanningnumber": "22158",
         "operatingday": "2026-12-13",
         "journeynumber": "7038",
         "reinforcementnumber": "0",
-        "timestamp": "2026-12-14T01:22:11",
+        "timestamp": "2026-12-14T01:27:14",
         "source": "VEHICLE",
         "userstopcode": "63000242",
         "passagesequencenumber": "0",
         "vehiclenumber": "4529",
-        "rd-x": "148089",
+        "rd-x": "148088",
         "rd-y": "412158",
         "vehicle": 4529,
-        "updated": "2026-12-14T00:22:11+00:00",
+        "updated": "2026-12-14T00:27:14+00:00",
         "line": "158",
         "destination": "Veghel, Busstation",
         "transport": "bus",
@@ -523848,7 +523729,7 @@
             "expectedDeparture": "2026-12-13T18:36:00"
           }
         ],
-        "predictionsUpdated": "2026-12-14T00:22:35.552113+00:00",
+        "predictionsUpdated": "2026-12-14T00:27:27.764229+00:00",
         "stopName": "'s-Hertogenbosch, Centraal Station",
         "routeSource": "GTFS OVapi",
         "routeShape": [
@@ -636510,9 +636391,23 @@
           "reinforcementnumber": "0",
           "userstopcode": "73300060",
           "passagesequencenumber": "0"
+        },
+        {
+          "updated": "2026-12-14T00:27:20+00:00",
+          "lineplanningnumber": "22330",
+          "line": "330",
+          "destination": "Tilburg, Centraal Station",
+          "journeynumber": "7134",
+          "rd-x": "132280",
+          "rd-y": "406091",
+          "punctuality": "1333",
+          "operatingday": "2026-12-13",
+          "reinforcementnumber": "0",
+          "userstopcode": "73300060",
+          "passagesequencenumber": "0"
         }
       ],
-      "last": "2026-12-14T00:21:06+00:00",
+      "last": "2026-12-14T00:27:20+00:00",
       "latest": {
         "dataownercode": "ARR",
         "lineplanningnumber": "22330",
@@ -636521,15 +636416,15 @@
         "reinforcementnumber": "0",
         "userstopcode": "73300060",
         "passagesequencenumber": "0",
-        "timestamp": "2026-12-14T01:21:06",
+        "timestamp": "2026-12-14T01:27:20",
         "source": "VEHICLE",
         "vehiclenumber": "4690",
-        "punctuality": "1142",
-        "distancesincelastuserstop": "962",
-        "rd-x": "131074",
-        "rd-y": "407253",
+        "punctuality": "1333",
+        "distancesincelastuserstop": "0",
+        "rd-x": "132280",
+        "rd-y": "406091",
         "vehicle": 4690,
-        "updated": "2026-12-14T00:21:06+00:00",
+        "updated": "2026-12-14T00:27:20+00:00",
         "line": "330",
         "destination": "Tilburg, Centraal Station",
         "transport": "bus",
@@ -636842,7 +636737,7 @@
             "lon": 5.042342,
             "positionSource": "GTFS rit",
             "expectedArrival": "2026-12-14T01:21:06",
-            "expectedDeparture": "2026-12-14T01:21:06"
+            "expectedDeparture": "2026-12-14T01:24:17"
           },
           {
             "code": "73200270",
@@ -636854,8 +636749,8 @@
             "lat": 51.632016,
             "lon": 5.061585,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:24:27",
-            "expectedDeparture": "2026-12-14T01:24:27"
+            "expectedArrival": "2026-12-14T01:27:53",
+            "expectedDeparture": "2026-12-14T01:27:53"
           },
           {
             "code": "73000550",
@@ -636867,8 +636762,8 @@
             "lat": 51.582467,
             "lon": 5.066904,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:28:56",
-            "expectedDeparture": "2026-12-14T01:28:56"
+            "expectedArrival": "2026-12-14T01:32:22",
+            "expectedDeparture": "2026-12-14T01:32:22"
           },
           {
             "code": "73000130",
@@ -636880,8 +636775,8 @@
             "lat": 51.576398,
             "lon": 5.066009,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:29:40",
-            "expectedDeparture": "2026-12-14T01:29:40"
+            "expectedArrival": "2026-12-14T01:33:07",
+            "expectedDeparture": "2026-12-14T01:33:07"
           },
           {
             "code": "73000170",
@@ -636893,8 +636788,8 @@
             "lat": 51.569035,
             "lon": 5.065729,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:30:43",
-            "expectedDeparture": "2026-12-14T01:30:43"
+            "expectedArrival": "2026-12-14T01:34:10",
+            "expectedDeparture": "2026-12-14T01:34:10"
           },
           {
             "code": "73005520",
@@ -636906,8 +636801,8 @@
             "lat": 51.560363,
             "lon": 5.066382,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:32:23",
-            "expectedDeparture": "2026-12-14T01:32:23"
+            "expectedArrival": "2026-12-14T01:35:52",
+            "expectedDeparture": "2026-12-14T01:35:52"
           },
           {
             "code": "73006010",
@@ -636919,11 +636814,11 @@
             "lat": 51.560549,
             "lon": 5.082215,
             "positionSource": "GTFS rit",
-            "expectedArrival": "2026-12-14T01:33:50",
-            "expectedDeparture": "2026-12-14T01:33:50"
+            "expectedArrival": "2026-12-14T01:37:19",
+            "expectedDeparture": "2026-12-14T01:37:19"
           }
         ],
-        "predictionsUpdated": "2026-12-14T00:22:35.538114+00:00",
+        "predictionsUpdated": "2026-12-14T00:27:27.760116+00:00",
         "stopName": "Kaatsheuvel, Efteling",
         "routeSource": "GTFS OVapi",
         "routeShape": [
