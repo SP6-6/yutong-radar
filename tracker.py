@@ -89,7 +89,7 @@ def enrich(b):
         stops=[]
         for row in rows:
             if row.get('UserStopCode') and (row.get('StopPointName') or row.get('TimingPointName') or row.get('TimingPointCode')):
-                stops.append({'code':str(row['UserStopCode']),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime') or row.get('ExpectedArrival'),'expectedDeparture':row.get('ExpectedDepartureTime') or row.get('ExpectedDeparture'),**stop_position(row)})
+                stops.append({'code':str(row['UserStopCode']),'timingCode':str(row.get('TimingPointCode') or ''),'name':row.get('StopPointName') or row.get('TimingPointName') or str(row.get('TimingPointCode')),'sequence':row.get('PassageSequenceNumber'),'arrival':row.get('TargetArrivalTime'),'departure':row.get('TargetDepartureTime'),'expectedArrival':row.get('ExpectedArrivalTime') or row.get('ExpectedArrival'),'expectedDeparture':row.get('ExpectedDepartureTime') or row.get('ExpectedDeparture'),**stop_position(row)})
         def seq(r):
             try: return int(r['sequence'])
             except (TypeError,ValueError): return 99999
@@ -111,8 +111,11 @@ def enrich(b):
             if str(row.get('UserStopCode',''))==str(b.get('userstopcode','')):
                 b['stopName']=row.get('StopPointName') or row.get('TimingPointName')
             if row.get('LinePublicNumber'): b['line']=str(row['LinePublicNumber'])
-            if row.get('DestinationName50'): b['destination']=row['DestinationName50']
-            elif row.get('DestinationName16'): b['destination']=row['DestinationName16']
+            if stops and str(row.get('UserStopCode',''))==str(b.get('userstopcode','')):
+                destination=row.get('DestinationName50') or row.get('DestinationName16')
+                if destination: b['destination']=destination
+        if stops and b.get('stops'):
+            b['destination']=b['stops'][-1]['name']
 
     except Exception as exc:
         print('Ritkoppeling niet beschikbaar:',key,str(exc),flush=True)
@@ -140,28 +143,58 @@ print('Gekoppelde lijnnummers:',sum(bool(b.get('line')) for b in buses.values())
 
 def load_stop_coordinates():
     cached=old.get('stopCoordinates',{})
-    needed={r['code'] for b in buses.values() for r in b.get('stops',[]) if not stop_position_from_record(r)}
-    missing=needed-set(cached)
+    needed={r['code']:r for b in buses.values() for r in b.get('stops',[]) if not stop_position_from_record(r)}
+    missing=set(needed)-set(cached)
     if not missing: return cached
-    try:
-        req=Request('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',headers={'User-Agent':'BusRadarLimburg/4.6.1'})
-        with urlopen(req,timeout=20) as response:
-            raw=response.read(150_000_001)
-        if len(raw)>150_000_000: raise ValueError('GTFS te groot')
-        candidates={}
-        with zipfile.ZipFile(io.BytesIO(raw)) as z:
-            with z.open('stops.txt') as f:
-                for r in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
-                    keys={r.get('stop_id',''),r.get('stop_code','')}&missing
-                    if not keys: continue
-                    try: lat,lon=float(r['stop_lat']),float(r['stop_lon'])
-                    except (KeyError,ValueError,TypeError): continue
-                    if not (49<lat<54 and 2<lon<9): continue
-                    for k in keys: candidates.setdefault(k,set()).add((lat,lon))
-        for k,pts in candidates.items():
-            if len(pts)==1:
-                lat,lon=next(iter(pts)); cached[k]={'lat':lat,'lon':lon,'positionSource':'GTFS OVapi'}
-    except Exception as exc: print('GTFS halteposities niet beschikbaar:',exc,flush=True)
+    def variants(code):
+        code=str(code or '').strip().upper()
+        return {code,code.removeprefix('ARR:'),code.removeprefix('ARR_')} - {''}
+    lookup={}
+    for k in missing:
+        for v in variants(k)|variants(needed[k].get('timingCode')): lookup.setdefault(v,set()).add(k)
+    candidates={}
+    for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
+        try:
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.2'})
+            with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
+            if len(raw)>250_000_000: raise ValueError('GTFS te groot')
+            with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                with z.open('stops.txt') as f:
+                    for r in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
+                        keys=set()
+                        for v in variants(r.get('stop_id'))|variants(r.get('stop_code')): keys.update(lookup.get(v,()))
+                        if not keys: continue
+                        try: lat,lon=float(r['stop_lat']),float(r['stop_lon'])
+                        except (KeyError,ValueError,TypeError): continue
+                        if not (49<lat<54 and 2<lon<9): continue
+                        for k in keys: candidates.setdefault(k,set()).add((lat,lon))
+            break
+        except Exception as exc: print('GTFS halteposities niet beschikbaar:',exc,flush=True)
+    for k,pts in candidates.items():
+        if len(pts)==1:
+            lat,lon=next(iter(pts)); cached[k]={'lat':lat,'lon':lon,'positionSource':'GTFS OVapi'}
+    # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
+    def lookup_stop(k):
+        try:
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.2'})
+            with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
+            found=[]
+            def walk(o):
+                if isinstance(o,dict):
+                    if str(o.get('UserStopCode',''))==k:
+                        pt=stop_position(o)
+                        if pt: found.append(pt)
+                    for v in o.values(): walk(v)
+                elif isinstance(o,list):
+                    for v in o: walk(v)
+            walk(obj)
+            if found and all(x==found[0] for x in found): return k,dict(found[0],positionSource='OVapi')
+        except Exception: pass
+        return k,None
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for k,pt in pool.map(lookup_stop,sorted(missing-set(cached))[:80]):
+            if pt: cached[k]=pt
+    print('Halteposities:',len(needed.keys() & cached.keys()),'van',len(needed),flush=True)
     return cached
 
 def stop_position_from_record(r):
