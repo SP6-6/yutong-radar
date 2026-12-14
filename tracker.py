@@ -157,7 +157,12 @@ def match_gtfs(z):
         return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',str(v or '')).lower())
     def minute(v):
         try:
-            v=str(v).split('T')[-1]; h,m=v.split(':')[:2]; return (int(h)*60+int(m))%1440
+            v=str(v)
+            if 'T' in v:
+                dt=datetime.fromisoformat(v.replace('Z','+00:00'))
+                if dt.tzinfo: dt=dt.astimezone(ZoneInfo('Europe/Amsterdam'))
+                return dt.hour*60+dt.minute
+            h,m=v.split(':')[:2]; return (int(h)*60+int(m))%1440
         except (ValueError,TypeError): return None
     def names(a,b):
         a,b=norm(a),norm(b)
@@ -195,11 +200,22 @@ def match_gtfs(z):
             for st in live:
                 m=minute(st.get('arrival') or st.get('departure'))
                 found=[i for i in range(start,len(rr)) if m is not None and m==minute(rr[i].get('arrival_time') or rr[i].get('departure_time')) and names(st.get('name'),stoprows.get(rr[i]['stop_id'],{}).get('stop_name'))]
-                if len(found)!=1: break
-                indices.append(found[0]); start=found[0]+1
-            if len(indices)==len(live): hits.append((tid,indices))
-        if len(hits)!=1: continue
-        tid,indices=hits[0]; rr=times[tid]; full=[]; mapping=dict(zip(indices,live))
+                if len(found)!=1: continue
+                indices.append((found[0],st)); start=found[0]+1
+            if len(indices)>=max(3,(len(live)*4+4)//5): hits.append((tid,indices))
+        hits.sort(key=lambda h:len(h[1]),reverse=True)
+        if not hits or (len(hits)>1 and len(hits[0][1])==len(hits[1][1])):
+            print('GTFS geen unieke rit',b['vehicle'],b['line'],day,'kandidaten',len(hits),flush=True); continue
+        tid,indices=hits[0]; rr=times[tid]; full=[]; mapping=dict(indices)
+        # Do not replace live stops unless every stop can be aligned uniquely.
+        if len(indices)!=len(live):
+            for i,item in indices:
+                st=stoprows.get(rr[i]['stop_id'],{})
+                try:
+                    lat,lon=float(st['stop_lat']),float(st['stop_lon'])
+                    if 49<lat<54 and 2<lon<9: item.update(lat=lat,lon=lon,positionSource='GTFS rit')
+                except (KeyError,ValueError,TypeError): pass
+            print('GTFS gedeeltelijke rit',b['vehicle'],len(indices),len(live),flush=True); continue
         for i,r in enumerate(rr):
             st=stoprows.get(r['stop_id'],{}); item=dict(mapping.get(i,{}))
             if not item: item={'code':'gtfs:'+r['stop_id'],'name':st.get('stop_name',r['stop_id']),'arrival':r.get('arrival_time'),'departure':r.get('departure_time')}
@@ -236,7 +252,7 @@ def load_stop_coordinates():
     candidates={}
     for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
         try:
-            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.4'})
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.5'})
             with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
             if len(raw)>250_000_000: raise ValueError('GTFS te groot')
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -259,7 +275,7 @@ def load_stop_coordinates():
     # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
     def lookup_stop(k):
         try:
-            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.4'})
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.5'})
             with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
             found=[]
             def walk(o):
@@ -278,6 +294,8 @@ def load_stop_coordinates():
         for k,pt in pool.map(lookup_stop,sorted(missing-set(cached))[:80]):
             if pt: cached[k]=pt
     print('Halteposities:',len(needed.keys() & cached.keys()),'van',len(needed),flush=True)
+    for k in sorted(missing-set(cached))[:100]:
+        if not stop_position_from_record(needed[k]): print('HALTE ONTBREEKT',k,needed[k].get('timingCode'),needed[k].get('name'),flush=True)
     return cached
 
 def stop_position_from_record(r):
