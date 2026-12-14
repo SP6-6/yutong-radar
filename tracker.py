@@ -105,6 +105,13 @@ def enrich(b):
             # Sequence is authoritative only when it is unique and consistent with time.
             byseq=sorted(ordered,key=seq)
             if all(seq(r)!=99999 for r in byseq) and len({seq(r) for r in byseq})==len(byseq) and all(clock(a)<=clock(c) for a,c in zip(byseq,byseq[1:])): ordered=byseq
+            # Preserve previously observed stops for the same journey if the live feed returns a partial list.
+            prior=b.get('stops',[])
+            def stop_key(r): return (str(r.get('code')),str(r.get('sequence')),str(r.get('arrival') or r.get('departure')))
+            merged={stop_key(r):r for r in prior}
+            for r in ordered:
+                k=stop_key(r); merged[k]={**merged.get(k,{}),**r}
+            ordered=sorted(merged.values(),key=lambda r:(clock(r),seq(r)))
             b['stops']=ordered
             b['predictionsUpdated']=now()
         for row in rows:
@@ -155,7 +162,7 @@ def load_stop_coordinates():
     candidates={}
     for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
         try:
-            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.2'})
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.3'})
             with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
             if len(raw)>250_000_000: raise ValueError('GTFS te groot')
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -176,12 +183,12 @@ def load_stop_coordinates():
     # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
     def lookup_stop(k):
         try:
-            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.2'})
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.3'})
             with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
             found=[]
             def walk(o):
                 if isinstance(o,dict):
-                    if str(o.get('UserStopCode',''))==k:
+                    if str(o.get('UserStopCode',''))==k or (needed[k].get('timingCode') and str(o.get('TimingPointCode',''))==needed[k]['timingCode']):
                         pt=stop_position(o)
                         if pt: found.append(pt)
                     for v in o.values(): walk(v)
