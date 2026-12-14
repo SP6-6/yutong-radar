@@ -167,6 +167,9 @@ def match_gtfs(z):
     def names(a,b):
         a,b=norm(a),norm(b)
         return bool(a and b and (a==b or (min(len(a),len(b))>=7 and (a.endswith(b) or b.endswith(a)))))
+    def code_match(st,r):
+        codes={str(st.get(k) or '') for k in ('code','timingCode')}-{''}
+        return bool(codes & {str(r.get(k) or '').removeprefix('ARR:').removeprefix('ARR_') for k in ('stop_code','stop_id')})
     targets=[b for b in buses.values() if b.get('line') and len(b.get('stops',[]))>=3]
     if not targets: return
     agencies={r['agency_id'] for r in rows('agency.txt') if 'arriva' in r.get('agency_name','').lower()}
@@ -199,7 +202,7 @@ def match_gtfs(z):
             rr=times.get(tid,[]); indices=[]; start=0
             for st in live:
                 m=minute(st.get('arrival') or st.get('departure'))
-                found=[i for i in range(start,len(rr)) if m is not None and m==minute(rr[i].get('arrival_time') or rr[i].get('departure_time')) and names(st.get('name'),stoprows.get(rr[i]['stop_id'],{}).get('stop_name'))]
+                found=[i for i in range(start,len(rr)) if m is not None and m==minute(rr[i].get('arrival_time') or rr[i].get('departure_time')) and (names(st.get('name'),stoprows.get(rr[i]['stop_id'],{}).get('stop_name')) or code_match(st,stoprows.get(rr[i]['stop_id'],{})))]
                 if len(found)!=1: continue
                 indices.append((found[0],st)); start=found[0]+1
             if len(indices)>=max(3,(len(live)*4+4)//5): hits.append((tid,indices))
@@ -240,6 +243,10 @@ def match_gtfs(z):
 
 def load_stop_coordinates():
     cached=old.get('stopCoordinates',{})
+    for b in list(buses.values())+[f.get('latest',{}) for f in fleet.values()]:
+        for r in b.get('stops',[]):
+            if r.get('code') and 'lat' in r and 'lon' in r and r['code'] not in cached:
+                cached[r['code']]={'lat':r['lat'],'lon':r['lon'],'positionSource':'Eerder ontvangen halte'}
     needed={r['code']:r for b in buses.values() for r in b.get('stops',[]) if not stop_position_from_record(r)}
     missing=set(needed)-set(cached)
     if not missing and not any(b.get("stops") for b in buses.values()): return cached
@@ -252,8 +259,9 @@ def load_stop_coordinates():
     candidates={}
     for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
         try:
-            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.5'})
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.6'})
             with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
+            print('GTFS download bytes:',len(raw),flush=True)
             if len(raw)>250_000_000: raise ValueError('GTFS te groot')
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
                 try: match_gtfs(z)
@@ -275,7 +283,7 @@ def load_stop_coordinates():
     # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
     def lookup_stop(k):
         try:
-            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.5'})
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.6'})
             with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
             found=[]
             def walk(o):
@@ -340,11 +348,13 @@ for b in buses.values():
     if not b.get('stopName'): b['stopName']=stop_names.get(str(b.get('userstopcode','')))
 for n,b in buses.items():
     entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
-    entry['last']=b['updated']; entry['latest']=b
+    entry['last']=b['updated']; entry['latest']={k:v for k,v in b.items() if k not in ('stops','routeShape')}
     history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
 for n,b in previous.items():
     if n not in buses and n not in observed and eligible(b) and valid_position(b):
         b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
 diagnostics['retained']=sum(n not in observed for n in buses)
+for entry in fleet.values():
+    for k in ('stops','routeShape'): entry.get('latest',{}).pop(k,None)
 result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names,'stopCoordinates':stop_coordinates}
-Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)); print('Berichten:',messages,'Voertuigen:',len(buses))
+Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))); print('Berichten:',messages,'Voertuigen:',len(buses))
