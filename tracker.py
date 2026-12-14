@@ -241,6 +241,52 @@ def match_gtfs(z):
         if len(pts)>1: b['routeShape']=pts
     print('GTFS ritten gekoppeld:',len(matched),'met traject:',sum(bool(b.get('routeShape')) for b,_ in matched),flush=True)
 
+def chb_coordinates(needed):
+    base='https://data.ndovloket.nl/haltes/'
+    def fetch(url,limit):
+        with urlopen(Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.7'}),timeout=45) as f:
+            data=f.read(limit+1)
+        if len(data)>limit: raise ValueError('CHB bestand te groot')
+        return data
+    def local(e): return e.tag.rsplit('}',1)[-1]
+    def parts(v): return re.split(r'[:_]',str(v or ''))
+    def elements(data,tag):
+        for _,e in ET.iterparse(gzip.GzipFile(fileobj=io.BytesIO(data)),events=('end',)):
+            if local(e)==tag:
+                yield e
+                e.clear()
+    try:
+        listing=fetch(base,1000000).decode('utf-8','replace')
+        files=[]
+        for prefix in ('ExportCHB_','PassengerStopAssignmentExportCHB_'):
+            names=sorted(set(re.findall(prefix+r'\d{4}-\d{2}-\d{2}\.xml\.gz',listing)))
+            if not names: raise ValueError('CHB export ontbreekt: '+prefix)
+            files.append(names[-1])
+        assignments={}
+        for e in elements(fetch(base+files[1],20000000),'PassengerStopAssignment'):
+            refs={local(x):x.get('ref','') for x in e.iter() if x.get('ref')}
+            stop=refs.get('ScheduledStopPointRef',''); quay=refs.get('QuayRef','')
+            tokens=parts(stop)
+            if 'ARR' not in [x.upper() for x in tokens] or not quay: continue
+            for k in set(tokens)&set(needed): assignments.setdefault(k,set()).add(quay)
+        wanted=set().union(*assignments.values()) if assignments else set(); coords={}
+        for e in elements(fetch(base+files[0],50000000),'Quay'):
+            q=e.get('id','')
+            if q not in wanted: continue
+            vals={local(x):x.text for x in e.iter() if local(x) in ('Latitude','Longitude')}
+            try:
+                lat,lon=float(vals['Latitude']),float(vals['Longitude'])
+                if 49<lat<54 and 2<lon<9: coords[q]=(lat,lon)
+            except (KeyError,ValueError,TypeError): pass
+        result={}
+        for k,qs in assignments.items():
+            if len(qs)==1 and next(iter(qs)) in coords:
+                lat,lon=coords[next(iter(qs))]; result[k]={'lat':lat,'lon':lon,'positionSource':'CHB NDOV'}
+        print('CHB gekoppeld:',len(result),'van',len(needed),flush=True)
+        return result
+    except Exception as exc:
+        print('CHB niet beschikbaar:',exc,flush=True); return {}
+
 def load_stop_coordinates():
     cached=old.get('stopCoordinates',{})
     for b in list(buses.values())+[f.get('latest',{}) for f in fleet.values()]:
@@ -256,13 +302,14 @@ def load_stop_coordinates():
     lookup={}
     for k in missing:
         for v in variants(k)|variants(needed[k].get('timingCode')): lookup.setdefault(v,set()).add(k)
+    cached.update(chb_coordinates(missing) if missing else {})
     candidates={}
     for url in ('https://gtfs.ovapi.nl/nl/gtfs-nl.zip',):
         try:
-            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.6'})
-            with urlopen(req,timeout=60) as response: raw=response.read(250_000_001)
+            req=Request(url,headers={'User-Agent':'BusRadarLimburg/4.6.7'})
+            with urlopen(req,timeout=90) as response: raw=response.read(400_000_001)
             print('GTFS download bytes:',len(raw),flush=True)
-            if len(raw)>250_000_000: raise ValueError('GTFS te groot')
+            if len(raw)>400_000_000: raise ValueError('GTFS te groot')
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
                 try: match_gtfs(z)
                 except Exception as exc: print('GTFS trajectkoppeling:',exc,flush=True)
@@ -278,12 +325,12 @@ def load_stop_coordinates():
             break
         except Exception as exc: print('GTFS halteposities niet beschikbaar:',exc,flush=True)
     for k,pts in candidates.items():
-        if len(pts)==1:
+        if len(pts)==1 and k not in cached:
             lat,lon=next(iter(pts)); cached[k]={'lat':lat,'lon':lon,'positionSource':'GTFS OVapi'}
     # Direct OVapi stop lookup by operator stop code; only accept explicit matching stop coordinates.
     def lookup_stop(k):
         try:
-            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.6'})
+            req=Request('https://v0.ovapi.nl/stopareacode/'+quote(k,safe=''),headers={'User-Agent':'BusRadarLimburg/4.6.7'})
             with urlopen(req,timeout=4) as response: obj=json.loads(response.read(2000000))
             found=[]
             def walk(o):
@@ -309,10 +356,19 @@ def load_stop_coordinates():
 def stop_position_from_record(r):
     return ('lat' in r and 'lon' in r) or ('rd-x' in r and 'rd-y' in r)
 
+test_path=Path('test-buses.json')
+test_data=old.get('testSnapshot') or load(test_path,{})
+test_items=test_data.get('buses',[])
+live_buses=buses
+buses={**buses,**{('test',i):b for i,b in enumerate(test_items)}}
 stop_coordinates=load_stop_coordinates()
 for b in buses.values():
     for r in b.get('stops',[]):
         if not stop_position_from_record(r): r.update(stop_coordinates.get(r['code'],{}))
+
+if test_items:
+    test_path.write_text(json.dumps(test_data,ensure_ascii=False,separators=(',',':')))
+buses=live_buses
 
 # Unknown transport is not silently classified as a bus.
 for b in buses.values():
@@ -356,5 +412,5 @@ for n,b in previous.items():
 diagnostics['retained']=sum(n not in observed for n in buses)
 for entry in fleet.values():
     for k in ('stops','routeShape'): entry.get('latest',{}).pop(k,None)
-result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names,'stopCoordinates':stop_coordinates}
+result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names,'stopCoordinates':stop_coordinates,'testSnapshot':test_data}
 Path('buses.json').write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))); print('Berichten:',messages,'Voertuigen:',len(buses))
