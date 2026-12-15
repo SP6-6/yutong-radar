@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="BusRadar"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#123d91"><title>BusRadar Limburg 4.6.9</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="BusRadar"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#123d91"><title>BusRadar Limburg 4.6.10</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
 :root{color-scheme:light dark;--bg:#edf3f1;--ink:#132b2b;--muted:#526a69;--glass:rgba(255,255,255,.78);--edge:rgba(255,255,255,.85);--accent:#007c72;--shadow:0 8px 32px #183e3520} @media(prefers-color-scheme:dark){:root{--bg:#101b22;--ink:#f0f7f6;--muted:#a9bfbe;--glass:rgba(24,40,48,.84);--edge:#ffffff26;--accent:#65e4c4;--shadow:0 8px 32px #0005}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,sans-serif}button,input,select{font:inherit;color:inherit;border:1px solid var(--edge);background:var(--glass);border-radius:20px;min-height:44px;padding:10px 14px}button{cursor:pointer}button:focus-visible{outline:2px solid var(--accent)}.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:var(--shadow);border-radius:26px}#map{position:fixed;inset:0;z-index:0}.top{position:fixed;z-index:500;top:calc(env(safe-area-inset-top) + 10px);left:12px;right:12px;padding:14px;max-width:680px;margin:auto}.row{display:flex;align-items:center;gap:8px}.grow{flex:1;min-width:0}h1{font-size:21px;letter-spacing:-.7px;margin:0}small,.muted{color:var(--muted);font-size:13px}input{width:100%;margin-top:8px}.filters{display:flex;gap:6px;overflow:auto;margin-top:8px}.filters button{white-space:nowrap;min-height:38px;padding:6px 12px}.active{color:var(--accent);font-weight:700}.sheet{position:fixed;z-index:600;bottom:calc(86px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:680px;margin:auto;padding:14px;max-height:42dvh;overflow:auto}.sheet.expanded{max-height:68dvh}.handle{width:36px;height:5px;border-radius:8px;background:var(--muted);margin:0 auto 10px;opacity:.5}nav{position:fixed;z-index:800;bottom:calc(10px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:680px;margin:auto;display:flex;padding:5px}nav button{flex:1;border:0;background:none;padding:7px 2px;font-size:11px}nav span{display:block;font-size:23px}.item{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--edge);padding:12px 0;width:100%;text-align:left;background:none;border-radius:0;border-left:0;border-right:0;border-top:0}.number{background:var(--accent);color:var(--bg);border-radius:12px;padding:9px;min-width:44px;text-align:center;font-weight:800}.marker{background:#007c72;color:white;border:2px solid white;border-radius:12px;padding:5px 9px;font-weight:800;box-shadow:0 3px 8px #0005;white-space:nowrap}.marker.old{background:#777}.stop{border-left:3px solid #87999b;padding:9px 12px}.passed{opacity:.55}.current{border-color:#3698e8;color:#3698e8}.next{border-color:var(--accent);color:var(--accent)}.photo{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:16px}a{color:var(--accent)}.leaflet-control-attribution{margin-bottom:0!important}.leaflet-bottom{bottom:calc(84px + env(safe-area-inset-bottom))}h2{font-size:19px;margin:8px 0}p{margin:8px 0}.maptools{position:fixed;right:16px;top:43%;z-index:550;display:grid;gap:6px}.maptools button{font-size:20px;padding:6px 12px} @media(prefers-reduced-motion:no-preference){.sheet{transition:max-height .2s}} html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none}#map{position:absolute;inset:0;height:100dvh;width:100%}.top{padding:9px 12px}.top h1{font-size:17px}.top input{margin:0;min-width:0}.top .searchrow{margin-top:5px}.top #filterPanel[hidden]{display:none}.glass{--glass:rgba(255,255,255,.66);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}@media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.70)}}.sheet{padding:0;display:flex;flex-direction:column;overflow:hidden;height:94px;max-height:calc(100dvh - 200px);transition:height .18s;bottom:calc(72px + env(safe-area-inset-bottom))}.sheet[data-size="1"]{height:40dvh}.sheet[data-size="2"]{height:calc(100dvh - 185px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.sheet #expand{flex:none;touch-action:none;min-height:32px!important}.sheet #content{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 14px 12px;-webkit-overflow-scrolling:touch;touch-action:pan-y}.sheet[data-size="0"] #content{overflow:hidden}.sheet[data-size="0"] #content>*:not(:first-child){display:none}nav{bottom:calc(5px + env(safe-area-inset-bottom));padding:2px}nav button{min-height:52px;padding:3px 1px}.maptools{top:35%;right:12px}.leaflet-bottom{bottom:calc(170px + env(safe-area-inset-bottom))}html,body{background:transparent}#map{position:fixed;height:auto;inset:0}.glass{backdrop-filter:blur(10px) saturate(145%);-webkit-backdrop-filter:blur(10px) saturate(145%);--glass:rgba(255,255,255,.82)}@media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.78)}}.marker{font-size:12px;padding:3px 6px;border-radius:8px}.top{top:calc(env(safe-area-inset-top) + 4px)}.sheet[data-size="0"] #content>*:not(:first-child){display:none} .glass{backdrop-filter:blur(8px) saturate(135%);-webkit-backdrop-filter:blur(8px) saturate(135%)} .marker{font-size:12px;padding:3px 6px;border-radius:9px} html,body{background:#e5e9df;position:fixed;inset:0;width:100%;height:100%;margin:0;overflow:hidden} #map{position:fixed;inset:0;width:auto;height:auto;min-height:0;background:#e5e9df} .glass{backdrop-filter:none;-webkit-backdrop-filter:none;--glass:rgba(255,255,255,.91)} @media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.91)}} .top{top:calc(env(safe-area-inset-top,0px) + 4px)} nav{bottom:calc(env(safe-area-inset-bottom,0px) + 4px)} .sheet{bottom:calc(env(safe-area-inset-bottom,0px) + 68px)} @media(display-mode:standalone){html,body{height:auto;min-height:100%;} #map{bottom:0;height:auto;min-height:100%;} } 
 /* Single full-screen containing block; safe areas apply only to controls. */
 html{position:static!important;width:100%;height:100%;min-height:0!important;background:#e5e9df;overflow:hidden}
@@ -92,7 +92,252 @@ html[data-theme="light"] .sheet .item{color:#142b55;border-color:#123d9130}
 html[data-theme="light"] .route-popup .leaflet-popup-content-wrapper,html[data-theme="light"] .route-popup .leaflet-popup-tip{background:#fff;color:#142b55;border-color:#123d9130}
 html[data-theme="light"] .route-popup .popupRow span,html[data-theme="light"] .route-popup .popupNote,html[data-theme="light"] .route-popup .leaflet-popup-close-button{color:#52678a!important}
 html[data-theme="light"] .route-popup .popupRow{border-color:#123d9120}
-</style><script>document.documentElement.classList.toggle("standalone",navigator.standalone===true||matchMedia("(display-mode: standalone)").matches);</script></head><body><div id="map"></div><header class="top glass"><div class="row"><div class="grow"><h1>BusRadar <span style="color:var(--accent)">Limburg</span> <span class="version">4.6.9</span></h1><small id="status">Gegevens ophalen…</small></div><button id="refresh" aria-label="Vernieuwen">↻</button></div><div class="row searchrow"><input id="search" class="grow" placeholder="Zoek lijn of bus"><button id="filterToggle" aria-expanded="false">Filters</button></div><div id="filterPanel" hidden><label style="display:block;font-size:13px;margin:6px 0"><input type="checkbox" id="unknownConcession" style="width:auto;min-height:0"> Toon bussen met onbekende concessie (regio Limburg)</label><div class="row" style="margin-top:8px"><select id="region" class="grow"><option value="all">Heel Limburg</option><option value="south" selected>Zuid-Limburg</option><option value="middle">Midden-Limburg</option><option value="north">Noord-Limburg</option></select><button id="fit">Toon bussen</button></div><div class="filterextra"><select id="typeFilter" aria-label="Bustype"><option value="">Alle bustypes</option></select><select id="fuelFilter" aria-label="Aandrijving"><option value="">Alle aandrijvingen</option></select><select id="theme" aria-label="Weergave"><option value="auto">Automatisch</option><option value="light">Licht</option><option value="dark">Donker</option></select><button id="testMode">Testmodus starten</button><button id="clearFilters">Wis filters</button></div><div class="filters" id="filters"></div></div></header><div class="maptools"><button id="plus" aria-label="Inzoomen">+</button><button id="minus" aria-label="Uitzoomen">−</button><button id="locate" aria-label="Mijn locatie">⌖</button></div><section class="sheet glass" id="sheet" data-size="0"><button id="expand" style="width:100%;min-height:24px;padding:0;background:none;border:0" aria-label="Paneel vergroten"><div class="handle"></div></button><div id="content"></div></section><nav class="glass" id="nav"></nav><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script><script>
+
+/* Over de app — de kaart en het geopende paneel blijven eronder staan. */
+#aboutOpen,.aboutClose{display:grid;place-items:center;min-width:44px;width:44px;height:44px;padding:0;flex:none;border-radius:50%}
+#aboutOpen svg,#about svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#aboutOpen:focus-visible,#about :focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@media(max-width:350px){.top .row:first-child{gap:5px}.top .version{display:none}.top h1{font-size:16px}}
+#about{
+  --paper:#092866;--primary:#fff;--secondary:#d7e5ff;--rule:#afcdff40;--link:#bad8ff;
+  color:var(--primary);background:var(--paper);border:0;padding:0;overflow:hidden;
+  width:min(36rem,calc(100% - 32px));height:min(53rem,90vh);height:min(53rem,90dvh);
+  max-width:none;max-height:none;box-shadow:0 16px 70px #00102c55;border-radius:25px;
+  margin:auto;position:fixed;inset:0;font:1rem/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --pad:clamp(18px,5vw,28px);overflow-wrap:anywhere;overscroll-behavior:contain
+}
+html[data-theme="light"] #about{--paper:#fff;--primary:#112b56;--secondary:#435e84;--rule:#d8e3f3;--link:#12479d}
+#about[open]{display:flex;flex-direction:column}
+#about::backdrop{background:rgba(2,15,46,.65)}
+#about .aboutBar{display:flex;align-items:center;justify-content:space-between;flex:none;gap:12px;padding:9px calc(var(--pad) - 5px) 7px var(--pad);background:#123d91;color:white}
+#aboutTitle{font-size:1.0625rem;line-height:1.25;font-weight:650;letter-spacing:-.02em;margin:0}
+#about .aboutClose{background:#ffffff14;color:white;border:1px solid #ffffff50}
+#about .aboutClose:active,#aboutOpen:active{background:#ffffff40}
+#aboutScroll{flex:auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scroll-padding-block:16px}
+#aboutScroll:focus-visible{outline-offset:-3px;outline-color:var(--link)}
+#about .aboutHero{background:radial-gradient(circle at 102% 18%,transparent 0 46px,#699efa40 47px 48px,transparent 49px 76px,#699efa40 77px 78px,transparent 79px 106px,#699efa40 107px 108px,transparent 109px),linear-gradient(#123d91,#0b327e);color:white;padding:13px var(--pad) 21px;border-bottom:3px solid #d5253a}
+#about .aboutBrand{display:flex;align-items:center;gap:15px}
+#about .aboutBrand img{display:block;width:clamp(56px,16vw,76px);height:auto;aspect-ratio:1;border-radius:23%;border:1px solid #ffffff3d;box-shadow:0 4px 10px #001e5c4d}
+#about .aboutBrand img[hidden]{display:none}
+#about h3{margin:0;font-size:1.19rem;line-height:1.25;letter-spacing:-.024em}
+#about .aboutBrand h3{font-size:clamp(1.25rem,5.65vw,1.56rem);letter-spacing:-.035em;text-wrap:balance}
+#about .aboutVersion{color:#dceaff;font-size:.922rem;margin-top:3px;font-variant-numeric:tabular-nums}
+#about p{margin:0}
+#about .aboutHero p{margin-top:16px;color:#f2f7ff}
+#about .aboutInner{padding:24px var(--pad) calc(24px + env(safe-area-inset-bottom,0px))}
+#about .aboutStamp{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;color:var(--secondary);margin:7px 0 15px;font-size:.92rem;font-variant-numeric:tabular-nums}
+#about .aboutStamp time{font-weight:600;color:var(--primary)}
+#about .aboutLegend{padding:0;list-style:none;margin:14px 0;display:grid;gap:9px}
+#about .aboutLegend li{display:flex;gap:12px;align-items:center}
+#about .aboutLegend li>span:last-child{margin-left:auto;text-align:right;font-size:.95rem;color:var(--secondary);font-variant-numeric:tabular-nums;white-space:nowrap}
+#about .marker{flex:none;min-width:38px;height:28px;font-size:.91rem;border-width:1.5px;border-radius:8px;box-shadow:0 1px 3px #00133221}
+#about .aboutNote{margin:14px 0 22px;color:var(--secondary)}
+#about details{border-top:1px solid var(--rule)}
+#about details:last-of-type{border-bottom:1px solid var(--rule)}
+#about summary{cursor:pointer;list-style:none;display:flex;align-items:center;min-height:57px;gap:12px;padding:14px 2px;font-weight:620;line-height:1.38;letter-spacing:-.01em}
+#about summary::-webkit-details-marker{display:none}
+#about summary svg{color:var(--link)}
+#about summary:after{content:'';margin:-4px 4px 0 auto;flex:none;width:7px;height:7px;transform:rotate(45deg);border:solid var(--secondary);border-width:0 2px 2px 0}
+#about details[open] summary:after{transform:rotate(225deg);margin-top:4px}
+#about details[open] summary{color:var(--link)}
+#about .aboutText{color:var(--secondary);padding:0 1px 18px}
+#about .aboutText p+p{margin-top:12px}
+#about strong{color:var(--primary);font-weight:620}
+#about a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+#about .aboutCredits{margin:16px 0 0;padding:0;list-style:none}
+#about .aboutCredits li{padding:10px 0;border-top:1px solid var(--rule);font-size:.92rem}
+#about .aboutCredits li>a:first-child{display:block;font-size:1rem;font-weight:600;margin-bottom:3px}
+#about .aboutFooter{font-size:.91rem;line-height:1.5;margin:20px auto 0;color:var(--secondary)}
+@media(max-width:620px),(max-height:560px){
+  #about{width:100%;height:100%;height:100dvh;border-radius:0}
+  #about .aboutBar{padding-top:calc(6px + env(safe-area-inset-top,0px))}
+  #about{--pad:max(18px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px),5vw)}
+}
+@media(max-width:350px){#about .aboutLegend li{gap:8px}#about .aboutBrand{gap:11px}}
+</style><script>document.documentElement.classList.toggle("standalone",navigator.standalone===true||matchMedia("(display-mode: standalone)").matches);</script></head><body><div id="map"></div><header class="top glass"><div class="row"><div class="grow"><h1>BusRadar <span style="color:var(--accent)">Limburg</span> <span class="version">4.6.10</span></h1><small id="status">Gegevens ophalen…</small></div><button type="button" id="aboutOpen" aria-label="Over BusRadar Limburg" title="Over BusRadar Limburg" aria-haspopup="dialog" aria-controls="about">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M11 11h1v5.5m-1 0h2.25"/><circle cx="12" cy="7.5" r=".4" stroke-width="2.1"/></svg>
+</button>
+<button id="refresh" aria-label="Vernieuwen">↻</button></div><div class="row searchrow"><input id="search" class="grow" placeholder="Zoek lijn of bus"><button id="filterToggle" aria-expanded="false">Filters</button></div><div id="filterPanel" hidden><label style="display:block;font-size:13px;margin:6px 0"><input type="checkbox" id="unknownConcession" style="width:auto;min-height:0"> Toon bussen met onbekende concessie (regio Limburg)</label><div class="row" style="margin-top:8px"><select id="region" class="grow"><option value="all">Heel Limburg</option><option value="south" selected>Zuid-Limburg</option><option value="middle">Midden-Limburg</option><option value="north">Noord-Limburg</option></select><button id="fit">Toon bussen</button></div><div class="filterextra"><select id="typeFilter" aria-label="Bustype"><option value="">Alle bustypes</option></select><select id="fuelFilter" aria-label="Aandrijving"><option value="">Alle aandrijvingen</option></select><select id="theme" aria-label="Weergave"><option value="auto">Automatisch</option><option value="light">Licht</option><option value="dark">Donker</option></select><button id="testMode">Testmodus starten</button><button id="clearFilters">Wis filters</button></div><div class="filters" id="filters"></div></div></header><div class="maptools"><button id="plus" aria-label="Inzoomen">+</button><button id="minus" aria-label="Uitzoomen">−</button><button id="locate" aria-label="Mijn locatie">⌖</button></div><section class="sheet glass" id="sheet" data-size="0"><button id="expand" style="width:100%;min-height:24px;padding:0;background:none;border:0" aria-label="Paneel vergroten"><div class="handle"></div></button><div id="content"></div></section><nav class="glass" id="nav"></nav>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <header class="aboutBar">
+    <h2 id="aboutTitle">Over de app</h2>
+    <button class="aboutClose" id="aboutClose" type="button" aria-label="Sluiten" autofocus>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </header>
+  <div id="aboutScroll" role="region" aria-label="Informatie over BusRadar Limburg" tabindex="0">
+    <div class="aboutHero">
+      <div class="aboutBrand">
+        <img src="icon.png" alt="" width="76" height="76" onerror="this.hidden=true">
+        <div>
+          <h3>BusRadar Limburg</h3>
+          <div class="aboutVersion">Versie <span id="aboutVersion"></span></div>
+        </div>
+      </div>
+      <p>Volg de bussen van Arriva in Limburg op de kaart. Tik op een bus voor de route, haltes en voertuiggegevens.</p>
+    </div>
+    <div class="aboutInner">
+      <h3>Hoe actueel is de kaart?</h3>
+      <div class="aboutStamp"><span id="aboutStatus">Nog geen meting beschikbaar</span><time id="aboutTime" hidden></time></div>
+      <p id="aboutInterval">Zolang je de app in beeld hebt, controleert BusRadar elke 30 seconden of er nieuwe metingen zijn.</p>
+      <ul class="aboutLegend" aria-label="Leeftijd van de laatste buspositie">
+        <li><span class="marker" aria-hidden="true">43</span><span>Blauw</span><span>0–4 min</span></li>
+        <li><span class="marker warm" aria-hidden="true">43</span><span>Okergeel</span><span>5–9 min</span></li>
+        <li><span class="marker old" aria-hidden="true">43</span><span>Grijs</span><span>10–19 min</span></li>
+      </ul>
+      <p class="aboutNote">De kleur van het lijnnummer geeft aan hoe oud de positie is. Na 20 minuten verdwijnt de bus van de kaart, ook als hij nog rijdt.</p>
+      <details>
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+          Waarom zie ik mijn bus niet?
+        </summary>
+        <div class="aboutText">
+          <p>De kaart start in Zuid-Limburg. Kies bij <strong>Filters</strong> de regio <strong>Heel Limburg</strong>, tik op <strong>Wis filters</strong> en daarna op <strong>Toon bussen</strong>.</p>
+          <p>Zoek op lijn, bestemming, wagennummer, bustype of kenteken. Ontbreekt een recente positie, dan kun je bij <strong>Historie</strong> kijken of er een eerdere meting is.</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.3"/><circle cx="19" cy="18" r="2.3"/><path d="M7.5 6H16a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8.5"/></svg>
+          Hoe lees ik de route?
+        </summary>
+        <div class="aboutText">
+          <p>Open <strong>Ritinformatie</strong> en tik op <strong>Bekijk hele route</strong>. De grijze lijn loopt tot de laatst gemelde halte. De blauwe lijn toont de resterende route. Is de voortgang onbekend, dan is de hele route blauw.</p>
+          <p>Een stippellijn verbindt bekende haltes als de exacte route ontbreekt. Tik op een halte voor de tijden. Een <strong>schatting</strong> gebruikt de laatst gemelde afwijking van de dienstregeling.</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.65 3.6 3 8 3s8-1.35 8-3v-13M4 12c0 1.65 3.6 3 8 3s8-1.35 8-3"/></svg>
+          Gegevens en kaart
+        </summary>
+        <div class="aboutText">
+          <p><strong>Ritten en posities</strong> komen uit gegevens van NDOV en OVapi. BusRadar gebruikt waar beschikbaar de geplande route uit de dienstregeling (GTFS). Regiogrenzen zijn bij benadering.</p>
+          <p><strong>Bustypes en kentekens</strong> komen onder meer van <a href="https://busposities.nl/materieel/ARR" target="_blank" rel="noopener noreferrer">Busposities</a> en <a href="https://www.bus-planet.com/europe/netherlands/arriva-limburg/arriva-limburg-serie-9001-9103/" target="_blank" rel="noopener noreferrer">Bus-Planet</a>. Bij een bekend kenteken kun je onder <strong>Voertuiginformatie</strong> gegevens uit <a href="https://opendata.rdw.nl/" target="_blank" rel="noopener noreferrer">RDW Open Data</a> opvragen.</p>
+          <p><strong>Kaart</strong> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap-bijdragers</a>. De app gebruikt <a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet</a> en <a href="https://proj4js.org/" target="_blank" rel="noopener noreferrer">Proj4js</a>.</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h3l1.5-2h5L16 6h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="4"/></svg>
+          Foto’s en licenties
+        </summary>
+        <div class="aboutText">
+          <p>De foto’s van Wikimedia Commons laten het bustype zien. Het wagennummer op de foto kan afwijken. Tik op een bustype voor de originele foto of op de licentie voor de gebruiksvoorwaarden.</p>
+          <ul class="aboutCredits" id="aboutCredits"></ul>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg>
+          Locatie en privacy
+        </summary>
+        <div class="aboutText">
+          <p>Je browser bewaart je favoriete lijnen en de gekozen weergave op dit apparaat. BusRadar vraagt je locatie alleen op als je op het vizier <strong>⌖</strong> voor je eigen locatie tikt. Daarmee centreert de app de kaart.</p>
+          <p>Je browser haalt de kaart op bij OpenStreetMap en de foto’s bij Wikimedia Commons. Als je <strong>RDW-voertuiggegevens</strong> opent, stuurt de app het kenteken van de bus naar de RDW.</p>
+        </div>
+      </details>
+      <p class="aboutFooter">BusRadar Limburg is een onafhankelijk project. Raadpleeg Arriva voor reisadvies en wijzigingen in de dienstregeling.</p>
+    </div>
+  </div>
+</dialog>
+<script>
+const photos={"VDL Citea SLF-120 Electric": {"model": "VDL Citea SLF-120 Electric", "file": "Arriva_9601-III.jpg", "year": 2016, "author": "Jan Oosterhuis", "license": "3.0", "kind": "by-sa"}, "VDL Citea LLE-99 Electric": {"model": "VDL Citea LLE-99 Electric", "file": "Arriva_9661-III.jpg", "year": 2016, "author": "Jan Oosterhuis", "license": "3.0", "kind": "by-sa"}, "VDL Citea LLE-99": {"model": "VDL Citea LLE-99", "file": "Arriva_9171_te_Maastricht.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "VDL Citea LLE-120": {"model": "VDL Citea LLE-120", "file": "Arriva_9066_te_Gulpen.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "VDL Citea SLF-120": {"model": "VDL Citea SLF-120", "file": "Arriva_9316_te_Maastricht.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "Volvo 8900 LE": {"model": "Volvo 8900 LE", "file": "Venlo_busstation_Arriva_377_Roermond_via_Kessel_-_Flickr_-_Rob_Dammers.jpg", "year": 2018, "author": "Rob Dammers", "license": "2.0", "kind": "by"}, "VDL Citea LLE-115 Electric": {"model": "VDL Citea LLE-115 Electric", "file": "StadsbusArriva9745.jpg", "year": 2019, "author": "Stadsbus", "license": "4.0", "kind": "by-sa"}};
+/* Keep the information page usable even when the map libraries are unavailable. */
+const aboutPage = (() => {
+  const page = document.getElementById('about');
+  const opener = document.getElementById('aboutOpen');
+  const scroller = document.getElementById('aboutScroll');
+  const status = document.getElementById('aboutStatus');
+  const time = document.getElementById('aboutTime');
+  const interval = document.getElementById('aboutInterval');
+  const normalInterval = interval.textContent;
+  const version = document.querySelector('.top .version').textContent;
+  document.getElementById('aboutVersion').textContent = version;
+  const appTitle = document.title;
+
+  const credits = document.getElementById('aboutCredits');
+  function creditLink(label, url) {
+    const link = document.createElement('a');
+    link.textContent = label;
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
+  const sorted = Object.values(photos).sort((a,b) => a.model.localeCompare(b.model, 'nl', {numeric:true}));
+  for (const photo of sorted) {
+    const item = document.createElement('li');
+    const original = 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(photo.file);
+    const license = 'https://creativecommons.org/licenses/' + photo.kind + '/' + photo.license + '/';
+    item.append(creditLink(photo.model, original), photo.author + ' · ' + photo.year + ' · ',
+      creditLink('CC ' + photo.kind.toUpperCase() + ' ' + photo.license, license));
+    credits.append(item);
+  }
+
+  function show() {
+    if (page.open) return;
+    document.title = 'Over de app · ' + appTitle;
+    page.showModal();
+    scroller.scrollTop = 0;
+  }
+  function hide() {
+    if (!page.open) return;
+    page.close();
+    document.title = appTitle;
+    opener.focus({preventScroll:true});
+  }
+  function sync() {
+    if (location.hash === '#over') show();
+    else hide();
+  }
+  function dismiss() {
+    hide();
+    if (location.hash !== '#over') return;
+    if (history.state?.busRadarAbout) history.back();
+    else history.replaceState(history.state, '', location.pathname + location.search);
+  }
+  opener.addEventListener('click', () => {
+    if (location.hash !== '#over') {
+      try {history.pushState({busRadarAbout:true}, '', '#over')} catch {}
+    }
+    show();
+  });
+  document.getElementById('aboutClose').addEventListener('click', dismiss);
+  page.addEventListener('cancel', event => {event.preventDefault(); dismiss()});
+  page.addEventListener('click', event => {
+    if (event.target !== page) return;
+    const rect = page.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dismiss();
+  });
+  window.addEventListener('popstate', sync);
+  window.addEventListener('hashchange', sync);
+  sync();
+
+  function update(snapshot, test, failed) {
+    const timestamp = Date.parse(snapshot.updated);
+    const hasTime = Number.isFinite(timestamp);
+    time.hidden = !hasTime;
+    if (hasTime) {
+      const reading = new Date(timestamp);
+      time.dateTime = reading.toISOString();
+      time.textContent = reading.toLocaleString('nl-NL', {day:'numeric', month:'short', year:'numeric',hour:'2-digit',minute:'2-digit'});
+    } else {
+      time.removeAttribute('datetime');
+      time.textContent = '';
+    }
+    status.textContent = test ? 'Testmodus · opgeslagen meting' :
+      failed ? (hasTime ? 'Ophalen mislukt · vorige meting' : 'Ophalen mislukt') :
+      !hasTime ? 'Nog geen meting beschikbaar' :
+      snapshot.connected ? 'Laatste meting' : 'Geen verbinding · vorige meting';
+    interval.textContent = test ?
+      'Je bekijkt een opgeslagen rit. De kleuren tonen de leeftijd van de posities op het moment van die meting. Zet de testmodus uit bij Filters om terug te gaan naar de actuele kaart.' : normalInterval;
+  }
+  return {update};
+})();
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script><script>
 const $=id=>document.getElementById(id), map=L.map('map',{zoomControl:false}).setView([50.9,5.95],11), layer=L.layerGroup().addTo(map);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);proj4.defs('EPSG:28992','+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.4171,50.3319,465.5524,-0.398957,0.343988,-1.8774,4.0725 +units=m +no_defs');let data={},tab='Kaart',filter='',selected=null,busy=false,visible=[],failed=false;let fav=['42','43','47'];try{fav=JSON.parse(localStorage.getItem('busFav')||'null')||fav}catch{}function el(tag,t,p,c){let e=document.createElement(tag);e.textContent=t;if(c)e.className=c;p.append(e);return e}function btn(t,p,fn,c){let e=el('button',t,p,c);e.onclick=fn;return e}function pos(b){let x=Number(b['rd-x']),y=Number(b['rd-y']);if(!(x>0&&y>0))return null;let [lon,lat]=proj4('EPSG:28992','EPSG:4326',[x,y]);return Number.isFinite(lat)&&Number.isFinite(lon)?[lat,lon]:null}function region(b){let p=pos(b);if(!p)return false;let [a,o]=p;return $('region').value==='all'||$('region').value===(a<51.15?'south':a<51.4?'middle':'north')}function referenceTime(){return testMode?Date.parse(data.updated):Date.now()}
 function age(b){const delta=referenceTime()-Date.parse(b?.updated);return Number.isFinite(delta)&&delta>=-120000?Math.max(0,Math.floor(delta/60000)):Infinity}
 function isCurrent(b){return age(b)<20}
@@ -144,10 +389,13 @@ function routePanel(b,p){let stops=b.stops||[],idx=stopIndex(b,stops);el('h2',te
 let sectionVehicle=null;const sectionState={rit:false,voertuig:false};
 function section(p,key,title){let d=el('details','',p,'infoSection');el('summary',title,d);d.open=sectionState[key];d.ontoggle=()=>{if(d.isConnected)sectionState[key]=d.open};return el('div','',d,'sectionBody')}
 function infoGroup(p,title,fields){let valid=fields.filter(([k,v])=>v!=null&&v!=='');if(!valid.length)return;el('h3',title,p);for(let [k,v] of valid){let r=el('div','',p,'infoRow');el('span',k,r,'muted');el('strong',String(v),r)}}
-function detail(b,p){if(sectionVehicle!==String(b.vehicle)){sectionVehicle=String(b.vehicle);sectionState.rit=sectionState.voertuig=false}el('h2','Lijn '+(b.line||'onbekend')+' · '+(b.destination||'Bestemming onbekend'),p);el('p','Wagen '+b.vehicle+' · '+(registrationFor(b)||'Kenteken onbekend'),p);btn('‹ Alle bussen',p,()=>{selected=null;sectionVehicle=null;render()});if(age(b)>=20)el('p','Historische positie — niet meer actueel.',p,'muted');el('p','Meting: '+(Number.isFinite(age(b))?age(b)+' min oud':'onbekend')+(age(b)>=5?' · verouderd':''),p);if(age(b)<5&&b.punctuality!=null&&String(b.punctuality).trim()!==''&&Number.isFinite(Number(b.punctuality))){let n=Math.round(Number(b.punctuality)/60);el('p',n===0?'Op tijd (afgerond)':Math.abs(n)+' min '+(n>0?'te laat':'te vroeg'),p)}let rit=section(p,'rit','Ritinformatie');routePanel(b,rit);let v=section(p,'voertuig','Voertuiginformatie');el('h2',model(b),v);const photo=b.concession==='Limburg' ? photos[model(b)] : null;if(photo){let figure=el('figure','',v);figure.style.margin='12px 0';let im=el('img','',figure,'photo');im.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(photo.file)+'?width=640';im.alt='Voorbeeldfoto van '+photo.model;im.loading='lazy';im.onerror=()=>{im.remove();el('p','Foto tijdelijk niet bereikbaar.',figure,'muted')};let cap=el('figcaption','Voorbeeldfoto van dit bustype · '+photo.year+' · Foto: '+photo.author+' · Wikimedia Commons · ',figure,'muted');let a=el('a','Bron',cap);a.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.file);a.target='_blank';a.rel='noopener';let l=el('a',' · CC '+(photo.kind==='by'?'BY ':'BY-SA ')+photo.license,cap);l.href='https://creativecommons.org/licenses/'+photo.kind+'/'+photo.license+'/';l.target='_blank';l.rel='noopener'}else el('p','▣ Geen gecontroleerde voorbeeldfoto van dit bustype beschikbaar.',v,'muted');infoGroup(v,'Identificatie',[['Wagennummer',b.vehicle],['Kenteken',registrationFor(b)],['Bustype',model(b)]]);infoGroup(v,'Exploitatie',[['Vervoerder','Arriva'],['Concessie',b.concession||'Onbekend']]);infoGroup(v,'Aandrijving en milieu',[['Aandrijving',b.fuel]]);infoGroup(v,'Technische gegevens',[['Bouwjaar',b.year]]);rdwPanel(b,v);el('h3','Bronvermeldingen',v);if(b.source){let a=el('a','Materieelbron',v);a.href=b.source;a.target='_blank';a.rel='noopener'}btn(follow===String(b.vehicle)?'Stop volgen':'Volg deze bus',p,()=>{follow=follow===String(b.vehicle)?null:String(b.vehicle);if(follow&&pos(b))map.panTo(pos(b));render()});}const photos={"VDL Citea SLF-120 Electric": {"model": "VDL Citea SLF-120 Electric", "file": "Arriva_9601-III.jpg", "year": 2016, "author": "Jan Oosterhuis", "license": "3.0", "kind": "by-sa"}, "VDL Citea LLE-99 Electric": {"model": "VDL Citea LLE-99 Electric", "file": "Arriva_9661-III.jpg", "year": 2016, "author": "Jan Oosterhuis", "license": "3.0", "kind": "by-sa"}, "VDL Citea LLE-99": {"model": "VDL Citea LLE-99", "file": "Arriva_9171_te_Maastricht.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "VDL Citea LLE-120": {"model": "VDL Citea LLE-120", "file": "Arriva_9066_te_Gulpen.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "VDL Citea SLF-120": {"model": "VDL Citea SLF-120", "file": "Arriva_9316_te_Maastricht.jpg", "year": 2018, "author": "Lijn 45", "license": "4.0", "kind": "by-sa"}, "Volvo 8900 LE": {"model": "Volvo 8900 LE", "file": "Venlo_busstation_Arriva_377_Roermond_via_Kessel_-_Flickr_-_Rob_Dammers.jpg", "year": 2018, "author": "Rob Dammers", "license": "2.0", "kind": "by"}, "VDL Citea LLE-115 Electric": {"model": "VDL Citea LLE-115 Electric", "file": "StadsbusArriva9745.jpg", "year": 2019, "author": "Stadsbus", "license": "4.0", "kind": "by-sa"}};let follow=null;function options(id,values){let e=$(id),v=e.value;for(const x of values){if(x&&!Array.from(e.options).some(o=>o.value===x)){let o=document.createElement('option');o.value=x;o.textContent=x;e.append(o)}}e.value=v}function recentBuses(){const byVehicle=new Map();for(const raw of data.buses||[]){const b=enrich(raw);if(!isCurrent(b)||!bus(b)||!region(b))continue;const k=String(b.vehicle),old=byVehicle.get(k);if(!old||Date.parse(b.updated)>Date.parse(old.updated))byVehicle.set(k,b)}return [...byVehicle.values()]}
+function detail(b,p){if(sectionVehicle!==String(b.vehicle)){sectionVehicle=String(b.vehicle);sectionState.rit=sectionState.voertuig=false}el('h2','Lijn '+(b.line||'onbekend')+' · '+(b.destination||'Bestemming onbekend'),p);el('p','Wagen '+b.vehicle+' · '+(registrationFor(b)||'Kenteken onbekend'),p);btn('‹ Alle bussen',p,()=>{selected=null;sectionVehicle=null;render()});if(age(b)>=20)el('p','Historische positie — niet meer actueel.',p,'muted');el('p','Meting: '+(Number.isFinite(age(b))?age(b)+' min oud':'onbekend')+(age(b)>=5?' · verouderd':''),p);if(age(b)<5&&b.punctuality!=null&&String(b.punctuality).trim()!==''&&Number.isFinite(Number(b.punctuality))){let n=Math.round(Number(b.punctuality)/60);el('p',n===0?'Op tijd (afgerond)':Math.abs(n)+' min '+(n>0?'te laat':'te vroeg'),p)}let rit=section(p,'rit','Ritinformatie');routePanel(b,rit);let v=section(p,'voertuig','Voertuiginformatie');el('h2',model(b),v);const photo=b.concession==='Limburg' ? photos[model(b)] : null;if(photo){let figure=el('figure','',v);figure.style.margin='12px 0';let im=el('img','',figure,'photo');im.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(photo.file)+'?width=640';im.alt='Voorbeeldfoto van '+photo.model;im.loading='lazy';im.onerror=()=>{im.remove();el('p','Foto tijdelijk niet bereikbaar.',figure,'muted')};let cap=el('figcaption','Voorbeeldfoto van dit bustype · '+photo.year+' · Foto: '+photo.author+' · Wikimedia Commons · ',figure,'muted');let a=el('a','Bron',cap);a.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.file);a.target='_blank';a.rel='noopener';let l=el('a',' · CC '+(photo.kind==='by'?'BY ':'BY-SA ')+photo.license,cap);l.href='https://creativecommons.org/licenses/'+photo.kind+'/'+photo.license+'/';l.target='_blank';l.rel='noopener'}else el('p','▣ Geen gecontroleerde voorbeeldfoto van dit bustype beschikbaar.',v,'muted');infoGroup(v,'Identificatie',[['Wagennummer',b.vehicle],['Kenteken',registrationFor(b)],['Bustype',model(b)]]);infoGroup(v,'Exploitatie',[['Vervoerder','Arriva'],['Concessie',b.concession||'Onbekend']]);infoGroup(v,'Aandrijving en milieu',[['Aandrijving',b.fuel]]);infoGroup(v,'Technische gegevens',[['Bouwjaar',b.year]]);rdwPanel(b,v);el('h3','Bronvermeldingen',v);if(b.source){let a=el('a','Materieelbron',v);a.href=b.source;a.target='_blank';a.rel='noopener'}btn(follow===String(b.vehicle)?'Stop volgen':'Volg deze bus',p,()=>{follow=follow===String(b.vehicle)?null:String(b.vehicle);if(follow&&pos(b))map.panTo(pos(b));render()});}
+let follow=null;function options(id,values){let e=$(id),v=e.value;for(const x of values){if(x&&!Array.from(e.options).some(o=>o.value===x)){let o=document.createElement('option');o.value=x;o.textContent=x;e.append(o)}}e.value=v}function recentBuses(){const byVehicle=new Map();for(const raw of data.buses||[]){const b=enrich(raw);if(!isCurrent(b)||!bus(b)||!region(b))continue;const k=String(b.vehicle),old=byVehicle.get(k);if(!old||Date.parse(b.updated)>Date.parse(old.updated))byVehicle.set(k,b)}return [...byVehicle.values()]}
 function matchesFilters(b){const q=$('search').value.trim().toLowerCase(),k=plate(q);if($('typeFilter').value&&model(b)!==$('typeFilter').value)return false;if($('fuelFilter').value&&b.fuel!==$('fuelFilter').value)return false;return !q||[b.line,b.vehicle,b.destination,model(b),registrationFor(b)].join(' ').toLowerCase().includes(q)||(k!==null&&k===plate(registrationFor(b)))}
 function selectBus(b){if(!selected||String(selected.vehicle)!==String(b.vehicle)){routeEnabled=true;routePopup=null;sectionVehicle=null;$('content').scrollTop=0}selected=b;tab='Kaart';setSize(1);render()}
-function render(){const all=recentBuses();options('typeFilter',all.map(model));options('fuelFilter',all.map(b=>b.fuel));const matching=all.filter(matchesFilters);visible=matching.filter(b=>!filter||String(b.line)===filter);
+function render(){
+ aboutPage.update(data,testMode,failed);
+ const all=recentBuses();options('typeFilter',all.map(model));options('fuelFilter',all.map(b=>b.fuel));const matching=all.filter(matchesFilters);visible=matching.filter(b=>!filter||String(b.line)===filter);
  if(selected){const current=visible.find(b=>String(b.vehicle)===String(selected.vehicle));if(current)selected=current;else{selected=null;sectionVehicle=null;routePopup=null;if(tab==='Kaart')setSize(0)}}
  if(follow&&!all.some(b=>String(b.vehicle)===follow))follow=null;
  $('status').textContent=testMode?'TESTMODUS – geen live gegevens':(failed?'Ophalen mislukt · ':data.connected?'Laatste meting · ':'Geen verbinding · ')+(data.updated?new Date(data.updated).toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'}):'—');$('filters').replaceChildren();['',...fav].forEach(n=>btn(n||'Alle',$('filters'),()=>{filter=n;selected=null;render()},filter===n?'active':''));
