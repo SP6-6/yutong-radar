@@ -13,7 +13,7 @@ def load(path,default):
 def collect_live():
     global old,fleet,lines,registry,buses,messages,errors
     old=load('buses.json',{})
-    fleet=old.get('fleet',{})
+    fleet=load('history.json',{}).get('fleet') or old.get('fleet',{})
     lines=load('lines.json',{})
     registry=load('vehicles.json',{})
     buses={}; messages=errors=0
@@ -140,7 +140,7 @@ CACHE=Path('.busradar-cache')
 GTFS_BASE='https://gtfs.ovapi.nl/nl/'
 CHB_BASE='https://data.ndovloket.nl/haltes/'
 NL=ZoneInfo('Europe/Amsterdam')
-UA='BusRadarLimburg/4.6.8 (github.com/SP6-6/yutong-radar)'
+UA='BusRadarLimburg/4.7.0 (github.com/SP6-6/yutong-radar)'
 
 def write_json(path,obj):
     path=Path(path); tmp=path.with_name(path.name+'.tmp')
@@ -568,10 +568,32 @@ def load_stop_coordinates(live,test,previous_cache):
     return cached
 
 
+VERSION='4.7.0'
+HISTORY_KEYS=('updated','line','destination','journeynumber')  # alleen wat het tabblad Historie toont
+HISTORY_POINTS=50   # meetpunten per voertuig
+HISTORY_DAYS=14     # voertuigen die langer niet gezien zijn verdwijnen uit de historie
+
+def slim_point(r): return {k:r[k] for k in HISTORY_KEYS if r.get(k) not in (None,'')}
+
+def prune_fleet(fleet):
+    limit=datetime.now(timezone.utc).timestamp()-HISTORY_DAYS*86400
+    for n in list(fleet):
+        entry=fleet[n]
+        try: seen=datetime.fromisoformat(entry['last']).timestamp()
+        except (KeyError,ValueError,TypeError): seen=0
+        if seen<limit: del fleet[n]; continue
+        points=[]
+        for r in entry.get('history',[]):
+            p=slim_point(r)
+            if points and p.get('updated')==points[-1].get('updated') and p.get('journeynumber')==points[-1].get('journeynumber'): continue
+            points.append(p)
+        entry['history']=points[-HISTORY_POINTS:]
+
 def main():
     global old,fleet,lines,registry,buses,messages,errors
-    print("BusRadar Limburg tracker 4.6.8",flush=True)
+    print("BusRadar Limburg tracker "+VERSION,flush=True)
     collect_live()
+    state=load('state.json',{})
     previous={b['vehicle']:b for b in old.get('buses',[]) if b.get('transport')=='bus' and age_seconds(b)<1200}
     for n,b in buses.items():
         p=previous.get(n,{})
@@ -603,9 +625,9 @@ def main():
     test_items=test_data.get('buses',[])
     print('TEST bestand:',len(test_items),'ritten',flush=True)
     # Retain earlier coordinates only for the same operator stop code.
-    stop_coordinates=load_stop_coordinates(list(buses.values()),test_items,old.get('stopCoordinates',{}))
+    stop_coordinates=load_stop_coordinates(list(buses.values()),test_items,state.get('stopCoordinates') or old.get('stopCoordinates',{}))
     if test_items:
-        test_data['trackerVersion']='4.6.8'
+        test_data['trackerVersion']=VERSION
         if test_data!=base_test: test_data['enrichedAt']=now()
         for b in test_items:
             print('TEST RESULTAAT',b.get('vehicle'),b.get('line'),sum(valid_stop(r) for r in b.get('stops',[])),'van',len(b.get('stops',[])),'haltes; trajectpunten:',len(b.get('routeShape',[])),flush=True)
@@ -637,7 +659,7 @@ def main():
         if eligible(b) and not valid_position(b) and identity(p)==identity(b) and valid_position(p):
             for k in ('rd-x','rd-y','updated'): b[k]=p[k]
     buses={n:b for n,b in buses.items() if eligible(b) and valid_position(b) and age_seconds(b)<1200}
-    stop_names=old.get('stopNames',{})
+    stop_names=state.get('stopNames') or old.get('stopNames',{})
     for b in buses.values():
         for r in b.get('stops',[]):
             if r.get('name') and not str(r['name']).isdigit(): stop_names[r['code']]=r['name']
@@ -647,15 +669,19 @@ def main():
     for n,b in buses.items():
         entry=fleet.setdefault(str(n),{'first':b['updated'],'history':[]})
         entry['last']=b['updated']; entry['latest']={k:v for k,v in b.items() if k not in ('stops','routeShape')}
-        history=entry['history']; history.append({k:b.get(k) for k in ('updated','lineplanningnumber','line','destination','journeynumber','rd-x','rd-y','punctuality','operatingday','reinforcementnumber','userstopcode','passagesequencenumber')}); entry['history']=history[-200:]
+        entry.setdefault('history',[]).append(slim_point(b))
     for n,b in previous.items():
         if n not in buses and n not in observed and eligible(b) and valid_position(b):
             b['stops']=[{k:v for k,v in r.items() if not k.startswith('expected')} for r in b.get('stops',[])]; buses[n]=b
     diagnostics['retained']=sum(n not in observed for n in buses)
     for entry in fleet.values():
         for k in ('stops','routeShape'): entry.get('latest',{}).pop(k,None)
-    result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values()),'fleet':fleet,'stopNames':stop_names,'stopCoordinates':stop_coordinates,'testSnapshot':test_data}
-    result['trackerVersion']='4.6.8'
+    prune_fleet(fleet)
+    result={'diagnostics':diagnostics,'updated':now(),'messages':messages,'errors':errors,'connected':messages>0,'count':len(buses),'observedCount':len(observed),'confirmedCount':sum(n in observed for n in buses),'buses':list(buses.values())}
+    result['trackerVersion']=VERSION
+    # Aparte bestanden: de kaart laadt alleen buses.json; geschiedenis en haltecache zijn apart.
+    write_json(Path('history.json'),{'updated':result['updated'],'fleet':fleet})
+    write_json(Path('state.json'),{'stopNames':stop_names,'stopCoordinates':stop_coordinates})
     write_json(Path('buses.json'),result)
     print('Berichten:',messages,'Voertuigen:',len(buses),flush=True)
 
