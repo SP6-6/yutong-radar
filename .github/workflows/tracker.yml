@@ -78,10 +78,11 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          echo 'Publicatiecontrole: buses.json en test-buses.json (4.6.8)'
+          echo 'Publicatiecontrole: buses.json, history.json, state.json en test-buses.json (4.7.0)'
           git status --short --untracked-files=no
-          git add -- buses.json
-          if [ -f test-buses.json ]; then git add -- test-buses.json; fi
+          for f in buses.json history.json state.json test-buses.json; do
+            if [ -f "$f" ]; then git add -- "$f"; fi
+          done
           if ! git diff --quiet --; then
             echo '::error::Onverwachte lokale wijzigingen buiten de busgegevens:'
             git diff --name-only --
