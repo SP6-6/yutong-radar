@@ -78,7 +78,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          echo 'Publicatiecontrole: buses.json, history.json, state.json en test-buses.json (4.7.0)'
+          echo 'Publicatiecontrole: buses.json, history.json, state.json en test-buses.json (4.7.1)'
           git status --short --untracked-files=no
           for f in buses.json history.json state.json test-buses.json; do
             if [ -f "$f" ]; then git add -- "$f"; fi
