@@ -140,7 +140,7 @@ CACHE=Path('.busradar-cache')
 GTFS_BASE='https://gtfs.ovapi.nl/nl/'
 CHB_BASE='https://data.ndovloket.nl/haltes/'
 NL=ZoneInfo('Europe/Amsterdam')
-UA='BusRadarLimburg/4.7.1 (github.com/SP6-6/yutong-radar)'
+UA='BusRadarLimburg/4.7.2 (github.com/SP6-6/yutong-radar)'
 
 def write_json(path,obj):
     path=Path(path); tmp=path.with_name(path.name+'.tmp')
@@ -568,8 +568,8 @@ def load_stop_coordinates(live,test,previous_cache):
     return cached
 
 
-VERSION='4.7.1'
-LISTEN_SECONDS=60  # NDOV-luistertijd per run; kort houden zodat runs elke 5 min op tijd klaar zijn
+VERSION='4.7.2'
+LISTEN_SECONDS=90  # NDOV-luistertijd per run; kort houden zodat runs elke 5 min op tijd klaar zijn
 HISTORY_KEYS=('updated','line','destination','journeynumber')  # alleen wat het tabblad Historie toont
 HISTORY_POINTS=50   # meetpunten per voertuig
 HISTORY_DAYS=14     # voertuigen die langer niet gezien zijn verdwijnen uit de historie
@@ -660,6 +660,9 @@ def main():
         if eligible(b) and not valid_position(b) and identity(p)==identity(b) and valid_position(p):
             for k in ('rd-x','rd-y','updated'): b[k]=p[k]
     buses={n:b for n,b in buses.items() if eligible(b) and valid_position(b) and age_seconds(b)<1200}
+    # Bussen die in deze korte run niet voorkwamen, maar nog recent zijn, blijven op de kaart staan.
+    for n,p in previous.items():
+        if n not in buses and eligible(p) and valid_position(p): buses[n]=p
     stop_names=state.get('stopNames') or old.get('stopNames',{})
     for b in buses.values():
         for r in b.get('stops',[]):
