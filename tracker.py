@@ -19,7 +19,7 @@ def collect_live():
     buses={}; messages=errors=0
     ctx=zmq.Context(); s=ctx.socket(zmq.SUB); s.setsockopt(zmq.LINGER,0)
     s.setsockopt_string(zmq.SUBSCRIBE,'/ARR/KV6'); s.connect('tcp://pubsub.besteffort.ndovloket.nl:7658')
-    end=time.monotonic()+120
+    end=time.monotonic()+LISTEN_SECONDS
     while time.monotonic()<end:
         if not s.poll(1000): continue
         try:
@@ -140,7 +140,7 @@ CACHE=Path('.busradar-cache')
 GTFS_BASE='https://gtfs.ovapi.nl/nl/'
 CHB_BASE='https://data.ndovloket.nl/haltes/'
 NL=ZoneInfo('Europe/Amsterdam')
-UA='BusRadarLimburg/4.7.0 (github.com/SP6-6/yutong-radar)'
+UA='BusRadarLimburg/4.7.1 (github.com/SP6-6/yutong-radar)'
 
 def write_json(path,obj):
     path=Path(path); tmp=path.with_name(path.name+'.tmp')
@@ -568,7 +568,8 @@ def load_stop_coordinates(live,test,previous_cache):
     return cached
 
 
-VERSION='4.7.0'
+VERSION='4.7.1'
+LISTEN_SECONDS=60  # NDOV-luistertijd per run; kort houden zodat runs elke 5 min op tijd klaar zijn
 HISTORY_KEYS=('updated','line','destination','journeynumber')  # alleen wat het tabblad Historie toont
 HISTORY_POINTS=50   # meetpunten per voertuig
 HISTORY_DAYS=14     # voertuigen die langer niet gezien zijn verdwijnen uit de historie
