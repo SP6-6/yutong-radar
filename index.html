@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="BusRadar"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#123d91"><title>BusRadar Limburg 4.6.10</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="BusRadar"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#123d91"><title>BusRadar Limburg 4.7.0</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
 :root{color-scheme:light dark;--bg:#edf3f1;--ink:#132b2b;--muted:#526a69;--glass:rgba(255,255,255,.78);--edge:rgba(255,255,255,.85);--accent:#007c72;--shadow:0 8px 32px #183e3520} @media(prefers-color-scheme:dark){:root{--bg:#101b22;--ink:#f0f7f6;--muted:#a9bfbe;--glass:rgba(24,40,48,.84);--edge:#ffffff26;--accent:#65e4c4;--shadow:0 8px 32px #0005}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,sans-serif}button,input,select{font:inherit;color:inherit;border:1px solid var(--edge);background:var(--glass);border-radius:20px;min-height:44px;padding:10px 14px}button{cursor:pointer}button:focus-visible{outline:2px solid var(--accent)}.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:var(--shadow);border-radius:26px}#map{position:fixed;inset:0;z-index:0}.top{position:fixed;z-index:500;top:calc(env(safe-area-inset-top) + 10px);left:12px;right:12px;padding:14px;max-width:680px;margin:auto}.row{display:flex;align-items:center;gap:8px}.grow{flex:1;min-width:0}h1{font-size:21px;letter-spacing:-.7px;margin:0}small,.muted{color:var(--muted);font-size:13px}input{width:100%;margin-top:8px}.filters{display:flex;gap:6px;overflow:auto;margin-top:8px}.filters button{white-space:nowrap;min-height:38px;padding:6px 12px}.active{color:var(--accent);font-weight:700}.sheet{position:fixed;z-index:600;bottom:calc(86px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:680px;margin:auto;padding:14px;max-height:42dvh;overflow:auto}.sheet.expanded{max-height:68dvh}.handle{width:36px;height:5px;border-radius:8px;background:var(--muted);margin:0 auto 10px;opacity:.5}nav{position:fixed;z-index:800;bottom:calc(10px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:680px;margin:auto;display:flex;padding:5px}nav button{flex:1;border:0;background:none;padding:7px 2px;font-size:11px}nav span{display:block;font-size:23px}.item{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--edge);padding:12px 0;width:100%;text-align:left;background:none;border-radius:0;border-left:0;border-right:0;border-top:0}.number{background:var(--accent);color:var(--bg);border-radius:12px;padding:9px;min-width:44px;text-align:center;font-weight:800}.marker{background:#007c72;color:white;border:2px solid white;border-radius:12px;padding:5px 9px;font-weight:800;box-shadow:0 3px 8px #0005;white-space:nowrap}.marker.old{background:#777}.stop{border-left:3px solid #87999b;padding:9px 12px}.passed{opacity:.55}.current{border-color:#3698e8;color:#3698e8}.next{border-color:var(--accent);color:var(--accent)}.photo{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:16px}a{color:var(--accent)}.leaflet-control-attribution{margin-bottom:0!important}.leaflet-bottom{bottom:calc(84px + env(safe-area-inset-bottom))}h2{font-size:19px;margin:8px 0}p{margin:8px 0}.maptools{position:fixed;right:16px;top:43%;z-index:550;display:grid;gap:6px}.maptools button{font-size:20px;padding:6px 12px} @media(prefers-reduced-motion:no-preference){.sheet{transition:max-height .2s}} html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none}#map{position:absolute;inset:0;height:100dvh;width:100%}.top{padding:9px 12px}.top h1{font-size:17px}.top input{margin:0;min-width:0}.top .searchrow{margin-top:5px}.top #filterPanel[hidden]{display:none}.glass{--glass:rgba(255,255,255,.66);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}@media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.70)}}.sheet{padding:0;display:flex;flex-direction:column;overflow:hidden;height:94px;max-height:calc(100dvh - 200px);transition:height .18s;bottom:calc(72px + env(safe-area-inset-bottom))}.sheet[data-size="1"]{height:40dvh}.sheet[data-size="2"]{height:calc(100dvh - 185px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.sheet #expand{flex:none;touch-action:none;min-height:32px!important}.sheet #content{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 14px 12px;-webkit-overflow-scrolling:touch;touch-action:pan-y}.sheet[data-size="0"] #content{overflow:hidden}.sheet[data-size="0"] #content>*:not(:first-child){display:none}nav{bottom:calc(5px + env(safe-area-inset-bottom));padding:2px}nav button{min-height:52px;padding:3px 1px}.maptools{top:35%;right:12px}.leaflet-bottom{bottom:calc(170px + env(safe-area-inset-bottom))}html,body{background:transparent}#map{position:fixed;height:auto;inset:0}.glass{backdrop-filter:blur(10px) saturate(145%);-webkit-backdrop-filter:blur(10px) saturate(145%);--glass:rgba(255,255,255,.82)}@media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.78)}}.marker{font-size:12px;padding:3px 6px;border-radius:8px}.top{top:calc(env(safe-area-inset-top) + 4px)}.sheet[data-size="0"] #content>*:not(:first-child){display:none} .glass{backdrop-filter:blur(8px) saturate(135%);-webkit-backdrop-filter:blur(8px) saturate(135%)} .marker{font-size:12px;padding:3px 6px;border-radius:9px} html,body{background:#e5e9df;position:fixed;inset:0;width:100%;height:100%;margin:0;overflow:hidden} #map{position:fixed;inset:0;width:auto;height:auto;min-height:0;background:#e5e9df} .glass{backdrop-filter:none;-webkit-backdrop-filter:none;--glass:rgba(255,255,255,.91)} @media(prefers-color-scheme:dark){.glass{--glass:rgba(20,35,43,.91)}} .top{top:calc(env(safe-area-inset-top,0px) + 4px)} nav{bottom:calc(env(safe-area-inset-bottom,0px) + 4px)} .sheet{bottom:calc(env(safe-area-inset-bottom,0px) + 68px)} @media(display-mode:standalone){html,body{height:auto;min-height:100%;} #map{bottom:0;height:auto;min-height:100%;} } 
 /* Single full-screen containing block; safe areas apply only to controls. */
 html{position:static!important;width:100%;height:100%;min-height:0!important;background:#e5e9df;overflow:hidden}
@@ -154,7 +154,7 @@ html[data-theme="light"] #about{--paper:#fff;--primary:#112b56;--secondary:#435e
   #about{--pad:max(18px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px),5vw)}
 }
 @media(max-width:350px){#about .aboutLegend li{gap:8px}#about .aboutBrand{gap:11px}}
-</style><script>document.documentElement.classList.toggle("standalone",navigator.standalone===true||matchMedia("(display-mode: standalone)").matches);</script></head><body><div id="map"></div><header class="top glass"><div class="row"><div class="grow"><h1>BusRadar <span style="color:var(--accent)">Limburg</span> <span class="version">4.6.10</span></h1><small id="status">Gegevens ophalen…</small></div><button type="button" id="aboutOpen" aria-label="Over BusRadar Limburg" title="Over BusRadar Limburg" aria-haspopup="dialog" aria-controls="about">
+</style><script>document.documentElement.classList.toggle("standalone",navigator.standalone===true||matchMedia("(display-mode: standalone)").matches);</script></head><body><div id="map"></div><header class="top glass"><div class="row"><div class="grow"><h1>BusRadar <span style="color:var(--accent)">Limburg</span> <span class="version">4.7.0</span></h1><small id="status">Gegevens ophalen…</small></div><button type="button" id="aboutOpen" aria-label="Over BusRadar Limburg" title="Over BusRadar Limburg" aria-haspopup="dialog" aria-controls="about">
   <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M11 11h1v5.5m-1 0h2.25"/><circle cx="12" cy="7.5" r=".4" stroke-width="2.1"/></svg>
 </button>
 <button id="refresh" aria-label="Vernieuwen">↻</button></div><div class="row searchrow"><input id="search" class="grow" placeholder="Zoek lijn of bus"><button id="filterToggle" aria-expanded="false">Filters</button></div><div id="filterPanel" hidden><label style="display:block;font-size:13px;margin:6px 0"><input type="checkbox" id="unknownConcession" style="width:auto;min-height:0"> Toon bussen met onbekende concessie (regio Limburg)</label><div class="row" style="margin-top:8px"><select id="region" class="grow"><option value="all">Heel Limburg</option><option value="south" selected>Zuid-Limburg</option><option value="middle">Midden-Limburg</option><option value="north">Noord-Limburg</option></select><button id="fit">Toon bussen</button></div><div class="filterextra"><select id="typeFilter" aria-label="Bustype"><option value="">Alle bustypes</option></select><select id="fuelFilter" aria-label="Aandrijving"><option value="">Alle aandrijvingen</option></select><select id="theme" aria-label="Weergave"><option value="auto">Automatisch</option><option value="light">Licht</option><option value="dark">Donker</option></select><button id="testMode">Testmodus starten</button><button id="clearFilters">Wis filters</button></div><div class="filters" id="filters"></div></div></header><div class="maptools"><button id="plus" aria-label="Inzoomen">+</button><button id="minus" aria-label="Uitzoomen">−</button><button id="locate" aria-label="Mijn locatie">⌖</button></div><section class="sheet glass" id="sheet" data-size="0"><button id="expand" style="width:100%;min-height:24px;padding:0;background:none;border:0" aria-label="Paneel vergroten"><div class="handle"></div></button><div id="content"></div></section><nav class="glass" id="nav"></nav>
@@ -422,4 +422,95 @@ async function update(){if(busy||testMode)return;busy=true;try{let r=await fetch
 
 function syncScreen(){const root=document.documentElement;const standalone=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;root.classList.toggle('standalone',standalone);requestAnimationFrame(()=>{map.invalidateSize({pan:false});requestAnimationFrame(()=>map.invalidateSize({pan:false}));});}
 window.addEventListener('resize',syncScreen);window.addEventListener('pageshow',syncScreen);window.visualViewport?.addEventListener('resize',syncScreen);window.addEventListener('orientationchange',()=>setTimeout(syncScreen,250));syncScreen();
-</script></body></html>
+</script><style>
+#stopSearch{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 190px);z-index:1100}
+#stopSearch input{width:100%;box-sizing:border-box;padding:10px 14px;border-radius:14px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:inherit}
+#stopList{background:var(--glass);color:var(--ink);border-radius:12px;margin-top:4px;max-height:40vh;overflow:auto}
+#stopList div{padding:8px 12px;cursor:pointer;border-bottom:1px solid rgba(128,128,128,.25)}
+#stopPanel{position:fixed;left:12px;right:12px;bottom:110px;max-height:55vh;overflow:auto;background:var(--glass);color:var(--ink);border-radius:18px;padding:14px;z-index:1100;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#stopPanel .x{float:right;cursor:pointer;padding:0 4px}
+#stopPanel .row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid rgba(128,128,128,.25)}
+#stopPanel a{color:#2563eb;display:inline-block;margin-top:10px}
+</style>
+<div id="stopSearch"><input id="stopQ" type="search" placeholder="Zoek halte op naam of code" autocomplete="off"><div id="stopList" hidden></div></div>
+<div id="stopPanel" hidden></div>
+<script>
+(()=>{
+const STOP_ZOOM=14, MAX_DRAW=2500;
+let stops=null, loading=null, stopByCode={};
+const stopLayer=L.layerGroup().addTo(map), stopRenderer=L.canvas({padding:0.3});
+function loadStops(){
+  if(stops) return Promise.resolve(stops);
+  if(!loading) loading=fetch('./state.json?t='+Date.now(),{cache:'no-store'})
+    .then(r=>{if(!r.ok) throw Error('state'); return r.json()})
+    .then(j=>{
+      const names=j.stopNames||{};
+      stops=Object.entries(j.stopCoordinates||{}).map(([code,c])=>({code:String(code),name:names[code]||('Halte '+code),lat:c.lat,lon:c.lon}));
+      stops.forEach(s=>stopByCode[s.code]=s);
+      return stops;
+    }).catch(()=>{loading=null; return null});
+  return loading;
+}
+function drawStops(){
+  stopLayer.clearLayers();
+  if(map.getZoom()<STOP_ZOOM||!stops) return;
+  const bounds=map.getBounds().pad(0.1); let n=0;
+  for(const s of stops){
+    if(!bounds.contains([s.lat,s.lon])) continue;
+    if(++n>MAX_DRAW) break;
+    L.circleMarker([s.lat,s.lon],{renderer:stopRenderer,radius:4,color:'#1d4ed8',weight:1,fillColor:'#ffffff',fillOpacity:1})
+      .on('click',()=>openStop(s.code)).addTo(stopLayer);
+  }
+}
+function liveFor(code){
+  const nowM=new Date().getHours()*60+new Date().getMinutes(), out=[];
+  for(const b of (data.buses||[])){
+    if(!predictionsFresh(b)) continue;
+    for(const st of (b.stops||[])){
+      if(String(st.code)!==code||!st.expectedArrival) continue;
+      const m=clockMinutes(st.expectedArrival);
+      if(m===null||m<nowM-2) continue;
+      out.push({line:b.line||'?',dest:b.destination||'',time:fmt(st.expectedArrival),m});
+    }
+  }
+  out.sort((a,b)=>a.m-b.m);
+  return out.slice(0,15);
+}
+function openStop(code){
+  const s=stopByCode[code]; if(!s) return;
+  const p=$('stopPanel'); p.replaceChildren(); p.hidden=false;
+  const x=el('span','✕',p,'x'); x.onclick=()=>{p.hidden=true};
+  el('h2',s.name,p);
+  el('div','Haltecode '+s.code,p,'muted');
+  const rows=liveFor(code);
+  if(!rows.length) el('p','Geen live tijden op dit moment. Tijden verschijnen zodra een bus op deze halte binnen 5 minuten is gemeld.',p);
+  else rows.forEach(r=>{const row=el('div','',p,'row'); el('strong',r.line,row); el('span',r.dest,row); el('span',r.time,row)});
+  const isApple=/iPhone|iPad|Macintosh/.test(navigator.userAgent);
+  const a=el('a','Navigeer naar halte',p);
+  a.href=isApple?'https://maps.apple.com/?daddr='+s.lat+','+s.lon:'https://www.google.com/maps/dir/?api=1&destination='+s.lat+','+s.lon;
+  a.target='_blank'; a.rel='noopener';
+}
+function goStop(s){
+  $('stopList').hidden=true; $('stopQ').blur();
+  map.setView([s.lat,s.lon],16);
+  openStop(s.code);
+}
+const q=$('stopQ'), list=$('stopList');
+q.addEventListener('focus',()=>{loadStops()});
+q.addEventListener('input',async()=>{
+  const term=q.value.trim().toLowerCase();
+  list.replaceChildren();
+  if(term.length<2){list.hidden=true;return}
+  await loadStops();
+  if(!stops) return;
+  const hits=stops.filter(s=>s.code.toLowerCase().includes(term)||s.name.toLowerCase().includes(term)).slice(0,20);
+  hits.forEach(s=>{const d=el('div',s.name+'  ·  '+s.code,list); d.onclick=()=>goStop(s)});
+  list.hidden=!hits.length;
+});
+map.on('moveend',()=>{
+  if(map.getZoom()>=STOP_ZOOM) loadStops().then(drawStops);
+  else stopLayer.clearLayers();
+});
+})();
+</script>
+</body></html>
