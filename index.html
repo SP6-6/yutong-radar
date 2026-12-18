@@ -423,16 +423,14 @@ async function update(){if(busy||testMode)return;busy=true;try{let r=await fetch
 function syncScreen(){const root=document.documentElement;const standalone=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;root.classList.toggle('standalone',standalone);requestAnimationFrame(()=>{map.invalidateSize({pan:false});requestAnimationFrame(()=>map.invalidateSize({pan:false}));});}
 window.addEventListener('resize',syncScreen);window.addEventListener('pageshow',syncScreen);window.visualViewport?.addEventListener('resize',syncScreen);window.addEventListener('orientationchange',()=>setTimeout(syncScreen,250));syncScreen();
 </script><style>
-#stopSearch{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 190px);z-index:1100}
-#stopSearch input{width:100%;box-sizing:border-box;padding:10px 14px;border-radius:14px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:inherit}
-#stopList{background:var(--glass);color:var(--ink);border-radius:12px;margin-top:4px;max-height:40vh;overflow:auto}
+#stopList{position:fixed;z-index:1100;background:var(--glass);color:var(--ink);border-radius:12px;max-height:50vh;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 #stopList div{padding:8px 12px;cursor:pointer;border-bottom:1px solid rgba(128,128,128,.25)}
 #stopPanel{position:fixed;left:12px;right:12px;bottom:110px;max-height:55vh;overflow:auto;background:var(--glass);color:var(--ink);border-radius:18px;padding:14px;z-index:1100;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 #stopPanel .x{float:right;cursor:pointer;padding:0 4px}
 #stopPanel .row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid rgba(128,128,128,.25)}
 #stopPanel a{color:#2563eb;display:inline-block;margin-top:10px}
 </style>
-<div id="stopSearch"><input id="stopQ" type="search" placeholder="Zoek halte op naam of code" autocomplete="off"><div id="stopList" hidden></div></div>
+<div id="stopList" hidden></div>
 <div id="stopPanel" hidden></div>
 <script>
 (()=>{
@@ -491,12 +489,14 @@ function openStop(code){
   a.target='_blank'; a.rel='noopener';
 }
 function goStop(s){
-  $('stopList').hidden=true; $('stopQ').blur();
+  list.hidden=true; q.value=''; q.dispatchEvent(new Event('input')); q.blur();
   map.setView([s.lat,s.lon],16);
   openStop(s.code);
 }
-const q=$('stopQ'), list=$('stopList');
-q.addEventListener('focus',()=>{loadStops()});
+const q=$('search'), list=$('stopList');
+function placeList(){const r=q.getBoundingClientRect();list.style.top=(r.bottom+4)+'px';list.style.left=r.left+'px';list.style.width=r.width+'px';}
+q.addEventListener('focus',()=>{loadStops();placeList()});
+q.addEventListener('blur',()=>setTimeout(()=>{list.hidden=true},200));
 q.addEventListener('input',async()=>{
   const term=q.value.trim().toLowerCase();
   list.replaceChildren();
@@ -505,6 +505,7 @@ q.addEventListener('input',async()=>{
   if(!stops) return;
   const hits=stops.filter(s=>s.code.toLowerCase().includes(term)||s.name.toLowerCase().includes(term)).slice(0,20);
   hits.forEach(s=>{const d=el('div',s.name+'  ·  '+s.code,list); d.onclick=()=>goStop(s)});
+  placeList();
   list.hidden=!hits.length;
 });
 map.on('moveend',()=>{
